@@ -12,15 +12,14 @@ Future<void> main() async {
   runApp(const App());
 }
 
-ThemeData _tema(Brightness b) {
-  final claro = b == Brightness.light;
-  final c = ColorScheme.fromSeed(seedColor: const Color(0xFF1F4E79), brightness: b).copyWith(
-    primary: claro ? const Color(0xFF1F4E79) : const Color(0xFF8FBCE6),
-    surface: claro ? const Color(0xFFF7F8FA) : const Color(0xFF12161B),
-    surfaceContainer: claro ? Colors.white : const Color(0xFF1B2128),
-    onSurface: claro ? const Color(0xFF18202A) : const Color(0xFFE6EAEF),
-    onSurfaceVariant: claro ? const Color(0xFF55606E) : const Color(0xFFA3AEBB),
-    outlineVariant: claro ? const Color(0xFFDDE2E8) : const Color(0xFF2E3640),
+ThemeData _tema() {
+  final c = ColorScheme.fromSeed(seedColor: const Color(0xFF1F4E79)).copyWith(
+    primary: const Color(0xFF1F4E79),
+    surface: Colors.white,
+    surfaceContainer: const Color(0xFFF5F7FA),
+    onSurface: const Color(0xFF18202A),
+    onSurfaceVariant: const Color(0xFF55606E),
+    outlineVariant: const Color(0xFFDDE2E8),
   );
   return ThemeData(colorScheme: c, scaffoldBackgroundColor: c.surface);
 }
@@ -31,8 +30,7 @@ class App extends StatelessWidget {
   Widget build(BuildContext context) => MaterialApp(
         title: 'Monitor de noticias policiales RD',
         debugShowCheckedModeBanner: false,
-        theme: _tema(Brightness.light),
-        darkTheme: _tema(Brightness.dark),
+        theme: _tema(),
         home: const Inicio(),
       );
 }
