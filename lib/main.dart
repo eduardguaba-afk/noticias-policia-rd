@@ -3,6 +3,7 @@ import 'package:intl/date_symbol_data_local.dart';
 import 'package:intl/intl.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'datos.dart';
+import 'hechos.dart';
 import 'resumen.dart';
 
 Future<void> main() async {
@@ -36,6 +37,8 @@ class App extends StatelessWidget {
       );
 }
 
+enum _Vista { importantes, todas, director, resumen }
+
 class Inicio extends StatefulWidget {
   const Inicio({super.key, this.cargador = cargar});
   final Future<Datos> Function() cargador;
@@ -46,7 +49,7 @@ class Inicio extends StatefulWidget {
 class _InicioState extends State<Inicio> {
   late Future<Datos> _datos = widget.cargador();
   final _texto = TextEditingController();
-  int _vista = 0; // 0 todas, 1 director, 2 resumen
+  _Vista _vista = _Vista.importantes;
   String? _tema, _medio;
   int? _dias;
 
@@ -80,28 +83,47 @@ class _InicioState extends State<Inicio> {
       );
 
   Widget _contenido(Datos d) {
+    final importantes = _vista == _Vista.importantes;
     final lista = filtrar(d.noticias,
-        texto: _texto.text, tema: _tema, medio: _medio, dias: _dias, soloDirector: _vista == 1);
+        texto: _texto.text,
+        tema: _tema,
+        medio: _medio,
+        dias: _dias ?? (importantes ? 7 : null),
+        soloDirector: _vista == _Vista.director);
+    var hechos = visibles(d.hechos, lista.toSet());
+    if (importantes) {
+      hechos = porImportancia(hechos);
+      // El período elige los hechos, pero no recorta sus notas: así se ve toda la cobertura.
+      if (_medio == null && _texto.text.trim().isEmpty) hechos = [for (final (h, _) in hechos) (h, h.notas)];
+    } else {
+      hechos.sort((a, b) => b.$2.first.publicada.compareTo(a.$2.first.publicada));
+    }
     final filas = <Object>[];
     DateTime? dia;
-    for (final n in lista) {
-      if (n.dia != dia) filas.add(dia = n.dia);
-      filas.add(n);
+    for (final h in hechos) {
+      final suDia = h.$2.first.dia;
+      if (!importantes && suDia != dia) filas.add(dia = suDia);
+      filas.add(h);
     }
+    final cuantos = NumberFormat.decimalPattern('en');
+    final total = importantes
+        ? (hechos.length == 1 ? '1 hecho importante' : '${cuantos.format(hechos.length)} hechos importantes, de mayor a menor peso')
+        : '${cuantos.format(lista.length)} ${lista.length == 1 ? 'noticia' : 'noticias'}'
+            '${hechos.length < lista.length ? ' sobre ${cuantos.format(hechos.length)} hechos' : ''}';
     return SelectionArea(
       child: CustomScrollView(slivers: [
         _franja(_cabecera(d)),
-        if (_vista == 2)
+        if (_vista == _Vista.resumen)
           _franja(Resumen(
               datos: d,
               alElegirTema: (t) => setState(() {
                     _limpiar();
                     _tema = t;
-                    _vista = 0;
+                    _vista = _Vista.todas;
                   })))
         else ...[
-          _franja(_filtros(d, lista.length)),
-          if (lista.isEmpty)
+          _franja(_filtros(d, total)),
+          if (hechos.isEmpty)
             _franja(SizedBox(
                 height: 220, child: _Aviso('Ninguna noticia coincide con estos filtros.', 'Quitar filtros', _limpiar)))
           else
@@ -109,7 +131,8 @@ class _InicioState extends State<Inicio> {
               itemCount: filas.length,
               itemBuilder: (_, i) => _centrado(switch (filas[i]) {
                 DateTime f => _Dia(f),
-                Noticia n => _Fila(n, marcarDirector: _vista == 0),
+                (Hecho h, List<Noticia> v) => _FilaHecho(h, v,
+                    key: ValueKey(v.first.url), marcarDirector: _vista != _Vista.director, conFecha: importantes),
                 _ => const SizedBox(),
               }),
             ),
@@ -118,7 +141,7 @@ class _InicioState extends State<Inicio> {
           padding: const EdgeInsets.symmetric(vertical: 32),
           child: Text(
             'Sitio independiente, no oficial. Los titulares pertenecen a cada medio y enlazan a la nota original. '
-            'Los temas se asignan automáticamente y pueden tener errores. Una noticia sobre un arresto o una denuncia '
+            'Los temas, los grupos y la importancia se calculan automáticamente y pueden tener errores. Una noticia sobre un arresto o una denuncia '
             'no prueba culpabilidad.',
             style: Theme.of(context).textTheme.bodySmall?.copyWith(color: Theme.of(context).colorScheme.onSurfaceVariant),
           ),
@@ -171,15 +194,27 @@ class _InicioState extends State<Inicio> {
         ]),
       ),
       const SizedBox(height: 20),
-      SegmentedButton<int>(
-        showSelectedIcon: false,
-        segments: const [
-          ButtonSegment(value: 0, label: Text('Todas')),
-          ButtonSegment(value: 1, label: Text('Director')),
-          ButtonSegment(value: 2, label: Text('Resumen')),
-        ],
-        selected: {_vista},
-        onSelectionChanged: (s) => setState(() => _vista = s.first),
+      SingleChildScrollView(
+        scrollDirection: Axis.horizontal,
+        child: SegmentedButton<_Vista>(
+          showSelectedIcon: false,
+          style: MediaQuery.sizeOf(context).width < 480
+              ? const ButtonStyle(
+                  padding: WidgetStatePropertyAll(EdgeInsets.symmetric(horizontal: 4)),
+                  textStyle: WidgetStatePropertyAll(TextStyle(fontSize: 13, fontWeight: FontWeight.w500)))
+              : const ButtonStyle(padding: WidgetStatePropertyAll(EdgeInsets.symmetric(horizontal: 12))),
+          segments: const [
+            ButtonSegment(value: _Vista.importantes, label: Text('Importantes')),
+            ButtonSegment(value: _Vista.todas, label: Text('Todas')),
+            ButtonSegment(value: _Vista.director, label: Text('Director')),
+            ButtonSegment(value: _Vista.resumen, label: Text('Resumen')),
+          ],
+          selected: {_vista},
+          onSelectionChanged: (s) => setState(() {
+            _vista = s.first;
+            _dias = null; // cada vista tiene su propio período inicial
+          }),
+        ),
       ),
       const SizedBox(height: 16),
     ]);
@@ -193,7 +228,7 @@ class _InicioState extends State<Inicio> {
     ]);
   }
 
-  Widget _filtros(Datos d, int total) {
+  Widget _filtros(Datos d, String total) {
     final t = Theme.of(context);
     List<String> valores(String Function(Noticia) f) {
       final c = conteo(d.noticias.map(f));
@@ -210,14 +245,18 @@ class _InicioState extends State<Inicio> {
       ),
       const SizedBox(height: 12),
       Wrap(spacing: 8, runSpacing: 8, crossAxisAlignment: WrapCrossAlignment.center, children: [
-        _menu<int>('Cualquier fecha', _dias, const {1: 'Hoy', 7: 'Últimos 7 días', 30: 'Últimos 30 días', 90: 'Últimos 90 días'},
-            (v) => _dias = v),
+        if (_vista == _Vista.importantes)
+          _menu<int>('Últimos 7 días', _dias, const {1: 'Hoy', 30: 'Últimos 30 días', 90: 'Últimos 90 días', 36500: 'Cualquier fecha'},
+              (v) => _dias = v)
+        else
+          _menu<int>('Cualquier fecha', _dias, const {1: 'Hoy', 7: 'Últimos 7 días', 30: 'Últimos 30 días', 90: 'Últimos 90 días'},
+              (v) => _dias = v),
         _menu<String>('Todos los temas', _tema, {for (final x in valores((n) => n.tema)) x: x}, (v) => _tema = v),
         _menu<String>('Todos los medios', _medio, {for (final x in valores((n) => n.medio)) x: x}, (v) => _medio = v),
         if (activos) TextButton(onPressed: _limpiar, child: const Text('Quitar filtros')),
       ]),
       const SizedBox(height: 12),
-      Text(total == 1 ? '1 noticia' : '${NumberFormat.decimalPattern('en').format(total)} noticias',
+      Text(total,
           style: t.textTheme.bodyMedium?.copyWith(color: t.colorScheme.onSurfaceVariant)),
     ]);
   }
@@ -263,10 +302,71 @@ class _Dia extends StatelessWidget {
   }
 }
 
+/// Un hecho en la lista: su nota más reciente y, si hay más, un botón para verlas.
+class _FilaHecho extends StatefulWidget {
+  const _FilaHecho(this.hecho, this.notas, {super.key, required this.marcarDirector, required this.conFecha});
+  final Hecho hecho;
+  final List<Noticia> notas;
+  final bool marcarDirector, conFecha;
+  @override
+  State<_FilaHecho> createState() => _FilaHechoState();
+}
+
+class _FilaHechoState extends State<_FilaHecho> {
+  bool _abierto = false;
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context), c = t.colorScheme;
+    final otras = widget.notas.skip(1).toList();
+    final medios = widget.notas.map((n) => n.medio).toSet().length;
+    return Container(
+      width: double.infinity,
+      decoration: BoxDecoration(border: Border(bottom: BorderSide(color: c.outlineVariant))),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        _Fila(widget.notas.first, marcarDirector: widget.marcarDirector, conFecha: widget.conFecha),
+        if (otras.isNotEmpty)
+          Padding(
+            padding: const EdgeInsets.only(bottom: 8),
+            child: TextButton.icon(
+              style: TextButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 8)),
+              onPressed: () => setState(() => _abierto = !_abierto),
+              icon: Icon(_abierto ? Icons.expand_less : Icons.expand_more, size: 20),
+              label: Text(_abierto
+                  ? 'Ocultar las demás notas'
+                  : '${otras.length} ${otras.length == 1 ? 'nota más' : 'notas más'}${medios > 1 ? ', $medios medios en total' : ''}'),
+            ),
+          ),
+        if (_abierto)
+          Padding(
+            padding: const EdgeInsets.only(left: 20, bottom: 12),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              for (final n in otras)
+                Semantics(
+                  link: true,
+                  child: InkWell(
+                    onTap: () => launchUrl(Uri.parse(n.url), webOnlyWindowName: '_blank'),
+                    child: Container(
+                      width: double.infinity,
+                      padding: const EdgeInsets.symmetric(vertical: 8),
+                      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                        Text(n.titulo, style: t.textTheme.bodyMedium),
+                        Text('${n.medio}, ${DateFormat("d 'de' MMMM").format(n.publicada)}',
+                            style: t.textTheme.bodySmall?.copyWith(color: c.onSurfaceVariant)),
+                      ]),
+                    ),
+                  ),
+                ),
+            ]),
+          ),
+      ]),
+    );
+  }
+}
+
 class _Fila extends StatelessWidget {
-  const _Fila(this.n, {required this.marcarDirector});
+  const _Fila(this.n, {required this.marcarDirector, required this.conFecha});
   final Noticia n;
-  final bool marcarDirector;
+  final bool marcarDirector, conFecha;
   @override
   Widget build(BuildContext context) {
     final t = Theme.of(context), c = t.colorScheme;
@@ -277,7 +377,6 @@ class _Fila extends StatelessWidget {
         child: Container(
           width: double.infinity,
           padding: const EdgeInsets.symmetric(vertical: 14),
-          decoration: BoxDecoration(border: Border(bottom: BorderSide(color: c.outlineVariant))),
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(n.titulo, style: t.textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w500, height: 1.3)),
             if (n.resumen.isNotEmpty)
@@ -288,7 +387,7 @@ class _Fila extends StatelessWidget {
             const SizedBox(height: 6),
             Wrap(spacing: 14, children: [
               Text(n.medio, style: t.textTheme.bodySmall?.copyWith(fontWeight: FontWeight.w600)),
-              Text(DateFormat('h:mm a').format(n.publicada), style: t.textTheme.bodySmall?.copyWith(color: c.onSurfaceVariant)),
+              Text(DateFormat(conFecha ? "d 'de' MMMM" : 'h:mm a').format(n.publicada), style: t.textTheme.bodySmall?.copyWith(color: c.onSurfaceVariant)),
               Text(n.tema, style: t.textTheme.bodySmall?.copyWith(color: c.onSurfaceVariant)),
               if (marcarDirector && n.sobreDirector)
                 Text('Director', style: t.textTheme.bodySmall?.copyWith(color: c.primary, fontWeight: FontWeight.w700)),

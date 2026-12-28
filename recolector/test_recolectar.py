@@ -16,6 +16,8 @@ class Pruebas(unittest.TestCase):
             "Policía investiga por separado muerte de madre e hijo": "Seguridad ciudadana",
             "Policía Nacional celebra última misa de acción de gracias": "Institucional y otras",
             "Muere sargento mayor de la Policía durante operativo": "Agentes muertos o heridos",
+            "Muere «Papa» tras resultar herido en enfrentamiento con agentes de la Policía": "Muertes y uso de la fuerza",
+            "Director de la Policía visita a agente herido": "Agentes muertos o heridos",
             "Policía abate a “Come Sopa”": "Muertes y uso de la fuerza",
             "Danilo cuestiona muerte de jóvenes a manos de la Policía": "Muertes y uso de la fuerza",
             "Policía apresa a hombre señalado de matar a «El Pavo»": "Operativos y capturas",
@@ -26,6 +28,7 @@ class Pruebas(unittest.TestCase):
         self.assertIsNotNone(n("Policía apresa a dos hombres en Moca"))
         self.assertIsNone(n("Policía Nacional apresa a dos", dom="latribuna.hn"))
         self.assertIsNone(n("Policía de Honduras captura a cinco"))
+        self.assertIsNone(n("Protestas contra el Gobierno de Israel dejan 31 policías heridos"))
         self.assertIsNone(n("Abinader inaugura carretera"))
         self.assertIsNone(n("Policía Nacional informa", dom="facebook.com"))
         self.assertIsNone(n("Policía apresa a dos", f=datetime(2026, 8, 1, tzinfo=timezone.utc)))

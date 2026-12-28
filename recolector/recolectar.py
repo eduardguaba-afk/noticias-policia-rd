@@ -33,12 +33,13 @@ TEMAS = [(n, re.compile(p)) for n, p in [
      rf"(investigan?|apresan?|arrestan?|condenan?|coercion|prision|acusan?|imputan?|someten?)\b.{{0,30}}\b{AGENTE}\b|"
      rf"\b{AGENTE}\b.{{0,25}}\b((acusad|imputad|condenad|investigad|pres|sometid)[oa]s?\b)"),
     ("Agentes muertos o heridos",
+     r"^(?!.*enfrenta\w* (con|a) (agentes|policias|la policia))(?:.*?)(?:"
      rf"\b(muere|mueren|fallece|fallecen|asesinan?|matan|hieren|heridos?|muerte del?|sepultan|atacan)\b.{{0,25}}\b{AGENTE}\b|"
-     rf"\b{AGENTE}\b.{{0,30}}\b(heridos?|herida|asesinad[oa]s?|fallecid[oa]s?|fallece|muere|muert[oa]s?|caidos?)\b"),
+     rf"\b{AGENTE}\b.{{0,30}}\b(heridos?|herida|asesinad[oa]s?|fallecid[oa]s?|fallece|muere|muert[oa]s?|caidos?)\b)"),
     ("Muertes y uso de la fuerza",
      r"\babat|intercambio de disparos|\benfrentamientos?\b|\benfrent(ar|arse|o|aron)\b.*(polici|agentes|\bpn\b)|\batrincher|avenida ecologica|"
      r"\bejecuci(on|ones)\b|extrajudicial|\babusos?\b|brutalidad|uso de la fuerza|exceso policial|clave 29|"
-     r"ca(e|ido|idos) (ante|abatid)|(polici|agentes|\bpn\b).{0,25}\b(mata|mato|matan|mataron|ultima (?:al?|un|dos|tres|supuestos?|presuntos?)|ultiman|ultimo a|ultimado|hiere|hirio)\b|"
+     r"ca(e|ido|idos) (ante|abatid)|enfrentamiento con (agentes|policias|la policia)|(polici|agentes|\bpn\b).{0,25}\b(mata|mato|matan|mataron|ultima (?:al?|un|dos|tres|supuestos?|presuntos?)|ultiman|ultimo a|ultimado|hiere|hirio)\b|"
      r"\b(muere|mueren|muert[oa]s?|ultimad[oa]s?)\b.{0,30}\b(por|ante|durante|manos).{0,20}(polici|agentes|\bpn\b)|\bmuertes?\b.{0,30}a manos"),
     ("Operativos y capturas",
      r"\bapres|\barrest|\bdetien|\bdeten|\bcaptur|\bocupan?\b|\bincaut|\boperativ|\ballana|\bdesmantel|\brecupera|\bpersigue|"
@@ -63,7 +64,7 @@ EXTRANJERO = re.compile(
     r"\bbrasil|\bfrancia|filipin|nueva york|miami|costa rica|\bcuba"
 )
 # Policías de otros países que actúan contra dominicanos: tampoco interesan.
-AJENO = re.compile(r"\bbronx|nueva york|\bnypd|\bsoria\b|\bmadrid|barcelona|policia (nacional )?(espanola|de espana)")
+AJENO = re.compile(r"\bbronx|nueva york|\bnypd|\bsoria\b|\bmadrid|\bisrael|\bgaza\b|\bucrania|barcelona|policia (nacional )?(espanola|de espana)")
 DIRECTOR = [re.compile(p) for p in CFG["director"]["patrones"]]
 CARGO = re.compile(r"(director|jefe)( general)? (de la|de|pn) ?(policia|uniformada|pn\b)|director (de la )?pn\b")
 

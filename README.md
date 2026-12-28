@@ -34,6 +34,11 @@ El link queda como `https://USUARIO.github.io/REPOSITORIO/`. GitHub pausa las ta
 Editar `director` en `recolector/config.json` (nombre, fecha, decreto y patrones, sin tildes y en minúsculas) y ejecutar
 `python recolector/recolectar.py --historico`. Las noticias anteriores se conservan, pero conservan también su marca de «director».
 
+## Cómo decide qué es importante
+
+`lib/hechos.dart` agrupa los titulares parecidos publicados con hasta 3 días de diferencia y suma puntos por grupo:
+3 por cada medio adicional (hasta 15), 3 si menciona al director y 6 o 4 según el tema (`pesoTema`). Entra con 6 o más.
+
 ## Límites
 
 - Recoge lo que publican los RSS y Google Noticias (máximo 100 resultados por consulta). No garantiza el 100 % de las noticias.

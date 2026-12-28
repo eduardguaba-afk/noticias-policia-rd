@@ -1,5 +1,6 @@
 import 'dart:convert';
 import 'package:http/http.dart' as http;
+import 'hechos.dart';
 
 /// Se pasan al compilar con --dart-define. Sin ellas la app lee datos/noticias.json.
 const supabaseUrl = String.fromEnvironment('SUPABASE_URL');
@@ -39,6 +40,7 @@ class Datos {
   final List<Noticia> noticias;
   final Director director;
   final DateTime actualizado;
+  late final List<Hecho> hechos = agrupar(noticias);
 }
 
 String sinTildes(String t) {
