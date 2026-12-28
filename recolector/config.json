@@ -1,0 +1,46 @@
+{
+  "director": {
+    "nombre": "Ernesto Rafael Rodríguez García",
+    "rango": "Mayor general",
+    "desde": "2026-08-16",
+    "decreto": "557-26",
+    "patrones": ["ernesto (rafael )?rodriguez( garcia)?", "rodriguez garcia"]
+  },
+  "busquedas": [
+    "\"Policía Nacional\" dominicana",
+    "\"director de la Policía\" dominicana",
+    "\"Ernesto Rodríguez García\" policía",
+    "\"reforma policial\" dominicana",
+    "agentes policiales dominicana"
+  ],
+  "rss": {
+    "Diario Libre": "https://www.diariolibre.com/rss/portada.xml",
+    "El Nacional": "https://elnacional.com.do/feed/",
+    "El Día": "https://eldia.com.do/feed/",
+    "Noticias SIN": "https://noticiassin.com/feed/",
+    "N Digital": "https://n.com.do/feed/",
+    "Al Momento": "https://almomento.net/feed/",
+    "Policía Nacional RD": "https://www.policianacional.gob.do/feed/",
+    "Remolacha": "https://remolacha.net/feed/",
+    "CDN": "https://cdn.com.do/feed/",
+    "Presidencia RD": "https://presidencia.gob.do/rss.xml"
+  },
+  "dominios_dominicanos": [
+    "diariolibre.com", "listindiario.com", "acento.com.do", "noticiassin.com", "almomento.net",
+    "remolacha.net", "dr1.com", "dominicantoday.com", "eldinero.com.do", "z101digital.com",
+    "robertocavada.com", "telenoticias.com.do", "rcnoticias.com", "rnn.com.do", "somospueblo.com",
+    "alofokemusic.net", "ensegundos.do", "proceso.com.do", "elnuevodiario.com.do", "superregional.com"
+  ],
+  "nombres_medios": {
+    "Policía Nacional de la República Dominicana": "Policía Nacional RD",
+    "Presidencia de la República Dominicana": "Presidencia RD",
+    "El Dia.com.do": "El Día",
+    "El Nacional — La voz de todos": "El Nacional",
+    "AlMomento.net": "Al Momento",
+    "Hoy Digital": "Hoy",
+    "Periódico elDinero": "elDinero",
+    "www.superregional.com": "Super Regional",
+    "ministerio-interior": "Ministerio de Interior"
+  },
+  "dominios_excluidos": ["facebook.com", "instagram.com", "youtube.com", "tiktok.com", "x.com", "twitter.com"]
+}
