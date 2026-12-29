@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-29T00:48:40.668901+00:00",
+"actualizado": "2026-12-29T00:55:13.848398+00:00",
 "director": {
 "nombre": "Ernesto Rafael Rodríguez García",
 "rango": "Mayor general",
@@ -149,6 +149,18 @@
 "resumen": "",
 "publicada": "2026-12-28T19:43:55+00:00",
 "tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
+"id": "ec1ef760efb574255fc0",
+"titulo": "Feminicidio en San Cristóbal: Yuderki Matos vivió relación de control",
+"url": "https://www.diariolibre.com/actualidad/nacional/2026/12/28/feminicidio-en-san-cristobal-yuderki-matos-vivio-relacion-de-control/3760673",
+"medio": "Diario Libre",
+"dominio": "diariolibre.com",
+"resumen": "Yuderkis Matos Caminero , de 42 años, tenía apenas tres meses conviviendo con su pareja , Tamarqui Paula Araujo , de 43, quien la mató de varios disparos la noche del domingo en Bajos de Haina , provincia San Cristóbal.…",
+"publicada": "2026-12-28T19:42:00+00:00",
+"imagen": "https://resources.diariolibre.com/images/2026/12/29/feminicidio-en-san-cristobal-mujer-muere-a-manos-de-su-pareja-4b317bbb-focus-min0.06-0.19-400-300.jpg",
+"tema": "Institucional y otras",
 "sobre_director": false
 },
 {
