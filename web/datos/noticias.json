@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-29T22:47:07.409675+00:00",
+"actualizado": "2026-12-29T23:29:19.002057+00:00",
 "director": {
 "nombre": "Ernesto Rafael Rodríguez García",
 "rango": "Mayor general",
@@ -8,6 +8,31 @@
 },
 "noticias": [
 {
+"id": "a3bf86031b8356b8d6a7",
+"titulo": "Policía Nacional destaca reducción histórica de homicidios y avances en transformación institucional durante 2026",
+"url": "https://www.policianacional.gob.do/policia-nacional-destaca-reduccion-historica-de-homicidios-y-avances-en-transformacion-institucional-durante-2026/",
+"medio": "Policía Nacional RD",
+"dominio": "policianacional.gob.do",
+"resumen": "-El país proyecta cerrar el año con una tasa de 7.4 homicidios por cada 100,000 habitantes, según informó el vocero policial, coronel Diego Pesqueira. La República Dominicana proyecta cerrar el año 2026 con una tasa…",
+"publicada": "2026-12-29T23:23:23+00:00",
+"imagen": "https://www.policianacional.gob.do/wp-content/uploads/2026/12/ad0b9136-268f-4960-a994-20b09f7bedee-300x217.jpeg",
+"tema": "Seguridad ciudadana",
+"sobre_director": false
+},
+{
+"id": "13772fd41997b5dd725e",
+"titulo": "¡Casi 3,000 puñales! Policía desmantela fábrica clandestina de armas blancas en Bonao",
+"url": "https://elnacional.com.do/nacionales/policiales/3-000-punales-policia-desmantela-fabrica-clandestina-armas-blancas-bonao_590002.html",
+"medio": "El Nacional",
+"dominio": "elnacional.com.do",
+"resumen": "Los agentes ocuparon 1,299 puñales de 7 pulgadas, 802 de 10 pulgadas, 426 prefabricados de 10 pulgadas, 311 de 5 pulgadas y 90 de 12 pulgadas",
+"publicada": "2026-12-29T22:54:45+00:00",
+"imagen": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/29/6b3439ff0dc7c.jpeg",
+"tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
+"imagen": "https://cdn.com.do/wp-content/uploads/2026/12/Policia-ocupa-RD154600-480x270.webp",
 "id": "8557347624ce1f4b5168",
 "titulo": "Policía ocupa más de 150 mil pesos a hombre acusado de vender lotería ilegal en La Vega",
 "url": "https://cdn.com.do/nacionales/regionales/detienen-en-la-vega-a-hombre-acusado-de-vender-loteria-ilegal/",
@@ -15,11 +40,11 @@
 "dominio": "cdn.com.do",
 "resumen": "La Policía detuvo en Cutupú, La Vega, a un hombre señalado por vender lotería ilegal y le ocupó RD$154,600 y varios dispositivos.",
 "publicada": "2026-12-29T22:37:48+00:00",
-"imagen": "https://cdn.com.do/wp-content/uploads/2026/12/Policia-ocupa-RD154600-480x270.webp",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
 {
+"imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-19-at-12.13.27-PM.jpeg?fit=400%2C266&quality=100&ssl=1",
 "id": "52b281a87b6f24997f35",
 "titulo": "Policía asegura que cerrará 2026 con «cifra histórica» en reducción de homicidios y de las más bajas de la región",
 "url": "https://elnuevodiario.com.do/policia-asegura-que-cerrara-2026-con-cifra-historica-en-reduccion-de-homicidios-y-de-las-mas-bajas-de-la-region/",
@@ -27,7 +52,6 @@
 "dominio": "elnuevodiario.com.do",
 "resumen": "",
 "publicada": "2026-12-29T21:51:28+00:00",
-"imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-19-at-12.13.27-PM.jpeg?fit=400%2C266&quality=100&ssl=1",
 "tema": "Seguridad ciudadana",
 "sobre_director": false
 },
@@ -68,6 +92,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://cdn.com.do/wp-content/uploads/2026/12/Policia-arresta-a-hombre-investigado-480x270.webp",
 "id": "0724aa48f24d77021c56",
 "titulo": "Policía arresta a hombre investigado por presunta explotación sexual de adolescente de 15 años",
 "url": "https://cdn.com.do/nacionales/arrestan-a-hombre-por-presunta-explotacion-sexual-de-adolescente/",
@@ -75,7 +100,6 @@
 "dominio": "cdn.com.do",
 "resumen": "",
 "publicada": "2026-12-29T20:47:34+00:00",
-"imagen": "https://cdn.com.do/wp-content/uploads/2026/12/Policia-arresta-a-hombre-investigado-480x270.webp",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -140,6 +164,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://cdn.com.do/wp-content/uploads/2026/12/Fachada-de-la-Embajada-de-Cuba-480x270.webp",
 "id": "5d46bb42748625b75015",
 "titulo": "Embajada de Cuba en RD permanece en calma y con escasa vigilancia policial",
 "url": "https://cdn.com.do/nacionales/embajada-de-cuba-en-rd-sigue-en-calma-y-con-poca-vigilancia/",
@@ -147,11 +172,11 @@
 "dominio": "cdn.com.do",
 "resumen": "",
 "publicada": "2026-12-29T18:55:06+00:00",
-"imagen": "https://cdn.com.do/wp-content/uploads/2026/12/Fachada-de-la-Embajada-de-Cuba-480x270.webp",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "c950048dbbdcc44f85d8",
 "titulo": "Policía Nacional afirma RD ha registrado reducción histórica de homicidios",
 "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY19BVURpOGNtWnlGSE5YZTlWZDltQ3d3bV83aGd6VFdhb2ZIcFowSGN3RHM0VHhuR3ZPYkJzdlBITVpNWGpfd003MFZYLWVHZnBDZGZPcFR2d3dxc3FtcTBNcTB1eWVFaHA1YThPV1dUODlJWW5YSnd0WV9VQjV0MERhMTEzbUZzUTYwRjh5aVJqaVA5OEprbXBDWHVpUnc?oc=5",
@@ -159,7 +184,6 @@
 "dominio": "ntelemicro.com",
 "resumen": "",
 "publicada": "2026-12-29T18:18:45+00:00",
-"imagen": "",
 "tema": "Seguridad ciudadana",
 "sobre_director": false
 },
@@ -572,6 +596,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://presidencia.gob.do/sites/default/files/news/2026-12/IMG_6369.JPG.jpg",
 "id": "9ddddb5762f48aa476f8",
 "titulo": "Gobierno reafirma que República Dominicana es un oasis de paz y democracia a la vez que garantiza esfuerzos para preservar la estabilidad del país ante acontecimientos en la región",
 "url": "https://presidencia.gob.do/noticias/gobierno-reafirma-que-republica-dominicana-es-un-oasis-de-paz-y-democracia-la-vez-que",
@@ -579,7 +604,6 @@
 "dominio": "presidencia.gob.do",
 "resumen": "Gobierno reafirma que República Dominicana es un oasis de paz y democracia a la vez que garantiza esfuerzos para preservar la estabilidad del país ante acontecimientos en la región yamellrossi 28 de Diciembre 2026 |…",
 "publicada": "2026-12-28T17:52:53+00:00",
-"imagen": "https://presidencia.gob.do/sites/default/files/news/2026-12/IMG_6369.JPG.jpg",
 "tema": "Institucional y otras",
 "sobre_director": true
 },
@@ -620,6 +644,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://resources.diariolibre.com/images/2026/12/28/gobierno-dominicano-se-declara-oasis-de-paz-ante-crisis-regional-71e61525-focus-min0.1-0.37-400-300.jpg",
 "id": "e90a8a32096cddd85b85",
 "titulo": "Gobierno dominicano se declara oasis de paz ante crisis regional",
 "url": "https://www.diariolibre.com/politica/general/2026/12/28/gobierno-dominicano-se-declara-oasis-de-paz-ante-crisis-regional/3760373",
@@ -627,11 +652,11 @@
 "dominio": "diariolibre.com",
 "resumen": "El ministro de Relaciones Exteriores , Víctor Bisonó , calificó este lunes a la República Dominicana como un “ oasis de paz y de democracia ” en medio de la situación que atraviesan Cuba , Haití y Venezuela , y aseguró…",
 "publicada": "2026-12-28T13:35:00+00:00",
-"imagen": "https://resources.diariolibre.com/images/2026/12/28/gobierno-dominicano-se-declara-oasis-de-paz-ante-crisis-regional-71e61525-focus-min0.1-0.37-400-300.jpg",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
 {
+"imagen": "https://resources.diariolibre.com/images/2026/12/28/gobierno-registra-a-130-dominicanos-en-cuba-y-evalua-su-retorno-6bdba8d6-focus-0-0-400-300.jpg",
 "id": "b1a86c42d5063ea66161",
 "titulo": "Gobierno registra a 130 dominicanos en Cuba y evalúa su retorno",
 "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/28/gobierno-registra-a-130-dominicanos-en-cuba-y-evalua-su-retorno/3760372",
@@ -639,7 +664,6 @@
 "dominio": "diariolibre.com",
 "resumen": "El Gobierno dominicano tiene registrados a unos 130 nacionales en Cuba y realiza un levantamiento para determinar cuántos permanecen en la isla y requieren asistencia para regresar al país, tras el ataque militar de…",
 "publicada": "2026-12-28T13:33:00+00:00",
-"imagen": "https://resources.diariolibre.com/images/2026/12/28/gobierno-registra-a-130-dominicanos-en-cuba-y-evalua-su-retorno-6bdba8d6-focus-0-0-400-300.jpg",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
@@ -1304,6 +1328,7 @@
 "sobre_director": true
 },
 {
+"imagen": "https://www.policianacional.gob.do/wp-content/uploads/2026/12/f4ceb2a6-1c2d-4e34-ab42-1a746175e7f0-1-200x300.jpeg",
 "id": "a6e3b1f74ff7fbfb7a5e",
 "titulo": "Policía Nacional captura en Bonao a hombre prófugo por homicidio en Santiago; figura con 10 registros por robo y otros antecedentes delictivos",
 "url": "https://www.policianacional.gob.do/policia-nacional-captura-en-bonao-a-hombre-profugo-por-homicidio-en-santiago-figura-con-10-registros-por-robo-y-otros-antecedentes-delictivos/",
@@ -1311,7 +1336,6 @@
 "dominio": "policianacional.gob.do",
 "resumen": "-Al detenido le ocuparon una pistola portada ilegalmente, RD$301,050 en efectivo y tres teléfonos celulares; resultó herido durante un enfrentamiento con agentes policiales. Un reconocido infractor de la ley, que era…",
 "publicada": "2026-12-22T21:35:16+00:00",
-"imagen": "https://www.policianacional.gob.do/wp-content/uploads/2026/12/f4ceb2a6-1c2d-4e34-ab42-1a746175e7f0-1-200x300.jpeg",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
