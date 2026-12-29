@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-29T09:26:24.806343+00:00",
+"actualizado": "2026-12-29T17:26:57.435135+00:00",
 "director": {
 "nombre": "Ernesto Rafael Rodríguez García",
 "rango": "Mayor general",
@@ -7,6 +7,138 @@
 "decreto": "557-26"
 },
 "noticias": [
+{
+"id": "f3e2bc8eac5111df8189",
+"titulo": "PN destaca reducción de homicidios y avances en transformación institucional durante 2026",
+"url": "https://cdn.com.do/nacionales/pn-destaca-reduccion-de-homicidios-y-avances-en-transformacion-institucional-durante-2026/",
+"medio": "CDN",
+"dominio": "cdn.com.do",
+"resumen": "-El país proyecta cerrar el año con una tasa de 7.4 homicidios por cada 100 mil habitantes, según informó el vocero policial.",
+"publicada": "2026-12-29T17:04:07+00:00",
+"imagen": "https://cdn.com.do/wp-content/uploads/2026/10/PN-y-MP-profundizan-investigacion-por-muerte-de-dos-adolescentes-en-SDN-480x270.webp",
+"tema": "Seguridad ciudadana",
+"sobre_director": false
+},
+{
+"id": "bb3865b6aa9b92b4e28a",
+"titulo": "Refuerzan seguridad en Embajada de Cuba en RD tras bombardeos de EE. UU.",
+"url": "https://eldia.com.do/embajada-de-cuba-en-rd-bajo-vigilancia-policial-tras-ofensiva-estadounidense/",
+"medio": "El Día",
+"dominio": "eldia.com.do",
+"resumen": "Este artículo fue publicado originalmente en El Día . Santo Domingo.- Las autoridades desplegaron este martes a miembros de la Policía Nacional y agentes de la unidad SWAT en las inmediaciones de la Embajada de Cuba en…",
+"publicada": "2026-12-29T16:58:00+00:00",
+"imagen": "https://eldia.com.do/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-11.19.22-AM.webp",
+"tema": "Seguridad ciudadana",
+"sobre_director": false
+},
+{
+"id": "6b0fb88eeeaa5cf85b4e",
+"titulo": "Embajada de Cuba en RD bajo vigilancia policial tras ofensiva estadounidense",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcjhpcUhwSjFsMTQxUGx3YloxMWNJNmlZd0dtbmFKTzFwMG5yYjBHZmQ5bFdIdXBxLUNJel95QWltcEhyVVFGYXVJN3NrUFVGeTVhRkE4SVN5YjFhMGxDQ0FobDE2LWl4ekxhODI4eTkwZ2tZVDZJY3I5RjNFSXlCZEs3LVBNOW5ROFdHRDdWX1paTlR2aDlwYnJYMnVKTWM?oc=5",
+"medio": "El Día",
+"dominio": "eldia.com.do",
+"resumen": "",
+"publicada": "2026-12-29T16:58:00+00:00",
+"imagen": "",
+"tema": "Institucional y otras",
+"sobre_director": false
+},
+{
+"id": "c76f60e3c6f13a8a74ae",
+"titulo": "PN intensifica patrullajes en Santo Domingo Norte y Monte Plata ante festividades de Año Nuevo",
+"url": "https://n.com.do/2026/12/29/pn-intensifica-patrullajes-en-santo-domingo-norte-y-monte-plata-ante-festividades-de-ano-nuevo/",
+"medio": "N Digital",
+"dominio": "n.com.do",
+"resumen": "La Policía Nacional reforzó las labores de prevención y vigilancia en Santo Domingo Norte y la provincia Monte Plata ante las celebraciones de Año Nuevo. Las acciones forman parte del operativo «Navidad Segura, Cercana…",
+"publicada": "2026-12-29T16:05:13+00:00",
+"imagen": "https://n.com.do/wp-content/uploads/2026/12/POLICIA-NACIONAL-6-768x1024.jpeg",
+"tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
+"id": "648c5080f9848f8ec5d0",
+"titulo": "USA: Policía de Oregón mata a joven desarmada que iba a casa por Navidad",
+"url": "https://remolacha.net/2026/12/usa-policia-de-oregon-mata-a-joven-desarmada-que-iba-a-casa-por-navidad/",
+"medio": "Remolacha",
+"dominio": "remolacha.net",
+"resumen": "Estados Unidos.–Un policía de Oregón mató a tiros a Katherine Timmerman, de 26 años, que viajaba a su casa para pasar la Navidad con su familia y no andaba armada. Todo pasó el 15 de diciembre en el estacionamiento de ……",
+"publicada": "2026-12-29T15:29:09+00:00",
+"imagen": "https://i0.wp.com/remolacha.net/wp-content/uploads/2026/12/policia-navidad.jpeg?resize=200%2C113&ssl=1",
+"tema": "Muertes y uso de la fuerza",
+"sobre_director": false
+},
+{
+"id": "d1e16d4d80f8c76f1501",
+"titulo": "Policía refuerza vigilancia por Año Nuevo en RD",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94dmxMaWlpWko2S1I1RG1zSmJOY3c0blJCd0JsTEVJODBWdV82S1dZempGRnBhOERSOTRVQlZzRlJlaVRxcjVuUFl5dVRvMXZkdmp4UjZoXzk1N05kbklQeG9JWFhZZVpmRWlRVWlna091RWJtM0Zn?oc=5",
+"medio": "atardecer.com.do",
+"dominio": "atardecer.com.do",
+"resumen": "",
+"publicada": "2026-12-29T15:24:02+00:00",
+"imagen": "",
+"tema": "Institucional y otras",
+"sobre_director": false
+},
+{
+"id": "e83c2c75263647dff42c",
+"titulo": "PN Cibernética apresa hombre por presunto fraude electrónico de RD$2.7 millones en Santiago",
+"url": "https://cdn.com.do/nacionales/apresan-por-presunto-fraude-electronico-de-rd2-7-millones/",
+"medio": "CDN",
+"dominio": "cdn.com.do",
+"resumen": "",
+"publicada": "2026-12-29T14:38:55+00:00",
+"imagen": "https://cdn.com.do/wp-content/uploads/2026/12/Policia-advierte-que-no-permitira-aguinaldos-ni-fiestas-navidenas-sin-autorizacion-480x270.webp",
+"tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
+"id": "47ae627b0ac6220a5871",
+"titulo": "2027: Hacia la consolidación de la reforma policial dominicana",
+"url": "https://elnuevodiario.com.do/2027-hacia-la-consolidacion-de-la-reforma-policial-dominicana/",
+"medio": "El Nuevo Diario",
+"dominio": "elnuevodiario.com.do",
+"resumen": "",
+"publicada": "2026-12-29T14:11:47+00:00",
+"imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2024/11/18094932/Juan-Manuel-Morel-Perez-3.jpg?fit=286%2C400&quality=100&ssl=1",
+"tema": "Reforma y formación",
+"sobre_director": false
+},
+{
+"id": "095922d99b7134186ea1",
+"titulo": "Policía Cibernética arresta hombre por presunto fraude electrónico de RD$2.7 millones en Santiago",
+"url": "https://n.com.do/2026/12/29/policia-cibernetica-arresta-hombre-por-presunto-fraude-electronico-de-rd2-7-millones-en-santiago/",
+"medio": "N Digital",
+"dominio": "n.com.do",
+"resumen": "La Policía Nacional, a través de la Dirección de Área de Policía Cibernética, informó que, tras una exhaustiva investigación, fue apresado un hombre presuntamente vinculado a un fraude electrónico cometido en perjuicio…",
+"publicada": "2026-12-29T13:50:59+00:00",
+"imagen": "https://n.com.do/wp-content/uploads/2026/12/ARRESTAN-6-e1798552192176-1024x913.webp",
+"tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
+"id": "9b7cb453a19d539539b2",
+"titulo": "Búsqueda de capitán John Eric Castillo Albuquerque sigue sin resultado",
+"url": "https://www.diariolibre.com/actualidad/sucesos/2026/12/29/busqueda-de-capitan-john-eric-castillo-albuquerque-sigue-sin-resultado/3761210",
+"medio": "Diario Libre",
+"dominio": "diariolibre.com",
+"resumen": "Treinta y tres días después de que Ovanny Michel Quezada y su hijo de dos años fueran encontrados sin vida en su apartamento, en el sector Los Ríos , del Distrito Nacional, continúa sin conocerse el paradero del capitán…",
+"publicada": "2026-12-29T11:41:00+00:00",
+"imagen": "https://resources.diariolibre.com/images/2026/12/29/busqueda-del-capitan-john-eric-castillo-albuquerque-sigue-sin-resultados-9c14f8ab-focus-min0.01-0.33-400-300.jpg",
+"tema": "Institucional y otras",
+"sobre_director": false
+},
+{
+"id": "e08157355108164d9c95",
+"titulo": "Costa de Marfil comienza a desplegar 750 militares en Haití",
+"url": "https://www.diariolibre.com/mundo/haiti/2026/12/29/costa-de-marfil-comienza-a-desplegar-750-militares-en-haiti/3761165",
+"medio": "Diario Libre",
+"dominio": "diariolibre.com",
+"resumen": "Costa de Marfil inició este martes el despliegue de aproximadamente 750 militares hacia Haití para reforzar la Fuerza de Represión de Pandillas ( FRG ), en una nueva etapa de la movilización internacional destinada a…",
+"publicada": "2026-12-29T10:51:00+00:00",
+"imagen": "https://resources.diariolibre.com/images/2026/12/29/costa-de-marfil-comienza-a-desplegar-750-militares-en-haiti-4a54f99a-focus-0-0-400-300.jpg",
+"tema": "Institucional y otras",
+"sobre_director": false
+},
 {
 "id": "60489a10e37ddde771f0",
 "titulo": "Policía haitiana mata al líder de la banda G-5 y otros cuatro en el norte de Haití",
@@ -152,6 +284,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "17d69eb6cd4807ed6883",
 "titulo": "PN apresa a 18 personas, ocupa armas y recupera vehículos robados en Santiago",
 "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb0ZLaXhVOFZBSGdWLW1IQlNKVktPYVItay1reGlSZmhpNjZ1LVRlX2VXVDZzRC1yemNoWVJkQzdRdl9qVG1wa0ppRzQzcjFaenpqaDB0SnkyZHhUeVBjTDlqWjNCT1l5VUhxaTdXb19XQVROUmw5c1N3S1AwV3NzS1ZGZkdDT3A4WnlXZFN4NGNEV2FVWkpJQjNsWm5JZ0xEYVZvY0pfSzU?oc=5",
@@ -159,7 +292,6 @@
 "dominio": "n.com.do",
 "resumen": "",
 "publicada": "2026-12-28T20:20:50+00:00",
-"imagen": "",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -308,6 +440,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://resources.diariolibre.com/images/2026/12/28/aplazan-coercion-contra-acusado-de-matar-a-expareja-en-navarrete-0771e210-focus-0-0-400-300.jpg",
 "id": "a1b684a9df70b14dbb41",
 "titulo": "Aplazan coerción contra acusado de matar a expareja en Navarrete",
 "url": "https://www.diariolibre.com/actualidad/justicia/2026/12/28/aplazan-coercion-contra-acusado-de-matar-a-expareja-en-navarrete/3760140",
@@ -315,7 +448,6 @@
 "dominio": "diariolibre.com",
 "resumen": "La Oficina Judicial de Servicios de Atención Permanente de Santiago aplazó para el próximo 30 de diciembre el conocimiento de la medida de coerción contra el hombre acusado de matar a tiros a su expareja sentimental y…",
 "publicada": "2026-12-28T10:26:00+00:00",
-"imagen": "https://resources.diariolibre.com/images/2026/12/28/aplazan-coercion-contra-acusado-de-matar-a-expareja-en-navarrete-0771e210-focus-0-0-400-300.jpg",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
@@ -332,6 +464,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://resources.diariolibre.com/images/2026/10/29/scj-actualiza-reglamento-del-juez-de-ejecucion-de-la-pena-64c3925d-focus-0-0-400-300.jpg",
 "id": "2d2599feb9b5da7d9897",
 "titulo": "Poder judicial rechaza amenazas y defiende independencia judicial",
 "url": "https://www.diariolibre.com/actualidad/justicia/2026/12/28/poder-judicial-rechaza-amenazas-y-defiende-independencia-judicial/3760109",
@@ -339,7 +472,6 @@
 "dominio": "diariolibre.com",
 "resumen": "Ante la denuncia del juez de la instrucción Raymundo Mejía de que recibió amenazas públicas contra su vida, el Poder Judicial de la República Dominicana instó a la sociedad, especialmente a los medios de comunicación, a…",
 "publicada": "2026-12-28T10:00:00+00:00",
-"imagen": "https://resources.diariolibre.com/images/2026/10/29/scj-actualiza-reglamento-del-juez-de-ejecucion-de-la-pena-64c3925d-focus-0-0-400-300.jpg",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
@@ -464,6 +596,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "8062baf9b564bc19015b",
 "titulo": "Policía detiene a alias «Prieto» por presunta riña mortal en Las Lagunas, Moca",
 "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMmp0TlhkeTlOa3I2WENySzN3a01tV3lKSEtSV0NNVG9EZEZBVVpOS3RfRHFMdmhMMHpQMFhHa3ZaNTRIRVgtLXVScmdEUUZmMmktazJYX2dZMmZJcTRFeGJHNXFqaHRybGRHaVMwdUNvUzNjakJxT0gwMjU4ZkZra3dBRTd5TU1NM1p5SWFMeGZrT25aLUFFZkZjSUhTaXJfcUdxZw?oc=5",
@@ -471,7 +604,6 @@
 "dominio": "elseis.do",
 "resumen": "",
 "publicada": "2026-12-27T19:40:02+00:00",
-"imagen": "",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -608,6 +740,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "f363c7a8f63f97b65c5f",
 "titulo": "Policía busca a \"Papo El Feo\" tras herir agente policial en San Pedro de Macorís",
 "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUmdtRGR6UnJpU0MzNmhNWEIxdEdZXzljRjU2XzJtS2ZlMnoybWg4MXZNaTFJdG9nLXd1ZVV4N3lieDF4bHN3SlNMMF85bGx0UlJQQThUS0IzSFlSd1p1WVA1aks3MUt4d3lyUTNyOU4tTXNYOE5aWGtVa2szb3pXTXZKZlBfMWNxSzdYaXZkX0QyanR1alhSRWRiZ1VGTVZrRGRHbHhKQVRfYWU5WEdBN2NiNkpmeVN5ZkZud1RGVl9lTkp2NlN1MVR0VEjSAdIBQVVfeXFMUEh2Sk16VGNyVmpOa0xZbUVGc2hHeGxaaGs5eFBZR3J2T1d4VlV0LWxYSVdFT1puVUlvNk9jRHN5MlJ1UXdrQ1c0djFFdDV2dkpVQnROelFRODdJYU1OdW1uY0VOUHJXdi1nMmk0SjJGYUdrQzhBNzZNOTB1OE9pdWpWMjJ3UDRyYy1SVmw5eTM1emhfWFVzR1phTm1EZ3RsRS1Md0NWWVhyeUlGc0ZGU05pNXdqMjF1MjhLS2pCTVZ5dldFUkt0UXhSWW9PdTd5UXFR?oc=5",
@@ -615,7 +748,6 @@
 "dominio": "listindiario.com",
 "resumen": "",
 "publicada": "2026-12-26T16:02:24+00:00",
-"imagen": "",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -800,6 +932,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://presidencia.gob.do/sites/default/files/news/2026-12/INTRANT%20RESTRINGE%20002.jpeg",
 "id": "ccd6e66c4aa60b631dd0",
 "titulo": "Intrant restringe circulación de vehículos pesados y establece refuerzo en los controles viales por Navidad y Año Nuevo",
 "url": "https://presidencia.gob.do/noticias/intrant-restringe-circulacion-de-vehiculos-pesados-y-establece-refuerzo-en-los-controles",
@@ -807,7 +940,6 @@
 "dominio": "presidencia.gob.do",
 "resumen": "Intrant restringe circulación de vehículos pesados y establece refuerzo en los controles viales por Navidad y Año Nuevo victorreyes 24 de Diciembre 2026 | 08:55 Santo Domingo.- El Instituto Nacional de Tránsito y…",
 "publicada": "2026-12-24T12:55:22+00:00",
-"imagen": "https://presidencia.gob.do/sites/default/files/news/2026-12/INTRANT%20RESTRINGE%20002.jpeg",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
