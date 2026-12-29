@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-29T00:55:13.848398+00:00",
+"actualizado": "2026-12-29T08:28:57.204560+00:00",
 "director": {
 "nombre": "Ernesto Rafael Rodríguez García",
 "rango": "Mayor general",
@@ -7,6 +7,30 @@
 "decreto": "557-26"
 },
 "noticias": [
+{
+"id": "60489a10e37ddde771f0",
+"titulo": "Policía haitiana mata al líder de la banda G-5 y otros cuatro en el norte de Haití",
+"url": "https://elnacional.com.do/mundo/policia-haitiana-mata-lider-banda-g-5-otros-cuatro-norte-haiti_589913.html",
+"medio": "El Nacional",
+"dominio": "elnacional.com.do",
+"resumen": "Además de Charles, el reporte oficial identifica a Haralson, alias \"DEJWE\" —vinculado a hechos entre Milot y Grande-Rivière du Nord—, y a \"Djòl Doudou\", mientras que la identidad del cuarto fallecido no fue divulgada",
+"publicada": "2026-12-29T02:19:45+00:00",
+"imagen": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/28/6b331897449ca.jpeg",
+"tema": "Muertes y uso de la fuerza",
+"sobre_director": false
+},
+{
+"id": "369177b8f4e35eb20aee",
+"titulo": "Policía Nacional intensifica vigilancia en el país por celebraciones de Año Nuevo",
+"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR3JRNnU1alQ0b3pWUzk3aVN3RGZ2N0NIUnBCZmQwVnRRRGZLQXF1UDlLWS1vSEdXejd0WHZvVGVHQWRYQndIb1RKUnUydHRsY1gwOE42Wi1lMEVPZHZmRzZVMWozaDgwazhsbHJfaFRLX0hRdC1pb0hQWElFSnZWRG8zWlFNYmtTRENfX0tpSS1JUklWRF9paG4yRUI0bV9QQm1XLWtRMlp3MHB6VGZZYmwyem8wXzlOUlFkNw?oc=5",
+"medio": "Super Regional",
+"dominio": "superregional.com",
+"resumen": "",
+"publicada": "2026-12-29T02:02:03+00:00",
+"imagen": "",
+"tema": "Institucional y otras",
+"sobre_director": false
+},
 {
 "id": "307df9779636b06178a3",
 "titulo": "Policía Nacional refuerza vigilancia en zonas turísticas y comerciales por Año Nuevo",
@@ -16,6 +40,18 @@
 "resumen": "",
 "publicada": "2026-12-29T00:42:22+00:00",
 "imagen": "",
+"tema": "Institucional y otras",
+"sobre_director": false
+},
+{
+"id": "2509b34b0660f69a0565",
+"titulo": "La Navidad une a vecinos que transforman sus calles con luces",
+"url": "https://www.diariolibre.com/actualidad/ciudad/2026/12/29/la-navidad-une-a-vecinos-que-transforman-sus-calles-con-luces/3760487",
+"medio": "Diario Libre",
+"dominio": "diariolibre.com",
+"resumen": "Los barrios del Distrito Nacional lucen este año más coloridos que en temporadas navideñas anteriores, gracias a la iniciativa de sus residentes , comerciantes y organizaciones comunitarias, que se han unido para…",
+"publicada": "2026-12-29T00:02:00+00:00",
+"imagen": "https://resources.diariolibre.com/images/2026/12/28/la-navidad-une-a-vecinos-que-transforman-sus-calles-con-luces-102af5d7-focus-0-0-400-300.jpg",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
@@ -38,7 +74,7 @@
 "medio": "Prensa Mercosur",
 "dominio": "prensamercosur.org",
 "resumen": "",
-"publicada": "2026-12-28T23:48:45+00:00",
+"publicada": "2026-12-28T23:52:04+00:00",
 "imagen": "",
 "tema": "Institucional y otras",
 "sobre_director": false
@@ -68,6 +104,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://eldia.com.do/wp-content/uploads/2014/03/presos.webp",
 "id": "b899d6244646dbbe408c",
 "titulo": "Policía reforzará las labores preventivas por festividades de Año Nuevo",
 "url": "https://eldia.com.do/policia-reforzara-las-labores-preventivas-por-festividades-de-ano-nuevo/",
@@ -75,7 +112,6 @@
 "dominio": "eldia.com.do",
 "resumen": "Este artículo fue publicado originalmente en El Día . La Policía Nacional informó que reforzará las labores preventivas en todo el territorio nacional con motivo de las festividades de Año Nuevo, dando continuidad a los…",
 "publicada": "2026-12-28T22:09:38+00:00",
-"imagen": "https://eldia.com.do/wp-content/uploads/2014/03/presos.webp",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
@@ -164,6 +200,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "3acdf8e5ccececef0642",
 "titulo": "PN informa refuerza vigilancia en zonas turísticas y residenciales ante celebraciones de Año Nuevo",
 "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMFZVcFpnQXVMMlEwMmRlRURJUjB3TjF1TkFacGgzS3RMQk9aTm1vTHZDSURfYTNHZGtzNmY2NDJRRzR0LVZMbmpaZUY5RXI4VXc2ZU5CUy1NaHVNaEFSeXJzUWNxWF95Nktidkt4cWotTVM2UVg5MlJaakFlcktEN0dDVGhvTVhqVFY2ODFoaU5nb2E1NDhMd2tkYlZ1REcydlVER3ZJV3M1U2JfVGh3NlpEWXN6enk5ZjRESWZDUEpLVDhKd0E?oc=5",
@@ -171,7 +208,6 @@
 "dominio": "n.com.do",
 "resumen": "",
 "publicada": "2026-12-28T19:40:50+00:00",
-"imagen": "",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
@@ -356,6 +392,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://resources.diariolibre.com/images/2026/12/18/se-entrega-acusado-de-matar-a-un-hombre-y-herir-a-otro-en-herrera-c6e3db85-focus-0-0-400-300.jpg",
 "id": "22f9f9e352f4e3b23516",
 "titulo": "Muertos en Navidad por hechos violentos en el país",
 "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/28/muertos-en-navidad-por-hechos-violentos-en-el-pais/3759535",
@@ -363,7 +400,6 @@
 "dominio": "diariolibre.com",
 "resumen": "Las discusiones, las rencillas personales y los conflictos pasionales tampoco dieron tregua durante las celebraciones de Nochebuena y Navidad , que estuvieron marcadas por varios hechos violentos que dejaron víctimas…",
 "publicada": "2026-12-28T00:02:00+00:00",
-"imagen": "https://resources.diariolibre.com/images/2026/12/18/se-entrega-acusado-de-matar-a-un-hombre-y-herir-a-otro-en-herrera-c6e3db85-focus-0-0-400-300.jpg",
 "tema": "Seguridad ciudadana",
 "sobre_director": false
 },
@@ -452,6 +488,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "6869dc302f0a9e93df1e",
 "titulo": "Policía arresta a dos hombres y ocupa presuntas drogas en Barahona",
 "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSU5BQ01HV1JkVVdZcDZYTl9LVjJEMlNkanRGX1N2ejNJZ1VFWnduVEdYQXlvV0JYclJYVlAzRkdqOFBGSWF5YnczMFE5QmI5UlluVE4wOXFWbTBJejVrdEx2NTFDaHhqN3VXZXFYMWdSc1dGb1FoWVBVYklra0U2R0JhSDhHLVhaekJYZ1doWHfSAZgBQVVfeXFMTU4tMThhakttYmljalU3eS1RcGZMRkoxQzZOVXJJRmZIdzg3S0EyV1k5QlZUZXVtSFJFQ2lSbVZocVRGamRHOTlKQXNpdXlwODB2OUgxcHF3OGZ6VkNiTG5zUGRreGpEUXJkNzlSdWlsWThrMjBHUzJXX3FxQkRWUzh4MC15RGhJTHRMclJGV0NrY0hPM19YSGM?oc=5",
@@ -459,7 +496,6 @@
 "dominio": "rccnoticias.com.do",
 "resumen": "",
 "publicada": "2026-12-27T16:39:05+00:00",
-"imagen": "",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -560,6 +596,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "f84d597dc151e858dcb4",
 "titulo": "Muere hombre buscado por asaltos tras presunto enfrentamiento con policías en La Victoria",
 "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMjNWUVhTTkJ3ZTU0SFdaa1RiM1NUT09MRFdkOHRLZmFiZktMaGxVakY4OVJIeTQ5Uy1Gc0pqUGpTSUVGYklObVJwUmZ2R24wRUJuTXJfeENFRlBOQmF3UUFMVEFuZGxyT3F2R0l2V1lLcS1scmVVOTJrVU42VXJ6dnl0aG9kYlVWYjhzNkxrQWo4ZnZpemZhOVBWeVhUbGwzNzhUQnpIRHN1LWt6UUUzMHF6SHhySlltUUE?oc=5",
@@ -567,7 +604,6 @@
 "dominio": "n.com.do",
 "resumen": "",
 "publicada": "2026-12-26T17:24:54+00:00",
-"imagen": "",
 "tema": "Muertes y uso de la fuerza",
 "sobre_director": false
 },
