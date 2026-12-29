@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-28T23:49:33.763217+00:00",
+"actualizado": "2026-12-29T00:15:39.517480+00:00",
 "director": {
 "nombre": "Ernesto Rafael Rodríguez García",
 "rango": "Mayor general",
@@ -8,14 +8,36 @@
 },
 "noticias": [
 {
+"id": "cf5a3664c6882e974258",
+"titulo": "Policía Nacional refuerza seguridad ante celebraciones de Año Nuevo",
+"url": "https://elnacional.com.do/nacionales/policia-nacional-refuerza-seguridad-celebraciones-ano-nuevo_589901.html",
+"medio": "El Nacional",
+"dominio": "elnacional.com.do",
+"resumen": "Boca Chica y otros polos turísticos reciben refuerzo de personal preventivo, Politur, DICRIM y organismos de inteligencia",
+"publicada": "2026-12-28T23:57:32+00:00",
+"tema": "Seguridad ciudadana",
+"sobre_director": false
+},
+{
 "id": "cec87283101eb6fadd09",
 "titulo": "República Dominicana: Policía reforzará la vigilancia preventiva en todo el país durante el recibimiento de 2027",
 "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPc0RQUEo5QkQ5WTVQOVpuem5YUGVPZ3d4MXBXQ09leGRHMnlVVlIzNUQ2UDBkc2NTXzMzV1d6dS1sdkp6c2dVZXN2V3BwTGptd1lZS1NsWTlBME9hYnlTYkl0WFdJOGpxUzktQzRCUE5SUGZ1VmY4NTFXRXdfWjFlWjN1OEg1NWI0YnMtSnNVcXBjU1locUhMZ1FGZ19KMnhhdkE3VTVyMmhHSXdfb1EwWGZJMnZfTU1uSGZjeVBENVBxbHRsejRnSW5vaExEdl9WRHh4cDAtMmNrMnR2Q29KeGZUMC0?oc=5",
 "medio": "Prensa Mercosur",
 "dominio": "prensamercosur.org",
 "resumen": "",
-"publicada": "2026-12-28T23:47:31+00:00",
+"publicada": "2026-12-28T23:52:04+00:00",
 "tema": "Institucional y otras",
+"sobre_director": false
+},
+{
+"id": "5e538890295c06907045",
+"titulo": "Policía refuerza seguridad en todo el país por Año Nuevo",
+"url": "https://remolacha.net/2026/12/policia-refuerza-seguridad-en-todo-el-pais-por-ano-nuevo/",
+"medio": "Remolacha",
+"dominio": "remolacha.net",
+"resumen": "Santo Domingo.— La Policía Nacional informó que reforzará las labores preventivas en todo el territorio nacional con motivo de las festividades de Año Nuevo, dando continuidad a los resultados positivos de los…",
+"publicada": "2026-12-28T23:26:04+00:00",
+"tema": "Seguridad ciudadana",
 "sobre_director": false
 },
 {
