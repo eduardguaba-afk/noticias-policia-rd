@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-29T08:28:57.204560+00:00",
+"actualizado": "2026-12-29T09:26:24.806343+00:00",
 "director": {
 "nombre": "Ernesto Rafael Rodríguez García",
 "rango": "Mayor general",
@@ -320,6 +320,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://imagenes.elnacional.com.do/static/img/elnacional.png",
 "id": "3527c77b6e81b736ad9f",
 "titulo": "Reforma Policía: más que necesaria",
 "url": "https://elnacional.com.do/opinion/reforma-policia-necesaria_589796.html",
@@ -327,7 +328,6 @@
 "dominio": "elnacional.com.do",
 "resumen": "",
 "publicada": "2026-12-28T10:00:00+00:00",
-"imagen": "https://imagenes.elnacional.com.do/static/img/elnacional.png",
 "tema": "Reforma y formación",
 "sobre_director": false
 },
