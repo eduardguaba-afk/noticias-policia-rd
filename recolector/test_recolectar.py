@@ -39,6 +39,14 @@ class Pruebas(unittest.TestCase):
         self.assertTrue(n("Director de la Policía responde críticas")["sobre_director"])
         self.assertFalse(n("Policía apresa a dos")["sobre_director"])
 
+    def test_foto_del_rss(self):
+        xml = b'''<rss xmlns:media="http://search.yahoo.com/mrss/"><channel>
+        <item><title>Policia apresa a dos</title><link>https://cdn.com.do/a</link><pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate>
+        <media:content url="https://cdn.com.do/f.jpg" medium="image"/></item>
+        <item><title>Policia apresa a tres</title><link>https://cdn.com.do/b</link><pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate>
+        <description>&lt;img src="http://cdn.com.do/insegura.jpg"&gt; texto</description></item></channel></rss>'''
+        self.assertEqual([x["imagen"] for x in leer_feed(xml, "CDN")], ["https://cdn.com.do/f.jpg", ""])
+
     def test_google_quita_el_medio(self):
         xml = b"""<rss><channel><item><title>Polic&#237;a apresa a dos - CDN</title><link>https://news.google.com/a</link>
         <pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate><source url="https://cdn.com.do">CDN</source></item></channel></rss>"""

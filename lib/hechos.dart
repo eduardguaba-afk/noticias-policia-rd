@@ -1,4 +1,5 @@
 import 'dart:math';
+
 import 'datos.dart';
 
 /// Un hecho: una o varias notas que cuentan lo mismo, de la más nueva a la más vieja.
@@ -11,9 +12,10 @@ class Hecho {
   late final bool sobreDirector = notas.any((n) => n.sobreDirector);
 
   /// Suma por cobertura, por mencionar al director y por el tema de más peso.
-  late final int puntos = min(medios - 1, 5) * 3 +
-      (sobreDirector ? 3 : 0) +
-      notas.map((n) => pesoTema[n.tema] ?? 0).reduce(max);
+  late final int puntos = min(medios - 1, 5) * 3 + (sobreDirector ? 3 : 0) + notas.map((n) => pesoTema[n.tema] ?? 0).reduce(max);
+
+  /// La nota que representa al hecho: la más nueva con foto o, si ninguna tiene, la más nueva.
+  static Noticia portada(List<Noticia> notas) => notas.firstWhere((n) => n.imagen.isNotEmpty, orElse: () => notas.first);
 
   bool get importante => puntos >= 6;
 }
@@ -39,12 +41,13 @@ const _sinonimos = {
 };
 
 /// Palabras del titular recortadas a 6 letras: «desvincula» y «desvinculados» cuentan como la misma.
-Set<String> _raices(String titulo) => sinTildes(titulo)
-    .split(RegExp(r'[^a-z0-9]+'))
-    .where((p) => p.length > 1 && !_vacias.contains(p))
-    .map((p) => p.length > 6 ? p.substring(0, 6) : p)
-    .map((p) => _sinonimos[p] ?? p)
-    .toSet();
+Set<String> _raices(String titulo) =>
+    sinTildes(titulo)
+        .split(RegExp(r'[^a-z0-9]+'))
+        .where((p) => p.length > 1 && !_vacias.contains(p))
+        .map((p) => p.length > 6 ? p.substring(0, 6) : p)
+        .map((p) => _sinonimos[p] ?? p)
+        .toSet();
 
 /// Agrupa titulares parecidos publicados con pocos días de diferencia. Las palabras raras
 /// («Ecológica», «508») pesan mucho más que las comunes («policía», «agentes»).
@@ -83,17 +86,19 @@ List<Hecho> agrupar(List<Noticia> noticias, {double umbral = 0.44, int dias = 3}
     }
     mejor == null ? grupos.add([i]) : mejor.add(i);
   }
-  return [for (final g in grupos) Hecho([for (final i in g) orden[i]])];
+  return [
+    for (final g in grupos) Hecho([for (final i in g) orden[i]]),
+  ];
 }
 
 /// Deja en cada hecho solo las notas que pasan los filtros, en el orden de los hechos.
 List<(Hecho, List<Noticia>)> visibles(List<Hecho> hechos, Set<Noticia> filtradas) => [
-      for (final h in hechos)
-        if (h.notas.where(filtradas.contains).toList() case final v when v.isNotEmpty) (h, v),
-    ];
+  for (final h in hechos)
+    if (h.notas.where(filtradas.contains).toList() case final v when v.isNotEmpty) (h, v),
+];
 
-List<(Hecho, List<Noticia>)> porImportancia(List<(Hecho, List<Noticia>)> xs) => xs.where((x) => x.$1.importante).toList()
-  ..sort((a, b) {
-    final p = b.$1.puntos - a.$1.puntos;
-    return p != 0 ? p : b.$1.principal.publicada.compareTo(a.$1.principal.publicada);
-  });
+List<(Hecho, List<Noticia>)> porImportancia(List<(Hecho, List<Noticia>)> xs) =>
+    xs.where((x) => x.$1.importante).toList()..sort((a, b) {
+      final p = b.$1.puntos - a.$1.puntos;
+      return p != 0 ? p : b.$1.principal.publicada.compareTo(a.$1.principal.publicada);
+    });

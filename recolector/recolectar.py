@@ -2,6 +2,7 @@
 
   python recolector/recolectar.py               -> últimos 3 días
   python recolector/recolectar.py --historico   -> desde que asumió el director actual
+  python recolector/recolectar.py --fotos       -> además busca las fotos de todas las noticias guardadas
 
 Guarda en web/datos/noticias.json y, si existen SUPABASE_URL y
 SUPABASE_SECRET_KEY como variables de entorno, también en Supabase.
@@ -108,7 +109,32 @@ def fecha(t):
     return f.astimezone(timezone.utc)
 
 
-def crear(titulo, url, medio, dom, resumen, publicada):
+def identificador(titulo, dom):
+    clave = re.sub(r"\W+", " ", plano(titulo)).strip() + "|" + dom
+    return hashlib.sha256(clave.encode()).hexdigest()[:20]
+
+
+def foto_valida(u):
+    u = html.unescape(u or "").strip()
+    return u if u.startswith("https://") and not re.search(r"\.(gif|svg)(\?|$)|logo|avatar|emoji", u, re.I) else ""
+
+
+def foto_de_item(it):
+    """La primera foto que trae la nota en el RSS (media:*, enclosure o <img> del texto)."""
+    for e in it.iter():
+        etiqueta = e.tag.rsplit("}", 1)[-1]
+        if etiqueta in ("content", "thumbnail", "enclosure") and e.get("url") and \
+                not (e.get("type") or e.get("medium") or "image").startswith(("video", "audio")):
+            if f := foto_valida(e.get("url")):
+                return f
+    for e in it.iter():
+        if m := re.search(r'<img[^>]+src=["\']([^"\']+)', e.text or ""):
+            if f := foto_valida(m[1]):
+                return f
+    return ""
+
+
+def crear(titulo, url, medio, dom, resumen, publicada, imagen=""):
     """Devuelve la noticia clasificada, o None si no trata de la Policía dominicana."""
     if not url.startswith(("http://", "https://")) or not titulo or not publicada:
         return None
@@ -129,12 +155,12 @@ def crear(titulo, url, medio, dom, resumen, publicada):
         return None
     if publicada > datetime.now(timezone.utc) + timedelta(hours=12):
         return None
-    clave = re.sub(r"\W+", " ", t).strip() + "|" + dom
     return {
-        "id": hashlib.sha256(clave.encode()).hexdigest()[:20],
+        "id": identificador(titulo, dom),
         "titulo": titulo, "url": url, "medio": medio, "dominio": dom,
         "resumen": resumen if len(resumen) <= 220 else resumen[:220].rsplit(" ", 1)[0] + "…",
         "publicada": publicada.isoformat(),
+        "imagen": imagen,
         "tema": tema(titulo),
         "sobre_director": nombra or bool(CARGO.search(t)),
     }
@@ -149,7 +175,7 @@ def leer_feed(xml, medio=None):
         url = (it.findtext("link") or "").strip()
         f = fecha(it.findtext("pubDate"))
         if medio:
-            n = crear(titulo, url, medio, dominio(url), limpiar(it.findtext("description")), f)
+            n = crear(titulo, url, medio, dominio(url), limpiar(it.findtext("description")), f, foto_de_item(it))
         else:  # Google Noticias: el titular termina en " - Medio" y <source> trae el dominio
             s = it.find("source")
             if s is None:
@@ -183,6 +209,58 @@ def fuentes(historico):
         yield medio, url, medio
 
 
+SEGUNDOS_POR_SITIO = 45  # un medio lento no debe frenar al resto
+
+
+def fotos_de_sitio(sitio, faltan, desde):
+    """Fotos y enlaces directos de un medio hecho en WordPress, por su interfaz pública."""
+    halladas, dom = {}, sitio.removeprefix("www.")
+    limite = time.monotonic() + SEGUNDOS_POR_SITIO
+    for pagina in range(1, 61):
+        q = urllib.parse.urlencode({"search": "polic", "per_page": 100, "page": pagina, "after": f"{desde}T00:00:00",
+                                    "_embed": "wp:featuredmedia", "_fields": "title,link,_links,_embedded"})
+        try:
+            notas = json.loads(descargar(f"https://{sitio}/wp-json/wp/v2/posts?{q}", intentos=1))
+        except (OSError, ValueError) as e:
+            if getattr(e, "code", 0) != 400:  # 400: ya no hay más páginas
+                print(f"FALLO fotos {dom}: {e}", file=sys.stderr)
+            break
+        if not isinstance(notas, list):
+            print(f"FALLO fotos {dom}: respuesta inesperada", file=sys.stderr)
+            break
+        for n in notas:
+            try:
+                titulo = n["title"]  # casi siempre {"rendered": ...}; El Nuevo Diario envía solo el texto
+                i = identificador(limpiar(titulo["rendered"] if isinstance(titulo, dict) else titulo), dom)
+                if i not in faltan:
+                    continue
+                m = (n.get("_embedded", {}).get("wp:featuredmedia") or [{}])[0]
+                tamanos = (m.get("media_details") or {}).get("sizes") or {}
+                mejor = next((tamanos[t]["source_url"] for t in ("medium", "medium_large") if t in tamanos), m.get("source_url"))
+                halladas[i] = foto_valida(mejor), n["link"]
+            except (KeyError, TypeError, AttributeError, IndexError):
+                continue  # una nota con formato raro no debe detener al resto
+        if len(notas) < 100 or len(halladas) == len(faltan) or time.monotonic() > limite:
+            break
+    print(f"  {dom}: {len(halladas)} de {len(faltan)} fotos, {pagina} páginas")
+    return halladas
+
+
+def completar_fotos(noticias, todas_las_fechas):
+    desde = CFG["director"]["desde"] if todas_las_fechas else str(date.today() - timedelta(days=3))
+    faltan = {d: {n["id"] for n in noticias if n["dominio"] == d.removeprefix("www.") and not n["imagen"] and n["publicada"][:10] >= desde}
+              for d in CFG["fotos_wordpress"]}
+    with ThreadPoolExecutor(6) as hilos:
+        partes = hilos.map(lambda d: fotos_de_sitio(d, faltan[d], desde), [d for d in faltan if faltan[d]])
+        halladas = {i: v for p in partes for i, v in p.items()}
+    for n in noticias:
+        if n["id"] in halladas:
+            n["imagen"], enlace = halladas[n["id"]]
+            if enlace.startswith("https://"):
+                n["url"] = enlace
+    print(f"Fotos: {sum(bool(n['imagen']) for n in noticias)} de {len(noticias)} noticias.")
+
+
 def subir(noticias):
     base, clave = os.environ.get("SUPABASE_URL", "").rstrip("/"), os.environ.get("SUPABASE_SECRET_KEY", "")
     if not (base and clave):
@@ -204,9 +282,11 @@ def subir(noticias):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--historico", action="store_true")
-    historico = ap.parse_args().historico
+    ap.add_argument("--fotos", action="store_true")
+    opciones = ap.parse_args()
+    historico = opciones.historico
     previas = json.loads(SALIDA.read_text(encoding="utf-8"))["noticias"] if SALIDA.exists() else []
-    todas = {n["id"]: {**n, "tema": tema(n["titulo"]),
+    todas = {n["id"]: {"imagen": "", **n, "tema": tema(n["titulo"]),
                        "medio": MEDIOS.get(plano(n["medio"]), n["medio"])} 
              for n in previas if not AJENO.search(plano(n["titulo"]))}  # aplica las reglas vigentes
     antes, fallos = len(todas), []
@@ -221,6 +301,8 @@ def main():
                 vieja = todas.get(n["id"])
                 if vieja and "news.google.com" in n["url"] and "news.google.com" not in vieja["url"]:
                     continue  # no cambiar un enlace directo por uno de Google
+                if vieja and not n["imagen"]:
+                    n["imagen"] = vieja["imagen"]
                 todas[n["id"]] = n
         except (OSError, ET.ParseError) as e:
             fallos.append(f"{nombre}: {e}")
@@ -229,6 +311,7 @@ def main():
     if len(fallos) == total:
         sys.exit("Ninguna fuente respondió; no se cambió nada.")
     lista = sorted(todas.values(), key=lambda n: (n["publicada"], n["id"]), reverse=True)
+    completar_fotos(lista, historico or opciones.fotos)
     d = {k: v for k, v in CFG["director"].items() if k != "patrones"}
     SALIDA.parent.mkdir(parents=True, exist_ok=True)
     SALIDA.write_text(json.dumps({"actualizado": datetime.now(timezone.utc).isoformat(), "director": d,

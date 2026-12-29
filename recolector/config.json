@@ -25,6 +25,10 @@
     "CDN": "https://cdn.com.do/feed/",
     "Presidencia RD": "https://presidencia.gob.do/rss.xml"
   },
+  "fotos_wordpress": [
+    "cdn.com.do", "elnuevodiario.com.do", "www.policianacional.gob.do", "eldia.com.do", "remolacha.net",
+    "elcaribe.com.do", "almomento.net", "z101digital.com", "ensegundos.do", "proceso.com.do", "elperiodico.com.do"
+  ],
   "dominios_dominicanos": [
     "diariolibre.com", "listindiario.com", "acento.com.do", "noticiassin.com", "almomento.net",
     "remolacha.net", "dr1.com", "dominicantoday.com", "eldinero.com.do", "z101digital.com",

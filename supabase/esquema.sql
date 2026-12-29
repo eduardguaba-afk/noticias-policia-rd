@@ -11,6 +11,7 @@ create table if not exists public.noticias (
   sobre_director  boolean not null default false,
   recogida        timestamptz not null default now()
 );
+alter table public.noticias add column if not exists imagen text not null default '';
 create index if not exists noticias_publicada_idx on public.noticias (publicada desc, id);
 
 -- La app (clave pública) solo puede leer. Solo el recolector (clave secreta) escribe.

@@ -1,5 +1,7 @@
 import 'dart:convert';
+
 import 'package:http/http.dart' as http;
+
 import 'hechos.dart';
 
 /// Se pasan al compilar con --dart-define. Sin ellas la app lee datos/noticias.json.
@@ -7,20 +9,21 @@ const supabaseUrl = String.fromEnvironment('SUPABASE_URL');
 const supabaseClave = String.fromEnvironment('SUPABASE_PUBLISHABLE_KEY');
 
 class Noticia {
-  Noticia(this.titulo, this.url, this.medio, this.resumen, this.publicada, this.tema, this.sobreDirector)
-      : _busqueda = sinTildes('$titulo $medio $resumen');
+  Noticia(this.titulo, this.url, this.medio, this.resumen, this.publicada, this.tema, this.sobreDirector, {this.imagen = ''})
+    : _busqueda = sinTildes('$titulo $medio $resumen');
 
   factory Noticia.deJson(Map<String, dynamic> j) => Noticia(
-        j['titulo'] as String,
-        j['url'] as String,
-        j['medio'] as String,
-        j['resumen'] as String? ?? '',
-        DateTime.parse(j['publicada'] as String).toUtc().subtract(const Duration(hours: 4)), // hora dominicana
-        j['tema'] as String,
-        j['sobre_director'] as bool,
-      );
+    j['titulo'] as String,
+    j['url'] as String,
+    j['medio'] as String,
+    j['resumen'] as String? ?? '',
+    DateTime.parse(j['publicada'] as String).toUtc().subtract(const Duration(hours: 4)), // hora dominicana
+    j['tema'] as String,
+    j['sobre_director'] as bool,
+    imagen: j['imagen'] as String? ?? '',
+  );
 
-  final String titulo, url, medio, resumen, tema;
+  final String titulo, url, medio, resumen, tema, imagen;
   final DateTime publicada;
   final bool sobreDirector;
   final String _busqueda;
@@ -57,16 +60,25 @@ DateTime hoyRD() {
   return DateTime.utc(a.year, a.month, a.day);
 }
 
-List<Noticia> filtrar(List<Noticia> todas,
-        {String texto = '', String? tema, String? medio, int? dias, bool soloDirector = false, DateTime? hoy}) {
+List<Noticia> filtrar(
+  List<Noticia> todas, {
+  String texto = '',
+  String? tema,
+  String? medio,
+  int? dias,
+  bool soloDirector = false,
+  DateTime? hoy,
+}) {
   final limite = dias == null ? null : (hoy ?? hoyRD()).subtract(Duration(days: dias - 1));
   return todas
-      .where((n) =>
-          (!soloDirector || n.sobreDirector) &&
-          (tema == null || n.tema == tema) &&
-          (medio == null || n.medio == medio) &&
-          (limite == null || !n.dia.isBefore(limite)) &&
-          (texto.trim().isEmpty || n.contiene(texto)))
+      .where(
+        (n) =>
+            (!soloDirector || n.sobreDirector) &&
+            (tema == null || n.tema == tema) &&
+            (medio == null || n.medio == medio) &&
+            (limite == null || !n.dia.isBefore(limite)) &&
+            (texto.trim().isEmpty || n.contiene(texto)),
+      )
       .toList();
 }
 
@@ -78,17 +90,19 @@ Future<dynamic> _json(Uri u, [Map<String, String>? cabeceras]) async {
 
 Future<Datos> cargar() async {
   final archivo = await _json(
-      Uri.base.resolve('datos/noticias.json?t=${DateTime.now().millisecondsSinceEpoch ~/ 300000}')) as Map<String, dynamic>;
+    Uri.base.resolve('datos/noticias.json?t=${DateTime.now().millisecondsSinceEpoch ~/ 300000}'),
+  ) as Map<String, dynamic>;
   final d = archivo['director'] as Map<String, dynamic>;
   var filas = archivo['noticias'] as List;
   var actualizado = DateTime.parse(archivo['actualizado'] as String);
   if (supabaseUrl.isNotEmpty && supabaseClave.isNotEmpty) {
     filas = [];
     // Supabase entrega hasta 1000 filas por petición.
-    for (var desde = 0;; desde += 1000) {
+    for (var desde = 0; ; desde += 1000) {
       final pagina = await _json(
-          Uri.parse('$supabaseUrl/rest/v1/noticias?select=*&order=publicada.desc,id&limit=1000&offset=$desde'),
-          {'apikey': supabaseClave}) as List;
+        Uri.parse('$supabaseUrl/rest/v1/noticias?select=*&order=publicada.desc,id&limit=1000&offset=$desde'),
+        {'apikey': supabaseClave},
+      ) as List;
       filas.addAll(pagina);
       if (pagina.length < 1000) break;
     }

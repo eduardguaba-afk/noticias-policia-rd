@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
+
 import 'datos.dart';
 
 /// Cuenta repeticiones, de mayor a menor.
@@ -25,12 +26,15 @@ class Resumen extends StatelessWidget {
     }
     final desde = DateFormat("d 'de' MMMM").format(datos.director.desde);
     final medios = conteo(datos.noticias.map((n) => n.medio)).entries.take(12);
-    return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-      _Barras('Temas desde el $desde', conteo(datos.noticias.map((n) => n.tema)), alElegir: alElegirTema),
-      _Barras('Temas en noticias sobre el director', conteo(datos.noticias.where((n) => n.sobreDirector).map((n) => n.tema))),
-      _Barras('Noticias por mes', meses),
-      _Barras('Medios con más noticias', Map.fromEntries(medios)),
-    ]);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        _Barras('Temas desde el $desde', conteo(datos.noticias.map((n) => n.tema)), alElegir: alElegirTema),
+        _Barras('Temas en noticias sobre el director', conteo(datos.noticias.where((n) => n.sobreDirector).map((n) => n.tema))),
+        _Barras('Noticias por mes', meses),
+        _Barras('Medios con más noticias', Map.fromEntries(medios)),
+      ],
+    );
   }
 }
 
@@ -46,39 +50,50 @@ class _Barras extends StatelessWidget {
     final maximo = valores.values.fold(1, (a, b) => a > b ? a : b);
     return Padding(
       padding: const EdgeInsets.only(top: 12, bottom: 24),
-      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        Text(titulo, style: t.textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700)),
-        const SizedBox(height: 8),
-        for (final e in valores.entries)
-          InkWell(
-            onTap: alElegir == null ? null : () => alElegir!(e.key),
-            child: Padding(
-              padding: const EdgeInsets.symmetric(vertical: 6),
-              child: Row(children: [
-                Expanded(flex: 4, child: Text(e.key, style: t.textTheme.bodyMedium)),
-                const SizedBox(width: 12),
-                Expanded(
-                  flex: 6,
-                  child: Align(
-                    alignment: Alignment.centerLeft,
-                    child: FractionallySizedBox(
-                      widthFactor: e.value / maximo,
-                      child: Container(
-                          height: 14,
-                          decoration: BoxDecoration(
-                              color: c.primary, borderRadius: const BorderRadius.horizontal(right: Radius.circular(4)))),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(titulo, style: t.textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700)),
+          const SizedBox(height: 8),
+          for (final e in valores.entries)
+            InkWell(
+              onTap: alElegir == null ? null : () => alElegir!(e.key),
+              child: Padding(
+                padding: const EdgeInsets.symmetric(vertical: 6),
+                child: Row(
+                  children: [
+                    Expanded(flex: 4, child: Text(e.key, style: t.textTheme.bodyMedium)),
+                    const SizedBox(width: 12),
+                    Expanded(
+                      flex: 6,
+                      child: Align(
+                        alignment: Alignment.centerLeft,
+                        child: FractionallySizedBox(
+                          widthFactor: e.value / maximo,
+                          child: Container(
+                            height: 14,
+                            decoration: BoxDecoration(
+                              color: c.primary,
+                              borderRadius: const BorderRadius.horizontal(right: Radius.circular(4)),
+                            ),
+                          ),
+                        ),
+                      ),
                     ),
-                  ),
-                ),
-                SizedBox(
-                    width: 52,
-                    child: Text('${e.value}',
+                    SizedBox(
+                      width: 52,
+                      child: Text(
+                        '${e.value}',
                         textAlign: TextAlign.right,
-                        style: t.textTheme.bodyMedium?.copyWith(fontFeatures: const [FontFeature.tabularFigures()]))),
-              ]),
+                        style: t.textTheme.bodyMedium?.copyWith(fontFeatures: const [FontFeature.tabularFigures()]),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
             ),
-          ),
-      ]),
+        ],
+      ),
     );
   }
 }

@@ -6,9 +6,14 @@ import 'package:noticias_policia/hechos.dart';
 import 'package:noticias_policia/main.dart';
 
 Noticia n(String t, String tema, int dia, {bool d = false, String medio = 'CDN'}) => Noticia.deJson({
-      'titulo': t, 'url': 'https://a.do', 'medio': medio, 'resumen': '', 'tema': tema,
-      'publicada': '2026-12-${dia.toString().padLeft(2, '0')}T12:00:00+00:00', 'sobre_director': d,
-    });
+  'titulo': t,
+  'url': 'https://a.do',
+  'medio': medio,
+  'resumen': '',
+  'tema': tema,
+  'publicada': '2026-12-${dia.toString().padLeft(2, '0')}T12:00:00+00:00',
+  'sobre_director': d,
+});
 final lista = [
   n('Director visita Azua', 'Institucional y otras', 28, d: true),
   n('Policía apresa a dos', 'Operativos y capturas', 27),
@@ -39,15 +44,27 @@ void main() {
     expect(imp.first.$1.medios, 2);
   });
 
+  test('la portada es la nota más nueva con foto', () {
+    final sin = n('A', 'x', 2),
+        con = Noticia('B', 'https://b.do', 'CDN', '', DateTime.utc(2026), 'x', false, imagen: 'https://b.do/f.jpg');
+    expect(Hecho.portada([sin, con]), con);
+    expect(Hecho.portada([sin]), sin);
+  });
+
   for (final ancho in [360.0, 1200.0]) {
     testWidgets('vistas y búsqueda a $ancho px', (t) async {
       await initializeDateFormatting('es');
       t.view.physicalSize = Size(ancho, 1600);
       t.view.devicePixelRatio = 1;
       addTearDown(t.view.reset);
-      final datos = Datos(lista, Director('Ernesto', 'Mayor general', DateTime.utc(2026, 8, 16), '557-26'), DateTime.utc(2026, 12, 28));
+      final datos = Datos(
+        lista,
+        Director('Ernesto', 'Mayor general', DateTime.utc(2026, 8, 16), '557-26'),
+        DateTime.utc(2026, 12, 28),
+      );
       await t.pumpWidget(MaterialApp(home: Inicio(cargador: () async => datos)));
       await t.pumpAndSettle();
+      expect(find.text(departamento), findsOneWidget);
       await t.tap(find.text('Todas'));
       await t.pumpAndSettle();
       expect(find.text('Policía apresa a dos'), findsOneWidget);
