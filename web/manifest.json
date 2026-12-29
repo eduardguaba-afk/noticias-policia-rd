@@ -4,7 +4,7 @@
     "start_url": ".",
     "display": "standalone",
     "background_color": "#FFFFFF",
-    "theme_color": "#FFFFFF",
+    "theme_color": "#003670",
     "description": "Noticias sobre la Policía Nacional dominicana. Recopilación de prensa.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,

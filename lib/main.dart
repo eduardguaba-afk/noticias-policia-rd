@@ -15,9 +15,14 @@ Future<void> main() async {
   runApp(const App());
 }
 
+// Colores de la página oficial de la Policía Nacional y de la franja de sus uniformes y patrullas.
+const azul = Color(0xFF003670), dorado = Color(0xFFFFCC00), celeste = Color(0xFF4DB3F0);
+
 ThemeData _tema() {
-  final c = ColorScheme.fromSeed(seedColor: const Color(0xFF1F4E79)).copyWith(
-    primary: const Color(0xFF1F4E79),
+  final c = ColorScheme.fromSeed(seedColor: azul).copyWith(
+    primary: azul,
+    secondaryContainer: azul,
+    onSecondaryContainer: Colors.white,
     surface: Colors.white,
     surfaceContainer: const Color(0xFFF5F7FA),
     onSurface: const Color(0xFF18202A),
@@ -118,7 +123,8 @@ class _InicioState extends State<Inicio> {
     return SelectionArea(
       child: CustomScrollView(
         slivers: [
-          _franja(_cabecera(d)),
+          SliverToBoxAdapter(child: _encabezado(d)),
+          _franja(_pestanas()),
           if (_vista == _Vista.resumen)
             _franja(
               Resumen(
@@ -179,109 +185,146 @@ class _InicioState extends State<Inicio> {
   );
   Widget _franja(Widget w) => SliverToBoxAdapter(child: _centrado(w));
 
-  Widget _cabecera(Datos d) {
-    final t = Theme.of(context), gris = t.colorScheme.onSurfaceVariant;
-    final dias = hoyRD().difference(d.director.desde).inDays;
-    final suyas = d.noticias.where((n) => n.sobreDirector).length;
-    return Column(
+  Widget _encabezado(Datos d) {
+    final t = Theme.of(context).textTheme;
+    const claro = Color(0xFFC9D9EA);
+    final ancho = MediaQuery.sizeOf(context).width >= 800;
+    final n = NumberFormat.decimalPattern('en');
+    final director = Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const SizedBox(height: 24),
+        Text('Director general actual', style: t.bodySmall?.copyWith(color: claro)),
+        const SizedBox(height: 2),
         Text(
-          departamento,
-          style: t.textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w700, color: t.colorScheme.primary, height: 1.2),
+          d.director.nombre,
+          style: t.titleLarge?.copyWith(fontWeight: FontWeight.w600, color: Colors.white),
         ),
-        const SizedBox(height: 6),
-        Row(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Expanded(
-              child: Text(
-                'Noticias de la Policía Nacional',
-                style: t.textTheme.headlineMedium?.copyWith(fontWeight: FontWeight.w700, height: 1.15),
-              ),
-            ),
-            IconButton(onPressed: _recargar, icon: const Icon(Icons.refresh), tooltip: 'Volver a cargar'),
-          ],
-        ),
-        const SizedBox(height: 4),
+        const SizedBox(height: 2),
         Text(
-          'República Dominicana. Actualizado el ${DateFormat("d 'de' MMMM, h:mm a").format(d.actualizado)}',
-          style: t.textTheme.bodyMedium?.copyWith(color: gris),
+          '${d.director.rango}. Decreto ${d.director.decreto}, ${DateFormat("d 'de' MMMM 'de' y").format(d.director.desde)}',
+          style: t.bodyMedium?.copyWith(color: claro),
         ),
-        const SizedBox(height: 20),
-        Container(
-          width: double.infinity,
-          padding: const EdgeInsets.all(20),
-          decoration: BoxDecoration(
-            color: t.colorScheme.surfaceContainer,
-            border: Border.all(color: t.colorScheme.outlineVariant),
-            borderRadius: BorderRadius.circular(10),
-          ),
-          child: Wrap(
-            spacing: 40,
-            runSpacing: 16,
-            crossAxisAlignment: WrapCrossAlignment.center,
-            children: [
-              Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text('Director general actual', style: t.textTheme.bodySmall?.copyWith(color: gris)),
-                  Text(d.director.nombre, style: t.textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w600)),
-                  Text(
-                    '${d.director.rango}. Decreto ${d.director.decreto}, ${DateFormat("d 'de' MMMM 'de' y").format(d.director.desde)}',
-                    style: t.textTheme.bodyMedium?.copyWith(color: gris),
+      ],
+    );
+    final datos = [
+      _dato('${hoyRD().difference(d.director.desde).inDays}', 'días en el cargo'),
+      _dato(n.format(d.noticias.where((n) => n.sobreDirector).length), 'sobre su gestión'),
+      _dato(n.format(d.noticias.length), 'noticias en total'),
+    ];
+    return ColoredBox(
+      color: azul,
+      child: Column(
+        children: [
+          _centrado(
+            Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                const SizedBox(height: 28),
+                Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Expanded(
+                      child: Text(
+                        departamento,
+                        style: (ancho ? t.headlineMedium : t.headlineSmall)?.copyWith(
+                          fontWeight: FontWeight.w700,
+                          color: dorado,
+                          height: 1.2,
+                        ),
+                      ),
+                    ),
+                    IconButton(
+                      onPressed: _recargar,
+                      color: Colors.white,
+                      icon: const Icon(Icons.refresh),
+                      tooltip: 'Volver a cargar',
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 6),
+                Text(
+                  'Noticias de la Policía Nacional',
+                  style: t.titleLarge?.copyWith(fontWeight: FontWeight.w500, color: Colors.white),
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  'República Dominicana. Actualizado el ${DateFormat("d 'de' MMMM, h:mm a").format(d.actualizado)}',
+                  style: t.bodyMedium?.copyWith(color: claro),
+                ),
+                const Padding(
+                  padding: EdgeInsets.symmetric(vertical: 20),
+                  child: Divider(height: 1, color: Color(0xFF2F5F92)),
+                ),
+                if (ancho)
+                  Row(
+                    crossAxisAlignment: CrossAxisAlignment.end,
+                    children: [
+                      Expanded(child: director),
+                      for (final x in datos) Padding(padding: const EdgeInsets.only(left: 32), child: x),
+                    ],
+                  )
+                else ...[
+                  director,
+                  const SizedBox(height: 18),
+                  Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [for (final x in datos) Expanded(child: x)],
                   ),
                 ],
-              ),
-              _dato('$dias', 'días en el cargo'),
-              _dato(NumberFormat.decimalPattern('en').format(suyas), 'noticias sobre su gestión'),
-              _dato(NumberFormat.decimalPattern('en').format(d.noticias.length), 'noticias en total'),
-            ],
+                const SizedBox(height: 24),
+              ],
+            ),
           ),
-        ),
-        const SizedBox(height: 20),
-        SingleChildScrollView(
-          scrollDirection: Axis.horizontal,
-          child: SegmentedButton<_Vista>(
-            showSelectedIcon: false,
-            style: MediaQuery.sizeOf(context).width < 480
-                ? const ButtonStyle(
-                    padding: WidgetStatePropertyAll(EdgeInsets.symmetric(horizontal: 4)),
-                    textStyle: WidgetStatePropertyAll(TextStyle(fontSize: 13, fontWeight: FontWeight.w500)),
-                  )
-                : const ButtonStyle(padding: WidgetStatePropertyAll(EdgeInsets.symmetric(horizontal: 12))),
-            segments: const [
-              ButtonSegment(value: _Vista.importantes, label: Text('Importantes')),
-              ButtonSegment(value: _Vista.todas, label: Text('Todas')),
-              ButtonSegment(value: _Vista.director, label: Text('Director')),
-              ButtonSegment(value: _Vista.resumen, label: Text('Resumen')),
-            ],
-            selected: {_vista},
-            onSelectionChanged: (s) => setState(() {
-              _vista = s.first;
-              _dias = null; // cada vista tiene su propio período inicial
-            }),
+          const SizedBox(
+            height: 16,
+            width: double.infinity,
+            child: CustomPaint(painter: _FranjaCuadros()),
           ),
-        ),
-        const SizedBox(height: 16),
-      ],
+        ],
+      ),
     );
   }
 
   Widget _dato(String n, String que) {
-    final t = Theme.of(context);
+    final t = Theme.of(context).textTheme;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Text(
           n,
-          style: t.textTheme.headlineSmall?.copyWith(fontWeight: FontWeight.w700, color: t.colorScheme.primary),
+          style: t.headlineSmall?.copyWith(fontWeight: FontWeight.w700, color: Colors.white),
         ),
-        Text(que, style: t.textTheme.bodySmall?.copyWith(color: t.colorScheme.onSurfaceVariant)),
+        Text(que, style: t.bodySmall?.copyWith(color: const Color(0xFFC9D9EA))),
       ],
     );
   }
+
+  Widget _pestanas() => Padding(
+    padding: const EdgeInsets.symmetric(vertical: 20),
+    child: SingleChildScrollView(
+      scrollDirection: Axis.horizontal,
+      child: SegmentedButton<_Vista>(
+        showSelectedIcon: false,
+        style: MediaQuery.sizeOf(context).width < 480
+            ? const ButtonStyle(
+                padding: WidgetStatePropertyAll(EdgeInsets.symmetric(horizontal: 4)),
+                textStyle: WidgetStatePropertyAll(TextStyle(fontSize: 13, fontWeight: FontWeight.w500)),
+              )
+            : const ButtonStyle(padding: WidgetStatePropertyAll(EdgeInsets.symmetric(horizontal: 12))),
+        segments: const [
+          ButtonSegment(value: _Vista.importantes, label: Text('Importantes')),
+          ButtonSegment(value: _Vista.todas, label: Text('Todas')),
+          ButtonSegment(value: _Vista.director, label: Text('Director')),
+          ButtonSegment(value: _Vista.resumen, label: Text('Resumen')),
+        ],
+        selected: {_vista},
+        onSelectionChanged: (s) => setState(() {
+          _vista = s.first;
+          _dias = null; // cada vista tiene su propio período inicial
+        }),
+      ),
+    ),
+  );
 
   Widget _filtros(Datos d, String total) {
     final t = Theme.of(context);
@@ -366,6 +409,25 @@ class _InicioState extends State<Inicio> {
   }
 }
 
+/// Franja a cuadros de los uniformes y patrullas de la Policía.
+class _FranjaCuadros extends CustomPainter {
+  const _FranjaCuadros();
+  @override
+  void paint(Canvas canvas, Size size) {
+    final lado = size.height / 2;
+    canvas.drawRect(Offset.zero & size, Paint()..color = celeste);
+    final oscuro = Paint()..color = const Color(0xFF00224A);
+    for (var i = 0; i * lado * 2 < size.width; i++) {
+      final x = i * lado * 2;
+      canvas.drawRect(Rect.fromLTWH(x, 0, lado, lado), oscuro);
+      canvas.drawRect(Rect.fromLTWH(x + lado, lado, lado, lado), oscuro);
+    }
+  }
+
+  @override
+  bool shouldRepaint(_FranjaCuadros anterior) => false;
+}
+
 class _Dia extends StatelessWidget {
   const _Dia(this.dia);
   final DateTime dia;
@@ -381,7 +443,7 @@ class _Dia extends StatelessWidget {
             : hace == 1
             ? 'Ayer'
             : f[0].toUpperCase() + f.substring(1),
-        style: Theme.of(context).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700),
+        style: Theme.of(context).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700, color: azul),
       ),
     );
   }
@@ -487,7 +549,7 @@ class _Fila extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(n.titulo, style: t.textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w500, height: 1.3)),
+                    Text(n.titulo, style: t.textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w600, height: 1.3)),
                     if (n.resumen.isNotEmpty)
                       Padding(
                         padding: const EdgeInsets.only(top: 4),

@@ -53,7 +53,10 @@ class _Barras extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(titulo, style: t.textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700)),
+          Text(
+            titulo,
+            style: t.textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700, color: c.primary),
+          ),
           const SizedBox(height: 8),
           for (final e in valores.entries)
             InkWell(
