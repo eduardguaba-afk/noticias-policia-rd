@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-29T00:40:22.265385+00:00",
+"actualizado": "2026-12-29T00:41:33.687691+00:00",
 "director": {
 "nombre": "Ernesto Rafael Rodríguez García",
 "rango": "Mayor general",
@@ -524,6 +524,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Muere-Papa-tras-resultar-herido-en-enfrentamiento-con-agentes-de-la-Policia.jpg.jpeg?fit=400%2C340&quality=100&ssl=1",
 "id": "4604d33355cd59c48ff8",
 "titulo": "Muere «Papa» tras resultar herido en enfrentamiento con agentes de la Policía",
 "url": "https://elnuevodiario.com.do/muere-papa-tras-resultar-herido-en-enfrentamiento-con-agentes-de-la-policia/",
@@ -531,7 +532,6 @@
 "dominio": "elnuevodiario.com.do",
 "resumen": "",
 "publicada": "2026-12-26T17:29:16+00:00",
-"imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Muere-Papa-tras-resultar-herido-en-enfrentamiento-con-agentes-de-la-Policia.jpg.jpeg?fit=400%2C340&quality=100&ssl=1",
 "tema": "Muertes y uso de la fuerza",
 "sobre_director": false
 },
@@ -704,6 +704,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://imagenes.elnacional.com.do/files/og_thumbnail/files/fp/uploads/2026/09/29/6abc10328e1a2.r_d.661-451-0.jpeg",
 "id": "d5e79b4db33a30878700",
 "titulo": "Policía detiene a 73 personas y rescata a 99 víctimas de trata en más de 130 operaciones",
 "url": "https://elnacional.com.do/nacionales/judicial/policia-detiene-73-personas-rescata-99-victimas-trata-130-operaciones_589634.html",
@@ -711,7 +712,6 @@
 "dominio": "elnacional.com.do",
 "resumen": "Resultados corresponden al período comprendido entre julio y el 15 de noviembre de 2026",
 "publicada": "2026-12-24T15:11:49+00:00",
-"imagen": "https://imagenes.elnacional.com.do/files/og_thumbnail/files/fp/uploads/2026/09/29/6abc10328e1a2.r_d.661-451-0.jpeg",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
