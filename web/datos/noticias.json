@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-29T17:26:57.435135+00:00",
+"actualizado": "2026-12-29T17:55:21.196627+00:00",
 "director": {
 "nombre": "Ernesto Rafael Rodríguez García",
 "rango": "Mayor general",
@@ -7,6 +7,42 @@
 "decreto": "557-26"
 },
 "noticias": [
+{
+"id": "230cef9ca32862b5543c",
+"titulo": "Antimotines vigilan embajada de Cuba en República Dominicana",
+"url": "https://remolacha.net/2026/12/antimotines-vigilan-embajada-de-cuba-en-republica-dominicana/",
+"medio": "Remolacha",
+"dominio": "remolacha.net",
+"resumen": "Agentes del Departamento Antimotines de la Policía Nacional mantienen presencia desde tempranas horas de este martes en las inmediaciones de la Embajada de Cuba en la República Dominicana, como medida preventiva ante…",
+"publicada": "2026-12-29T17:52:13+00:00",
+"imagen": "https://i0.wp.com/remolacha.net/wp-content/uploads/2026/12/Antimotines-vigilan-embajada-de-Cuba.jpeg?resize=300%2C225&ssl=1",
+"tema": "Institucional y otras",
+"sobre_director": false
+},
+{
+"id": "650671ba87f027a69dae",
+"titulo": "Policía recupera pasola robada hace 15 años",
+"url": "https://remolacha.net/2026/12/honda-lead-110/",
+"medio": "Remolacha",
+"dominio": "remolacha.net",
+"resumen": "Agentes de la Policía Nacional, adscritos a las distintas dependencias de la Dirección Regional Sur, recuperaron una pasola reportada como robada hace más de 15 años y ocuparon sustancias controladas y bebidas…",
+"publicada": "2026-12-29T17:30:59+00:00",
+"imagen": "https://i0.wp.com/remolacha.net/wp-content/uploads/2026/12/Honda-Lead-110.png?resize=200%2C168&ssl=1",
+"tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
+"id": "c4c5addae47c6ce4ff97",
+"titulo": "RD proyecta cerrar 2026 con una tasa de 7.4 homicidios, dice Policía Nacional",
+"url": "https://noticiassin.com/pais/gobierno/2026/12/29/rd-proyecta-cerrar-2026-con-tasa-de-7-4-homicidios-segun-pn-2197443/",
+"medio": "Noticias SIN",
+"dominio": "noticiassin.com",
+"resumen": "La Policía proyecta una tasa de 7.4 homicidios por cada 100,000 habitantes en 2026.",
+"publicada": "2026-12-29T17:24:50+00:00",
+"imagen": "",
+"tema": "Seguridad ciudadana",
+"sobre_director": false
+},
 {
 "id": "f3e2bc8eac5111df8189",
 "titulo": "PN destaca reducción de homicidios y avances en transformación institucional durante 2026",
@@ -80,6 +116,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://cdn.com.do/wp-content/uploads/2026/12/Policia-advierte-que-no-permitira-aguinaldos-ni-fiestas-navidenas-sin-autorizacion-480x270.webp",
 "id": "e83c2c75263647dff42c",
 "titulo": "PN Cibernética apresa hombre por presunto fraude electrónico de RD$2.7 millones en Santiago",
 "url": "https://cdn.com.do/nacionales/apresan-por-presunto-fraude-electronico-de-rd2-7-millones/",
@@ -87,11 +124,11 @@
 "dominio": "cdn.com.do",
 "resumen": "",
 "publicada": "2026-12-29T14:38:55+00:00",
-"imagen": "https://cdn.com.do/wp-content/uploads/2026/12/Policia-advierte-que-no-permitira-aguinaldos-ni-fiestas-navidenas-sin-autorizacion-480x270.webp",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
 {
+"imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2024/11/18094932/Juan-Manuel-Morel-Perez-3.jpg?fit=286%2C400&quality=100&ssl=1",
 "id": "47ae627b0ac6220a5871",
 "titulo": "2027: Hacia la consolidación de la reforma policial dominicana",
 "url": "https://elnuevodiario.com.do/2027-hacia-la-consolidacion-de-la-reforma-policial-dominicana/",
@@ -99,11 +136,11 @@
 "dominio": "elnuevodiario.com.do",
 "resumen": "",
 "publicada": "2026-12-29T14:11:47+00:00",
-"imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2024/11/18094932/Juan-Manuel-Morel-Perez-3.jpg?fit=286%2C400&quality=100&ssl=1",
 "tema": "Reforma y formación",
 "sobre_director": false
 },
 {
+"imagen": "https://n.com.do/wp-content/uploads/2026/12/ARRESTAN-6-e1798552192176-1024x913.webp",
 "id": "095922d99b7134186ea1",
 "titulo": "Policía Cibernética arresta hombre por presunto fraude electrónico de RD$2.7 millones en Santiago",
 "url": "https://n.com.do/2026/12/29/policia-cibernetica-arresta-hombre-por-presunto-fraude-electronico-de-rd2-7-millones-en-santiago/",
@@ -111,7 +148,6 @@
 "dominio": "n.com.do",
 "resumen": "La Policía Nacional, a través de la Dirección de Área de Policía Cibernética, informó que, tras una exhaustiva investigación, fue apresado un hombre presuntamente vinculado a un fraude electrónico cometido en perjuicio…",
 "publicada": "2026-12-29T13:50:59+00:00",
-"imagen": "https://n.com.do/wp-content/uploads/2026/12/ARRESTAN-6-e1798552192176-1024x913.webp",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -212,6 +248,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://i0.wp.com/remolacha.net/wp-content/uploads/2026/12/diego-pesqueira-pn.png?resize=200%2C131&ssl=1",
 "id": "5e538890295c06907045",
 "titulo": "Policía refuerza seguridad en todo el país por Año Nuevo",
 "url": "https://remolacha.net/2026/12/policia-refuerza-seguridad-en-todo-el-pais-por-ano-nuevo/",
@@ -219,7 +256,6 @@
 "dominio": "remolacha.net",
 "resumen": "Santo Domingo.— La Policía Nacional informó que reforzará las labores preventivas en todo el territorio nacional con motivo de las festividades de Año Nuevo, dando continuidad a los resultados positivos de los…",
 "publicada": "2026-12-28T23:26:04+00:00",
-"imagen": "https://i0.wp.com/remolacha.net/wp-content/uploads/2026/12/diego-pesqueira-pn.png?resize=200%2C131&ssl=1",
 "tema": "Seguridad ciudadana",
 "sobre_director": false
 },
