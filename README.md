@@ -25,7 +25,7 @@ Abrir http://localhost:8095
 2. **Settings > Pages > Source: GitHub Actions**.
 3. **Settings > Secrets and variables > Actions**: crear `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY` y `SUPABASE_SECRET_KEY`.
    Sin ellos también funciona: la app lee `web/datos/noticias.json`.
-4. En **Actions**, ejecutar «Recoger noticias y publicar». Después se repite cada hora.
+4. En **Actions**, ejecutar «Recoger noticias y publicar». Después se repite cada 40 minutos.
 
 El link queda como `https://USUARIO.github.io/REPOSITORIO/`. GitHub pausa las tareas programadas tras 60 días sin actividad en el repositorio.
 

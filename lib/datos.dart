@@ -88,9 +88,25 @@ Future<dynamic> _json(Uri u, [Map<String, String>? cabeceras]) async {
   return jsonDecode(utf8.decode(r.bodyBytes));
 }
 
+/// Huella del código con que se compiló la app; vacía al probar en local.
+const version = String.fromEnvironment('VERSION');
+
+/// Dirección para abrir la versión publicada si es más nueva que esta, o null.
+/// Con `?v=` en la dirección el navegador no puede usar la copia que tenía guardada.
+Uri? direccionNueva(Uri actual, String propia, String publicada) =>
+    propia.isEmpty || publicada.isEmpty || publicada == propia || actual.queryParameters['v'] == publicada
+    ? null
+    : actual.replace(queryParameters: {'v': publicada});
+
+Future<Uri?> buscarVersionNueva() async {
+  if (version.isEmpty) return null;
+  final r = await http.get(Uri.base.resolve('version.txt?t=${DateTime.now().millisecondsSinceEpoch}'));
+  return r.statusCode == 200 ? direccionNueva(Uri.base, version, r.body.trim()) : null;
+}
+
 Future<Datos> cargar() async {
   final archivo = await _json(
-    Uri.base.resolve('datos/noticias.json?t=${DateTime.now().millisecondsSinceEpoch ~/ 300000}'),
+    Uri.base.resolve('datos/noticias.json?t=${DateTime.now().millisecondsSinceEpoch ~/ 60000}'),
   ) as Map<String, dynamic>;
   final d = archivo['director'] as Map<String, dynamic>;
   var filas = archivo['noticias'] as List;

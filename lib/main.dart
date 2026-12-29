@@ -1,3 +1,6 @@
+import 'dart:async';
+
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:intl/date_symbol_data_local.dart';
 import 'package:intl/intl.dart';
@@ -52,20 +55,70 @@ class Inicio extends StatefulWidget {
   State<Inicio> createState() => _InicioState();
 }
 
-class _InicioState extends State<Inicio> {
+class _InicioState extends State<Inicio> with WidgetsBindingObserver {
   late Future<Datos> _datos = widget.cargador();
   final _texto = TextEditingController();
   _Vista _vista = _Vista.importantes;
   String? _tema, _medio;
   int? _dias;
 
+  Timer? _reloj;
+  DateTime _ultima = DateTime.now();
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addObserver(this);
+    _reloj = Timer.periodic(const Duration(minutes: 5), (_) => _renovar());
+    _abrirVersionNueva();
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState estado) {
+    // Al volver a la app después de un rato, traer lo último.
+    if (estado == AppLifecycleState.resumed && DateTime.now().difference(_ultima).inMinutes >= 2) _renovar();
+  }
+
+  Future<void> _abrirVersionNueva() async {
+    try {
+      final nueva = await buscarVersionNueva();
+      if (nueva != null && mounted) await launchUrl(nueva, webOnlyWindowName: '_self');
+    } catch (_) {
+      // Sin conexión: se intenta de nuevo en la próxima renovación.
+    }
+  }
+
+  /// Trae noticias nuevas sin borrar la pantalla ni los filtros.
+  Future<void> _renovar() async {
+    _ultima = DateTime.now();
+    try {
+      final d = await widget.cargador();
+      if (mounted) {
+        setState(() {
+          _datos = SynchronousFuture(d);
+        });
+      }
+    } catch (_) {
+      return; // se conservan las noticias que ya estaban
+    }
+    if (_texto.text.isEmpty) await _abrirVersionNueva();
+  }
+
   @override
   void dispose() {
+    _reloj?.cancel();
+    WidgetsBinding.instance.removeObserver(this);
     _texto.dispose();
     super.dispose();
   }
 
-  void _recargar() => setState(() => _datos = widget.cargador());
+  void _recargar() {
+    setState(() {
+      _datos = widget.cargador();
+    });
+    _abrirVersionNueva();
+  }
+
   void _limpiar() => setState(() {
     _texto.clear();
     _tema = _medio = null;
@@ -78,7 +131,7 @@ class _InicioState extends State<Inicio> {
       child: FutureBuilder<Datos>(
         future: _datos,
         builder: (context, s) {
-          if (s.connectionState != ConnectionState.done) return const Center(child: CircularProgressIndicator());
+          if (s.connectionState != ConnectionState.done && !s.hasData) return const Center(child: CircularProgressIndicator());
           if (s.hasError) {
             return _Aviso('No se pudieron cargar las noticias. Revisa tu conexión.', 'Reintentar', _recargar);
           }

@@ -51,6 +51,35 @@ void main() {
     expect(Hecho.portada([sin]), sin);
   });
 
+  test('detecta una versión publicada más nueva sin entrar en bucle', () {
+    final u = Uri.parse('https://x.github.io/app/');
+    expect(direccionNueva(u, 'a', 'b').toString(), 'https://x.github.io/app/?v=b');
+    expect(direccionNueva(u, 'a', 'a'), null);
+    expect(direccionNueva(Uri.parse('https://x.github.io/app/?v=b'), 'a', 'b'), null);
+    expect(direccionNueva(u, '', 'b'), null);
+  });
+
+  testWidgets('trae noticias nuevas sola cada 5 minutos', (t) async {
+    await initializeDateFormatting('es');
+    t.view.physicalSize = const Size(1200, 1600);
+    t.view.devicePixelRatio = 1;
+    addTearDown(t.view.reset);
+    var veces = 0;
+    Datos datos() => Datos(
+      veces++ == 0 ? [lista[2]] : lista,
+      Director('Ernesto', 'Mayor general', DateTime.utc(2026, 8, 16), '557-26'),
+      DateTime.utc(2026, 12, 28),
+    );
+    await t.pumpWidget(MaterialApp(home: Inicio(cargador: () async => datos())));
+    await t.pumpAndSettle();
+    await t.tap(find.text('Todas'));
+    await t.pumpAndSettle();
+    expect(find.text('Policía apresa a dos'), findsNothing);
+    await t.pump(const Duration(minutes: 5));
+    await t.pumpAndSettle();
+    expect(find.text('Policía apresa a dos'), findsOneWidget);
+  });
+
   for (final ancho in [360.0, 1200.0]) {
     testWidgets('vistas y búsqueda a $ancho px', (t) async {
       await initializeDateFormatting('es');

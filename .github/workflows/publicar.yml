@@ -1,7 +1,9 @@
 name: Recoger noticias y publicar
 on:
   schedule:
-    - cron: "17 * * * *" # cada hora
+    # Cada 40 minutos: 0:07, 0:47, 1:27, 2:07, 2:47, 3:27... (cron no admite "cada 40" en una línea)
+    - cron: "7,47 */2 * * *"
+    - cron: "27 1-23/2 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -38,10 +40,17 @@ jobs:
           flutter-version: 3.50.4
           cache: true
       - name: Compilar la app
-        run: >
-          flutter build web --release --base-href "/${{ github.event.repository.name }}/"
-          --dart-define=SUPABASE_URL=${{ secrets.SUPABASE_URL }}
-          --dart-define=SUPABASE_PUBLISHABLE_KEY=${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
+        # VERSION solo cambia cuando cambia el código, no con cada tanda de noticias.
+        run: |
+          V=$(cat lib/*.dart web/index.html web/manifest.json pubspec.lock | sha256sum | cut -c1-10)
+          flutter build web --release --base-href "/${GITHUB_REPOSITORY#*/}/" --dart-define=VERSION=$V \
+            --dart-define=SUPABASE_URL=${{ secrets.SUPABASE_URL }} \
+            --dart-define=SUPABASE_PUBLISHABLE_KEY=${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
+          echo "$V" > build/web/version.txt
+          # El navegador guarda los archivos 10 minutos: con ?v= pide los de esta versión.
+          sed -i "s/flutter_bootstrap.js\"/flutter_bootstrap.js?v=$V\"/" build/web/index.html
+          sed -i "s/\"mainJsPath\":\"main.dart.js\"/\"mainJsPath\":\"main.dart.js?v=$V\"/" build/web/flutter_bootstrap.js
+          grep -q "bootstrap.js?v=$V" build/web/index.html && grep -q "main.dart.js?v=$V" build/web/flutter_bootstrap.js
       - uses: actions/upload-pages-artifact@v3
         with:
           path: build/web
