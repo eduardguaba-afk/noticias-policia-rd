@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-30T03:35:15.151060+00:00",
+"actualizado": "2026-12-30T06:06:39.292656+00:00",
 "director": {
 "nombre": "Ernesto Rafael Rodríguez García",
 "rango": "Mayor general",
@@ -8,6 +8,7 @@
 },
 "noticias": [
 {
+"imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/PN-refuerza-seguridad-en-Puerto-Plata-con-operativo.jpg.jpeg?fit=400%2C340&quality=100&ssl=1",
 "id": "80029090afeb30c48b18",
 "titulo": "PN refuerza seguridad en Puerto Plata con operativo “Ruta Azul”",
 "url": "https://elnuevodiario.com.do/pn-refuerza-seguridad-en-puerto-plata-con-operativo-ruta-azul/",
@@ -15,7 +16,6 @@
 "dominio": "elnuevodiario.com.do",
 "resumen": "",
 "publicada": "2026-12-30T02:55:21+00:00",
-"imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/PN-refuerza-seguridad-en-Puerto-Plata-con-operativo.jpg.jpeg?fit=400%2C340&quality=100&ssl=1",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -68,6 +68,18 @@
 "sobre_director": false
 },
 {
+"id": "c66392360a7831f945c2",
+"titulo": "Reforma código trabajo y otras leyes pendientes en el Congreso",
+"url": "https://www.diariolibre.com/politica/congreso-nacional/2026/12/30/reforma-codigo-trabajo-y-otras-leyes-pendientes-en-el-congreso/3761480",
+"medio": "Diario Libre",
+"dominio": "diariolibre.com",
+"resumen": "El Congreso se encamina hacia 2027 con una agenda legislativa marcada por viejas deudas y nuevos compromisos. Varias reformas consideradas necesarias para actualizar el marco legal dominicano concluirán 2026 sin…",
+"publicada": "2026-12-30T00:01:00+00:00",
+"imagen": "https://resources.diariolibre.com/images/2026/12/29/reforma-codigo-trabajo-y-otras-leyes-pendientes-en-el-congreso-4fb8bd85-focus-0-0-400-300.jpg",
+"tema": "Reforma y formación",
+"sobre_director": false
+},
+{
 "id": "1dda64be0a8fb2756367",
 "titulo": "Policía Nacional junto al Ministerio Público ocupa 2,928 puñales, una pistola y equipos industriales durante allanamiento en Bonao",
 "url": "https://www.policianacional.gob.do/policia-nacional-junto-al-ministerio-publico-ocupa-2928-punales-una-pistola-y-equipos-industriales-durante-allanamiento-en-bonao/",
@@ -104,6 +116,18 @@
 "sobre_director": false
 },
 {
+"id": "4af1c974e86e34292194",
+"titulo": "El 2026 está a punto de convertirse en pasado",
+"url": "https://www.diariolibre.com/opinion/agora/2026/12/29/el-2026-esta-a-punto-de-convertirse-en-pasado/3761624",
+"medio": "Diario Libre",
+"dominio": "diariolibre.com",
+"resumen": "El 2026 está a punto de convertirse en pasado, pero no todo lo ocurrido durante estos doce meses debería quedar sepultado entre las celebraciones , los fuegos artificiales y las promesas de un nuevo comienzo . Hay…",
+"publicada": "2026-12-29T23:00:00+00:00",
+"imagen": "https://resources.diariolibre.com/images/2026/12/29/eaca12e4-4119-4a0d-9686-50e1d081bacb-127b130e-focus-0-0-400-300.png",
+"tema": "Institucional y otras",
+"sobre_director": false
+},
+{
 "imagen": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/29/6b3439ff0dc7c.jpeg",
 "id": "13772fd41997b5dd725e",
 "titulo": "¡Casi 3,000 puñales! Policía desmantela fábrica clandestina de armas blancas en Bonao",
@@ -116,6 +140,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2025/11/DUVAL-MODESTO-1966.jpeg",
 "id": "8b913ab97e9dcad93d02",
 "titulo": "Mi experiencia como pasante de la Policía Cibernética",
 "url": "https://elnuevodiario.com.do/mi-experiencia-como-pasante-de-la-policia-cibernetica/",
@@ -123,7 +148,6 @@
 "dominio": "elnuevodiario.com.do",
 "resumen": "",
 "publicada": "2026-12-29T22:45:03+00:00",
-"imagen": "https://nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2025/11/DUVAL-MODESTO-1966.jpeg",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
@@ -152,6 +176,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://eldia.com.do/wp-content/uploads/2021/02/cadaver-web.webp",
 "id": "9d338f137884134e5270",
 "titulo": "República Dominicana proyecta cerrar el año con tasa de 7.4 homicidios por cada 100 mil habitantes",
 "url": "https://eldia.com.do/republica-dominicana-proyecta-cerrar-el-ano-con-tasa-de-7-4-homicidios-por-cada-100-mil-habitantes/",
@@ -159,7 +184,6 @@
 "dominio": "eldia.com.do",
 "resumen": "Este artículo fue publicado originalmente en El Día . República Dominicana proyecta cerrar el año 2026 con una tasa aproximada de 7.4 homicidios por cada 100,000 habitantes, uno de los indicadores más bajos de la…",
 "publicada": "2026-12-29T21:24:00+00:00",
-"imagen": "https://eldia.com.do/wp-content/uploads/2021/02/cadaver-web.webp",
 "tema": "Seguridad ciudadana",
 "sobre_director": false
 },
@@ -464,6 +488,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://resources.diariolibre.com/images/2026/12/29/busqueda-del-capitan-john-eric-castillo-albuquerque-sigue-sin-resultados-9c14f8ab-focus-min0.01-0.33-400-300.jpg",
 "id": "9b7cb453a19d539539b2",
 "titulo": "Búsqueda de capitán John Eric Castillo Albuquerque sigue sin resultado",
 "url": "https://www.diariolibre.com/actualidad/sucesos/2026/12/29/busqueda-de-capitan-john-eric-castillo-albuquerque-sigue-sin-resultado/3761210",
@@ -471,11 +496,11 @@
 "dominio": "diariolibre.com",
 "resumen": "Treinta y tres días después de que Ovanny Michel Quezada y su hijo de dos años fueran encontrados sin vida en su apartamento, en el sector Los Ríos , del Distrito Nacional, continúa sin conocerse el paradero del capitán…",
 "publicada": "2026-12-29T11:41:00+00:00",
-"imagen": "https://resources.diariolibre.com/images/2026/12/29/busqueda-del-capitan-john-eric-castillo-albuquerque-sigue-sin-resultados-9c14f8ab-focus-min0.01-0.33-400-300.jpg",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
 {
+"imagen": "https://resources.diariolibre.com/images/2026/12/29/costa-de-marfil-comienza-a-desplegar-750-militares-en-haiti-4a54f99a-focus-0-0-400-300.jpg",
 "id": "e08157355108164d9c95",
 "titulo": "Costa de Marfil comienza a desplegar 750 militares en Haití",
 "url": "https://www.diariolibre.com/mundo/haiti/2026/12/29/costa-de-marfil-comienza-a-desplegar-750-militares-en-haiti/3761165",
@@ -483,7 +508,6 @@
 "dominio": "diariolibre.com",
 "resumen": "Costa de Marfil inició este martes el despliegue de aproximadamente 750 militares hacia Haití para reforzar la Fuerza de Represión de Pandillas ( FRG ), en una nueva etapa de la movilización internacional destinada a…",
 "publicada": "2026-12-29T10:51:00+00:00",
-"imagen": "https://resources.diariolibre.com/images/2026/12/29/costa-de-marfil-comienza-a-desplegar-750-militares-en-haiti-4a54f99a-focus-0-0-400-300.jpg",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
@@ -668,6 +692,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://resources.diariolibre.com/images/2026/12/29/feminicidio-en-san-cristobal-mujer-muere-a-manos-de-su-pareja-4b317bbb-focus-min0.06-0.19-400-300.jpg",
 "id": "ec1ef760efb574255fc0",
 "titulo": "Feminicidio en San Cristóbal: Yuderki Matos vivió relación de control",
 "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/28/feminicidio-en-san-cristobal-yuderki-matos-vivio-relacion-de-control/3760673",
@@ -675,7 +700,6 @@
 "dominio": "diariolibre.com",
 "resumen": "Yuderkis Matos Caminero , de 42 años, tenía apenas tres meses conviviendo con su pareja , Tamarqui Paula Araujo , de 43, quien la mató de varios disparos la noche del domingo en Bajos de Haina , provincia San Cristóbal.…",
 "publicada": "2026-12-28T19:42:00+00:00",
-"imagen": "https://resources.diariolibre.com/images/2026/12/29/feminicidio-en-san-cristobal-mujer-muere-a-manos-de-su-pareja-4b317bbb-focus-min0.06-0.19-400-300.jpg",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
