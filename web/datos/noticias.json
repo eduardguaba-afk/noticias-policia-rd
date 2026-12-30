@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-30T14:16:52.094722+00:00",
+"actualizado": "2026-12-30T20:20:36.401044+00:00",
 "director": {
 "nombre": "Ernesto Rafael Rodríguez García",
 "rango": "Mayor general",
@@ -8,6 +8,163 @@
 },
 "noticias": [
 {
+"id": "1f90705055fd6b540786",
+"titulo": "Director de la Policía entrega vivienda a cabo que perdió su hogar en incendio",
+"url": "https://cdn.com.do/nacionales/policia-entrega-vivienda-a-cabo-que-perdio-su-hogar-en-incendio/",
+"medio": "CDN",
+"dominio": "cdn.com.do",
+"resumen": "La Policía Nacional entregó una vivienda al cabo Erasmin Moreta y su familia, cuyo hogar quedó destruido por un incendio en septiembre.",
+"publicada": "2026-12-30T19:39:11+00:00",
+"imagen": "https://cdn.com.do/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-2.09.19-PM-1-480x270.webp",
+"tema": "Institucional y otras",
+"sobre_director": true
+},
+{
+"id": "d223ba0bc824354aa6dd",
+"titulo": "Policía vigilará despedida de año en Times Square debido al riesgo por la guerra con Irán",
+"url": "https://noticiassin.com/estados-unidos/2026/12/30/times-square-refuerza-seguridad-en-nochevieja-por-guerra-con-iran-2198183/",
+"medio": "Noticias SIN",
+"dominio": "noticiassin.com",
+"resumen": "Nueva York desplegará miles de policías y tecnología en Times Square ante el riesgo elevado por la guerra con Irán.",
+"publicada": "2026-12-30T19:15:31+00:00",
+"imagen": "",
+"tema": "Institucional y otras",
+"sobre_director": false
+},
+{
+"id": "c3c8d649d4861b5aea4b",
+"titulo": "Tipo hiere a cinco policías en Washington Heights",
+"url": "https://remolacha.net/2026/12/tipo-hiere-a-cinco-policias-en-washington-heights/",
+"medio": "Remolacha",
+"dominio": "remolacha.net",
+"resumen": "Nueva York.— Casi media docena de agentes de la policía de Nueva York resultaron heridos durante un incidente con un hombre de 36 años que actuaba de forma errática y armado con un cuchillo en Washington Heights, en…",
+"publicada": "2026-12-30T18:21:31+00:00",
+"imagen": "https://i0.wp.com/remolacha.net/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-30-143744.png?resize=200%2C138&ssl=1",
+"tema": "Institucional y otras",
+"sobre_director": false
+},
+{
+"id": "d876df821be4ff9fb67b",
+"titulo": "Fuerza de Tarea Conjunta destaca reducción de 43.9 % en la tasa de homicidios desde 2022",
+"url": "https://www.policianacional.gob.do/fuerza-de-tarea-conjunta-destaca-reduccion-de-43-9-en-la-tasa-de-homicidios-desde-2022/",
+"medio": "Policía Nacional RD",
+"dominio": "policianacional.gob.do",
+"resumen": "-La tasa acumulada pasó de 13.20 en 2022 a 7.40 en diciembre de 2026, mientras que el 85.7 % de las demarcaciones del país mantiene indicadores de un solo dígito. La Fuerza de Tarea Conjunta destacó los avances…",
+"publicada": "2026-12-30T18:08:51+00:00",
+"imagen": "https://www.policianacional.gob.do/wp-content/uploads/2026/04/3f3473ce-3655-4040-b599-82779cd637a6-300x217.jpeg",
+"tema": "Seguridad ciudadana",
+"sobre_director": false
+},
+{
+"id": "4bddf9f803f072acc458",
+"titulo": "Vainas ocupadas durante allanamientos en Esperanza",
+"url": "https://remolacha.net/2026/12/vainas-ocupadas-durante-allanamientos-en-esperanza/",
+"medio": "Remolacha",
+"dominio": "remolacha.net",
+"resumen": "La Policía Nacional ocupó cinco armas de fuego, municiones, cargadores y otros objetos durante cuatro allanamientos realizados en distintos sectores del municipio de Esperanza, provincia Valverde, en los que fueron…",
+"publicada": "2026-12-30T17:57:04+00:00",
+"imagen": "https://i0.wp.com/remolacha.net/wp-content/uploads/2026/12/armas-esperanza-200x158.jpg?resize=200%2C158&ssl=1",
+"tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
+"id": "fd186702448e1648180a",
+"titulo": "Ocupan armas de fuego y otros objetos durante allanamientos en Esperanza; tres detenidos",
+"url": "https://n.com.do/2026/12/30/ocupan-armas-de-fuego-y-otros-objetos-durante-allanamientos-en-esperanza-tres-detenidos/",
+"medio": "N Digital",
+"dominio": "n.com.do",
+"resumen": "La Policía Nacional ocupó cinco armas de fuego, municiones, cargadores y otros objetos durante cuatro allanamientos realizados en distintos sectores del municipio de Esperanza, provincia Valverde, en los que fueron…",
+"publicada": "2026-12-30T17:26:17+00:00",
+"imagen": "",
+"tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
+"id": "4455f4baaa80d769c474",
+"titulo": "PN arresta a hombre acusado de robar RD$49,200 de un camión distribuidor en San Juan",
+"url": "https://n.com.do/2026/12/30/pn-arresta-a-hombre-acusado-de-robar-rd49200-de-un-camion-distribuidor-en-san-juan/",
+"medio": "N Digital",
+"dominio": "n.com.do",
+"resumen": "La Policía Nacional apresó a Domingo Polanco, alias «Dominguito La Chercha», de 32 años, acusado de sustraer RD$49,200 en efectivo del interior de un camión perteneciente a una empresa distribuidora, en un hecho…",
+"publicada": "2026-12-30T17:08:40+00:00",
+"imagen": "",
+"tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
+"id": "a3e97bd3ab2b5f42993c",
+"titulo": "Policía Nacional intensificará labores preventivas durante las festividades de Año Nuevo",
+"url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZFVRN1g1OExvenF2VzlXR3BMaF9jU3FVLUZEd280UGJybFJvamxmYlQ5bTZXYnF3NFVnZEFHanJjX2xseGxHRHFwMnZEeFdkbm9adHdLY3BoWlpsekFwbERTVHhWdlh4V1RqVEhIZ2RDVF9LV2NETTNDYjA0RlRXLXRaUUJnNmtGUF9FMFVkVDJXOGp2SkxKRUI2aWlWaHd0OVZFZ0pveGdCUWU5LW4wQTM5QjFiUTRlTGlmR3RSU2FqQVZQZDlGNzRueXNmeE3SAc8BQVVfeXFMTmRVUTdYNThMb3pxdlc5V0dwTGhfY1NxVS1GRHdvNFBicmxSb2psZmJUOW02V2JxdzRVZ2RBR2pyY19sbHhsR0RxcDJ2RHhXZG5vWnR3S2NwaFpabHpBcGxEU1R4VnZYeFdUalRISGdkQ1RfS1djRE0zQ2IwNEZUVy10WlFCZzZrRlBfRTBVZFQyVzhqdkpMSkVCNmlpVmh3dDlWRWdKb3hnQlFlOS1uMEEzOUIxYlE0ZUxpZkd0UlNhakFWUGQ5Rjc0bnlzZnhN?oc=5",
+"medio": "Acento",
+"dominio": "acento.com.do",
+"resumen": "",
+"publicada": "2026-12-30T15:48:37+00:00",
+"imagen": "",
+"tema": "Institucional y otras",
+"sobre_director": false
+},
+{
+"id": "8ed5bd12176e9e52f251",
+"titulo": "Policía desmantela centro de bebidas adulteradas en Miches",
+"url": "https://cdn.com.do/nacionales/policia-desmantela-centro-de-bebidas-adulteradas-en-miches/",
+"medio": "CDN",
+"dominio": "cdn.com.do",
+"resumen": "",
+"publicada": "2026-12-30T15:43:34+00:00",
+"imagen": "https://cdn.com.do/wp-content/uploads/2026/12/Fabricacion-de-bebidas.jpg-480x270.webp",
+"tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
+"id": "ee141b12385bf0bde0e1",
+"titulo": "Más de mil agentes refuerzan patrullaje y vigilancia policial en Puerto Plata",
+"url": "https://elnuevodiario.com.do/mas-de-mil-agentes-refuerzan-patrullaje-y-vigilancia-policial-en-puerto-plata/",
+"medio": "El Nuevo Diario",
+"dominio": "elnuevodiario.com.do",
+"resumen": "",
+"publicada": "2026-12-30T15:26:55+00:00",
+"imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/La-Direccion-Regional-Norte-de-la-Policia-Nacional-Foto-Fuente-Externa-2.jpeg?fit=400%2C300&quality=100&ssl=1",
+"tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
+"id": "c615928387430b72010b",
+"titulo": "Policía localiza a empresario desaparecido en Santiago",
+"url": "https://remolacha.net/2026/12/ysmael-alejandro-jimenez/",
+"medio": "Remolacha",
+"dominio": "remolacha.net",
+"resumen": "La Policía Nacional informó que, tras una ardua labor de seguimiento e investigación, logró localizar en buen estado físico al empresario Ysmael Alejandro Jiménez, reportado como desaparecido en redes sociales. El…",
+"publicada": "2026-12-30T14:43:40+00:00",
+"imagen": "https://i0.wp.com/remolacha.net/wp-content/uploads/2026/12/Ysmael-Alejandro-Jimenez.png?resize=300%2C251&ssl=1",
+"tema": "Seguridad ciudadana",
+"sobre_director": false
+},
+{
+"id": "05a224d38776ea674f8a",
+"titulo": "PN localiza en Santiago a empresario reportado como desaparecido en redes sociales",
+"url": "https://cdn.com.do/nacionales/pn-localiza-en-santiago-a-empresario-reportado-como-desaparecido/",
+"medio": "CDN",
+"dominio": "cdn.com.do",
+"resumen": "",
+"publicada": "2026-12-30T14:34:52+00:00",
+"imagen": "https://cdn.com.do/wp-content/uploads/2026/12/Policia-advierte-que-no-permitira-aguinaldos-ni-fiestas-navidenas-sin-autorizacion-480x270.webp",
+"tema": "Seguridad ciudadana",
+"sobre_director": false
+},
+{
+"id": "f77fd90946bcf46c95cd",
+"titulo": "PN localiza sano y salvo a empresario desaparecido en Santiago",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLXlRaDE2M2xlTmFzdmVWc0d2cXQ4X1MxY3ZQYlRnX2Y3SjBXV2xndzRVTFpzYk9vR05wdUtwSkdiWDNkNk5rRTZxTkR6ekc2ejJCdXBSZGh1MmctX3R4aEJTSmc4cU45cnItSE1XRC05V013ZEd6WEVaUm5HV3JKc2RGT3ZFaHBRMkptblkzQlFxeFR1QlE?oc=5",
+"medio": "N Digital",
+"dominio": "n.com.do",
+"resumen": "",
+"publicada": "2026-12-30T14:20:35+00:00",
+"imagen": "",
+"tema": "Seguridad ciudadana",
+"sobre_director": false
+},
+{
+"imagen": "https://n.com.do/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-3.47.27-PM-709x1024.jpeg",
 "id": "377110609d8455dfa555",
 "titulo": "Policía entrega al Conani a niña de 10 años reportada como extraviada en Puñal",
 "url": "https://n.com.do/2026/12/30/policia-localiza-nina-extraviada-punal-conani/",
@@ -15,7 +172,6 @@
 "dominio": "n.com.do",
 "resumen": "La Policía Nacional localizó a una niña de 10 años reportada como extraviada en el municipio de Puñal, provincia Santiago, y la entregó al Conani. Según las informaciones preliminares, la niña deambulaba la noche del 24…",
 "publicada": "2026-12-30T13:18:19+00:00",
-"imagen": "https://n.com.do/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-3.47.27-PM-709x1024.jpeg",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
@@ -44,6 +200,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://cdn.com.do/wp-content/uploads/2026/12/Policia-advierte-que-no-permitira-aguinaldos-ni-fiestas-navidenas-sin-autorizacion-480x270.webp",
 "id": "c6b6cabe23cdaab2fd84",
 "titulo": "Policía Nacional localiza y protege a niña de 10 años extraviada en Puñal, Santiago",
 "url": "https://cdn.com.do/nacionales/policia-protege-a-nina-de-10-anos-extraviada-en-punal/",
@@ -51,8 +208,31 @@
 "dominio": "cdn.com.do",
 "resumen": "La Policía encontró a la niña de 10 años deambulando en Puñal, la llevó a evaluación médica y la entregó bajo resguardo de CONANI.",
 "publicada": "2026-12-30T12:58:08+00:00",
-"imagen": "https://cdn.com.do/wp-content/uploads/2026/12/Policia-advierte-que-no-permitira-aguinaldos-ni-fiestas-navidenas-sin-autorizacion-480x270.webp",
 "tema": "Institucional y otras",
+"sobre_director": false
+},
+{
+"id": "c26f842fb29270afcbe5",
+"titulo": "Autoridades piden evitar disparos al aire y prudencia en Año Nuevo",
+"url": "https://www.diariolibre.com/actualidad/nacional/2026/12/30/autoridades-piden-evitar-disparos-al-aire-y-prudencia-en-ano-nuevo/3762242",
+"medio": "Diario Libre",
+"dominio": "diariolibre.com",
+"resumen": "A pocas horas de despedir el 2026, las autoridades reforzaron su llamado a la ciudadanía a evitar los disparos al aire , el exceso de velocidad y la conducción bajo los efectos del alcohol , ante los riesgos que…",
+"publicada": "2026-12-30T12:48:00+00:00",
+"imagen": "https://resources.diariolibre.com/images/2026/12/30/autoridades-piden-evitar-disparos-al-aire-y-prudencia-en-ano-nuevo-96966798-focus-0-0-400-300.jpg",
+"tema": "Institucional y otras",
+"sobre_director": false
+},
+{
+"id": "0e31c66b8a3215eb1954",
+"titulo": "El COE refuerza operativo de Año Nuevo 2027 con 40 ambulancias",
+"url": "https://www.diariolibre.com/actualidad/nacional/2026/12/30/el-coe-refuerza-operativo-de-ano-nuevo-2027-con-40-ambulancias/3762207",
+"medio": "Diario Libre",
+"dominio": "diariolibre.com",
+"resumen": "Con el incremento de los desplazamientos por las celebraciones de Año Nuevo , el Centro de Operaciones de Emergencias ( COE ) reforzó su dispositivo de asistencia con 40 ambulancias adicionales, con las que eleva a 667…",
+"publicada": "2026-12-30T12:07:00+00:00",
+"imagen": "https://resources.diariolibre.com/images/2026/12/30/el-coe-refuerza-operativo-de-ano-nuevo-2027-con-667-ambulancias-1db8d6a5-focus-min0.07-0.24-400-300.jpg",
+"tema": "Operativos y capturas",
 "sobre_director": false
 },
 {
@@ -68,6 +248,30 @@
 "sobre_director": false
 },
 {
+"id": "7a1b152f2cc459c9e6e6",
+"titulo": "PN ultima hombre que mantuvo en cautiverio por más de siete horas a integrantes de su familia en Santiago",
+"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcW1LT1NMU2FjSExPbUVOS3VfVHNVYTNMR3RrOXhUc2xPMHFaWEh5cXJVZEE5SUVIWWEtQkYwbTRWYU9YbFIxclA4enQ0N2RJODRWR1dweU1FbmJSQ1dLckFhRHRjd3VfdjZwUC1zMEZLRndaQWlSekdDc3c2ckFROXQ0Ql9yaXd2XzdyR2JNdFRQUFJJd2VKZ1RBaW1yWkM3QU5zZWs5Vi1xY0xtWFJTb09Yc3lQd0ctS3lUeU9iZ9IBxwFBVV95cUxPRjlPWHlCOHlwNTB1RjREY3gxSTVibFZjczdIZ3RMdGFmbnhLY3VZdEVpSFo4OEM0ZVR4aW9idWVvelFSUTNyUGZZZVlIRDVBMUtmaXJCbk9STHMtWGpLV2pWVWZqRXB0a2VQZFc0YlpGU2RxZjZSbjBCeWw5YUtreXBfelVIZFdweENtTU5vanBxLTdUcmVGUGRFYVJHMXdsdjRpT3dEajhjdE53bnJtZ3NuSGZOaFhpVFBCQUxEWnFWRXV3ZWRN?oc=5",
+"medio": "CDN",
+"dominio": "cdn.com.do",
+"resumen": "",
+"publicada": "2026-12-30T10:44:42+00:00",
+"imagen": "",
+"tema": "Institucional y otras",
+"sobre_director": false
+},
+{
+"id": "c1d602affaf8c157651f",
+"titulo": "Identifican a los policías muertos en Puerto Rico",
+"url": "https://www.diariolibre.com/usa/actualidad/2026/12/30/identifican-a-los-policias-muertos-en-puerto-rico/3762046",
+"medio": "Diario Libre",
+"dominio": "diariolibre.com",
+"resumen": "La Policía de Puerto Rico identificó este miércoles a dos policías, entre ellos, un sargento de 41 años , encontrados muertos \"en circunstancias compatibles con un posible caso de asesinato-suicidio \" en una residencia…",
+"publicada": "2026-12-30T10:07:00+00:00",
+"imagen": "https://resources.diariolibre.com/images/2026/12/30/identifican-a-los-policias-muertos-en-puerto-rico-2e33a06e-focus-0-0-400-300.jpg",
+"tema": "Agentes muertos o heridos",
+"sobre_director": false
+},
+{
 "id": "c1785609c75934fa3d6d",
 "titulo": "Policía entrega a dos hermanos acusados de matar agente de DNCD",
 "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOEZqM3ljQzZSMjR3cXRDa29DT3c0S2JZcDVBY1dPeGdLYXVNTEpJYkthbndCdnZIWlhWcFpuYkg2NG9FWXRqNTZYbGtfU28tWVF4WEl4Y1J4MzZrOWxQUjRzZlVuc0JFYm83S1huUFgwbHhUYkJmYVVGeGV5T3JQX2Y2VGlfVFI0Y0k0ZnJXRWd4RFBHOXZJck9SNjRIZHYwUGlfcg?oc=5",
@@ -80,6 +284,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "ba376e3f7ac87f806716",
 "titulo": "Video: matan estudiante de medicina durante forcejeo entre policías y motoconchistas",
 "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ3AyaUVfOUpweTd4dkIxZzgzS1VnUjVRMGNvTVRXMUY3bW9OUFd1c0sxa3lobnJwR3BneEx2eHhFMnZmVnJFcEpxenVnNVZCX0JFSW95WlJpUW9JRlIyZU1XY2MyQjZERGp4enFrUDZZdy13OFZxUDlraVhCbk9kMldhTlp1V0NnWF9ZeTlBWU8zbVlXNVo0RVdvTXAwMHVoZ3F6ZjBxa9IBrwFBVV95cUxOMHg2VzctWkZKR21TU1hXNExJRHNJc21JTTNGRHFWUlBFRDluVVJ1d3FEa2VzVzluZmhlaFJUcDRBUnRYQTRyNW9pNXIzckZWY0pHMWNIcHdLVFhwTVdjWWhYbjUyZm01RXRTeXRocW50WExieENQaG9RcU5yX0RiMUFIVzdWZm52ODFtSXhRalZHamhFSkJkUFdVQnYyLTd4MkZONXoySTRrWWxzWkxZ?oc=5",
@@ -87,7 +292,6 @@
 "dominio": "cdn.com.do",
 "resumen": "",
 "publicada": "2026-12-30T04:44:08+00:00",
-"imagen": "",
 "tema": "Seguridad ciudadana",
 "sobre_director": false
 },
@@ -128,6 +332,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "b675745c4fab94ce0e55",
 "titulo": "Riña con armas blancas deja tres heridos bajo custodia policial en Esperanza",
 "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVmY2T2tvbi1IQU9jRllHeEx3NVdwdTBodU9uUjg4dmR5enRoX1VjUUlsSmdpQzkwZjc0bTFQXzhrSmNublFsZTFQUGtkMUR3NFpNMTFuQW5RQmRweFFTZFJZUHJHSklGTkFYOEZ2T2ZtVklVbk9lSXRPRTA4MFVlVkNySmZDTHEzMTNudWt2dk1HNGpGZ1gxbEVoSjZWaWdEbXhwVFJB?oc=5",
@@ -135,7 +340,6 @@
 "dominio": "elseis.do",
 "resumen": "",
 "publicada": "2026-12-30T01:42:29+00:00",
-"imagen": "",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -308,6 +512,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://resources.diariolibre.com/images/2026/12/30/pn-desmantela-fabrica-de-armas-blancas-en-bonao-y-ocupa-2928-punales-4a8931d7-focus-0-0-400-300.jpg",
 "id": "7961aa83a8fdc1ff3ec5",
 "titulo": "PN desmantela fábrica de armas blancas en Bonao y ocupa 2,928 puñales",
 "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/29/pn-desmantela-fabrica-de-armas-blancas-en-bonao-y-ocupa-2928-punales/3761706",
@@ -315,7 +520,6 @@
 "dominio": "diariolibre.com",
 "resumen": "Un taller dedicado a la fabricación de armas blancas en el sector Las Montañas , en Bonao , provincia Monseñor Nouel, fue desmantelado por miembros de la Policía Nacional y el Ministerio Público. En el lugar fueron…",
 "publicada": "2026-12-29T20:55:00+00:00",
-"imagen": "https://resources.diariolibre.com/images/2026/12/30/pn-desmantela-fabrica-de-armas-blancas-en-bonao-y-ocupa-2928-punales-4a8931d7-focus-0-0-400-300.jpg",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -644,6 +848,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://resources.diariolibre.com/images/2026/12/28/la-navidad-une-a-vecinos-que-transforman-sus-calles-con-luces-102af5d7-focus-0-0-400-300.jpg",
 "id": "2509b34b0660f69a0565",
 "titulo": "La Navidad une a vecinos que transforman sus calles con luces",
 "url": "https://www.diariolibre.com/actualidad/ciudad/2026/12/29/la-navidad-une-a-vecinos-que-transforman-sus-calles-con-luces/3760487",
@@ -651,7 +856,6 @@
 "dominio": "diariolibre.com",
 "resumen": "Los barrios del Distrito Nacional lucen este año más coloridos que en temporadas navideñas anteriores, gracias a la iniciativa de sus residentes , comerciantes y organizaciones comunitarias, que se han unido para…",
 "publicada": "2026-12-29T00:02:00+00:00",
-"imagen": "https://resources.diariolibre.com/images/2026/12/28/la-navidad-une-a-vecinos-que-transforman-sus-calles-con-luces-102af5d7-focus-0-0-400-300.jpg",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
@@ -668,6 +872,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "cec87283101eb6fadd09",
 "titulo": "República Dominicana: Policía reforzará la vigilancia preventiva en todo el país durante el recibimiento de 2027",
 "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPc0RQUEo5QkQ5WTVQOVpuem5YUGVPZ3d4MXBXQ09leGRHMnlVVlIzNUQ2UDBkc2NTXzMzV1d6dS1sdkp6c2dVZXN2V3BwTGptd1lZS1NsWTlBME9hYnlTYkl0WFdJOGpxUzktQzRCUE5SUGZ1VmY4NTFXRXdfWjFlWjN1OEg1NWI0YnMtSnNVcXBjU1locUhMZ1FGZ19KMnhhdkE3VTVyMmhHSXdfb1EwWGZJMnZfTU1uSGZjeVBENVBxbHRsejRnSW5vaExEdl9WRHh4cDAtMmNrMnR2Q29KeGZUMC0?oc=5",
@@ -675,7 +880,6 @@
 "dominio": "prensamercosur.org",
 "resumen": "",
 "publicada": "2026-12-28T23:52:04+00:00",
-"imagen": "",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
@@ -764,7 +968,6 @@
 "sobre_director": false
 },
 {
-"imagen": "",
 "id": "55df4f1606768c11533a",
 "titulo": "Policía busca a vigilante por brutal agresión a perro en Santo Domingo",
 "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUE0teHJSNENaRjhYUEUyR0RrUzdkZWJRNDRTTVFBWEViYmEzMGN5Tm4zazNmaW1GdV9sRmg5OUktb3hsbmtHYlFBUGZNLXlKOE5NZGNwV21pNkhWQkl6STE2eXRLYmNKTDNZTEdXYTMxVUpYa09ITzFBTlpqdC0zelVmYkkteEN0TjFfUmI0SzJUc0JObXB6Vy1nS3djVHNYbHN1V3AyOGFweFFzNnc?oc=5",
@@ -772,6 +975,7 @@
 "dominio": "superregional.com",
 "resumen": "",
 "publicada": "2026-12-28T20:00:37+00:00",
+"imagen": "",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -980,6 +1184,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://www.policianacional.gob.do/wp-content/uploads/2026/12/e02f4ccf-e907-4e40-a5c2-8da7db05cc4b-300x200.jpeg",
 "id": "1e081e5aea80921ea7d4",
 "titulo": "TRAS INTENSAS LABORES DE BÚSQUEDA Y PERSECUCIÓN POLICIAL, SE ENTREGA ALIAS “EL ÑA”, SEÑALADO JUNTO AL NOMBRADO “CHAMPÚ” EN DOBLE HOMICIDIO Y HERIDAS POR ARMA DE FUEGO EN SAN PEDRO DE MACORÍS",
 "url": "https://www.policianacional.gob.do/tras-intensas-labores-de-busqueda-y-persecucion-policial-se-entrega-alias-el-na-senalado-junto-al-nombrado-champu-en-doble-homicidio-y-heridas-por-arma-de-fuego-en-san-pedro-de/",
@@ -987,7 +1192,6 @@
 "dominio": "policianacional.gob.do",
 "resumen": "-ENTREGA ARMA DE FUEGO CALIBRE 9MM A LAS AUTORIDADES. Un hombre señalado como presunto implicado en dos homicidios y varios casos de heridas por arma de fuego, ocurridos en la provincia San Pedro de Macorís, se entregó…",
 "publicada": "2026-12-28T00:36:35+00:00",
-"imagen": "https://www.policianacional.gob.do/wp-content/uploads/2026/12/e02f4ccf-e907-4e40-a5c2-8da7db05cc4b-300x200.jpeg",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
