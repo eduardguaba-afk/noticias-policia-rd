@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-29T23:29:19.002057+00:00",
+"actualizado": "2026-12-30T03:35:15.151060+00:00",
 "director": {
 "nombre": "Ernesto Rafael Rodríguez García",
 "rango": "Mayor general",
@@ -7,6 +7,90 @@
 "decreto": "557-26"
 },
 "noticias": [
+{
+"id": "80029090afeb30c48b18",
+"titulo": "PN refuerza seguridad en Puerto Plata con operativo “Ruta Azul”",
+"url": "https://elnuevodiario.com.do/pn-refuerza-seguridad-en-puerto-plata-con-operativo-ruta-azul/",
+"medio": "El Nuevo Diario",
+"dominio": "elnuevodiario.com.do",
+"resumen": "",
+"publicada": "2026-12-30T02:55:21+00:00",
+"imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/PN-refuerza-seguridad-en-Puerto-Plata-con-operativo.jpg.jpeg?fit=400%2C340&quality=100&ssl=1",
+"tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
+"id": "2280c76dbe229196cf3d",
+"titulo": "Policía desmantela taller clandestino de armas blancas en Bonao",
+"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWjdSXzJ3QlpNNG5Kd0RBRmhKR0xFUEVZOWEydm5LS3B6UHc5TDVPaWRVdS14Mko5TnhlM1AzRTUxLVRlYlhYSXhpbFQyX044dUJxYTgzUldrY255aFY1UGRsWHkxZm4xZ2RScGpiWDVNc1U2M3VoeHB3OXNJSXNQNkpzeE1XVHFybzF0LTdTbkY1ZWF6bFNGSHR4WVdsVzNCVFplcA?oc=5",
+"medio": "Super Regional",
+"dominio": "superregional.com",
+"resumen": "",
+"publicada": "2026-12-30T02:00:11+00:00",
+"imagen": "",
+"tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
+"id": "69c9b56535e78be19a45",
+"titulo": "JOSE MIGUEL DEÑO CABRERA-40230488278",
+"url": "https://www.policianacional.gob.do/jose-miguel-deno-cabrera-40230488278/",
+"medio": "Policía Nacional RD",
+"dominio": "policianacional.gob.do",
+"resumen": "Se persigue activamente a JOSE MIGUEL DEÑO CABRERA, quien posee una orden de arresto por presunta violación a las disposiciones del Código Penal Dominicano. La orden en su contra fue emitida en fecha 14/05/2026 por la…",
+"publicada": "2026-12-30T01:51:11+00:00",
+"imagen": "",
+"tema": "Institucional y otras",
+"sobre_director": false
+},
+{
+"id": "b675745c4fab94ce0e55",
+"titulo": "Riña con armas blancas deja tres heridos bajo custodia policial en Esperanza",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVmY2T2tvbi1IQU9jRllHeEx3NVdwdTBodU9uUjg4dmR5enRoX1VjUUlsSmdpQzkwZjc0bTFQXzhrSmNublFsZTFQUGtkMUR3NFpNMTFuQW5RQmRweFFTZFJZUHJHSklGTkFYOEZ2T2ZtVklVbk9lSXRPRTA4MFVlVkNySmZDTHEzMTNudWt2dk1HNGpGZ1gxbEVoSjZWaWdEbXhwVFJB?oc=5",
+"medio": "El Seis - Canal 6",
+"dominio": "elseis.do",
+"resumen": "",
+"publicada": "2026-12-30T01:42:29+00:00",
+"imagen": "",
+"tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
+"id": "d97d51a1773e6cf5e002",
+"titulo": "JOSE IGNACIO BEATO TAVERAS-04701716245",
+"url": "https://www.policianacional.gob.do/jose-ignacio-beato-taveras-04701716245/",
+"medio": "Policía Nacional RD",
+"dominio": "policianacional.gob.do",
+"resumen": "Se persigue activamente a JOSE IGNACIO BEATO TAVERAS, quien posee una órden de arresto por presunta violación a las disposiciones del Código Penal Dominicano. La orden en su contrata fue emitida en fecha 16/12/2026, por…",
+"publicada": "2026-12-30T01:03:50+00:00",
+"imagen": "",
+"tema": "Institucional y otras",
+"sobre_director": false
+},
+{
+"id": "1dda64be0a8fb2756367",
+"titulo": "Policía Nacional junto al Ministerio Público ocupa 2,928 puñales, una pistola y equipos industriales durante allanamiento en Bonao",
+"url": "https://www.policianacional.gob.do/policia-nacional-junto-al-ministerio-publico-ocupa-2928-punales-una-pistola-y-equipos-industriales-durante-allanamiento-en-bonao/",
+"medio": "Policía Nacional RD",
+"dominio": "policianacional.gob.do",
+"resumen": "-A través del DINTEL. -La intervención permitió desmantelar un taller de fabricación de armas blancas y dejó siete hombres detenidos, incluido el propietario del establecimiento. Bonao, Monseñor Nouel.– Agentes…",
+"publicada": "2026-12-29T23:34:40+00:00",
+"imagen": "https://www.policianacional.gob.do/wp-content/uploads/2026/12/c558741f-fe91-449e-b77b-f36b20999684-300x169.jpeg",
+"tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
+"id": "5420aa91ae6e8ab7edfa",
+"titulo": "Policía Nacional ocupa RD$154,600 y equipos electrónicos a hombre acusado de venta ilegal de lotería en La Vega",
+"url": "https://www.policianacional.gob.do/policia-nacional-ocupa-rd154600-y-equipos-electronicos-a-hombre-acusado-de-venta-ilegal-de-loteria-en-la-vega/",
+"medio": "Policía Nacional RD",
+"dominio": "policianacional.gob.do",
+"resumen": "La Vega.– La Policía Nacional apresó a un hombre al que sorprendió dedicado a la venta ambulante ilegal de números de lotería, durante un operativo preventivo realizado en el sector Vista Bella, comunidad de Cutupú,…",
+"publicada": "2026-12-29T23:32:49+00:00",
+"imagen": "https://www.policianacional.gob.do/wp-content/uploads/2026/12/1efe7863-692a-4d55-9002-978f90e82042-300x190.jpeg",
+"tema": "Operativos y capturas",
+"sobre_director": false
+},
 {
 "id": "a3bf86031b8356b8d6a7",
 "titulo": "Policía Nacional destaca reducción histórica de homicidios y avances en transformación institucional durante 2026",
@@ -20,6 +104,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/29/6b3439ff0dc7c.jpeg",
 "id": "13772fd41997b5dd725e",
 "titulo": "¡Casi 3,000 puñales! Policía desmantela fábrica clandestina de armas blancas en Bonao",
 "url": "https://elnacional.com.do/nacionales/policiales/3-000-punales-policia-desmantela-fabrica-clandestina-armas-blancas-bonao_590002.html",
@@ -27,8 +112,19 @@
 "dominio": "elnacional.com.do",
 "resumen": "Los agentes ocuparon 1,299 puñales de 7 pulgadas, 802 de 10 pulgadas, 426 prefabricados de 10 pulgadas, 311 de 5 pulgadas y 90 de 12 pulgadas",
 "publicada": "2026-12-29T22:54:45+00:00",
-"imagen": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/29/6b3439ff0dc7c.jpeg",
 "tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
+"id": "8b913ab97e9dcad93d02",
+"titulo": "Mi experiencia como pasante de la Policía Cibernética",
+"url": "https://elnuevodiario.com.do/mi-experiencia-como-pasante-de-la-policia-cibernetica/",
+"medio": "El Nuevo Diario",
+"dominio": "elnuevodiario.com.do",
+"resumen": "",
+"publicada": "2026-12-29T22:45:03+00:00",
+"imagen": "https://nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2025/11/DUVAL-MODESTO-1966.jpeg",
+"tema": "Institucional y otras",
 "sobre_director": false
 },
 {
@@ -92,6 +188,18 @@
 "sobre_director": false
 },
 {
+"id": "7961aa83a8fdc1ff3ec5",
+"titulo": "PN desmantela fábrica de armas blancas en Bonao y ocupa 2,928 puñales",
+"url": "https://www.diariolibre.com/actualidad/nacional/2026/12/29/pn-desmantela-fabrica-de-armas-blancas-en-bonao-y-ocupa-2928-punales/3761706",
+"medio": "Diario Libre",
+"dominio": "diariolibre.com",
+"resumen": "Un taller dedicado a la fabricación de armas blancas en el sector Las Montañas , en Bonao , provincia Monseñor Nouel, fue desmantelado por miembros de la Policía Nacional y el Ministerio Público. En el lugar fueron…",
+"publicada": "2026-12-29T20:55:00+00:00",
+"imagen": "https://resources.diariolibre.com/images/2026/12/30/pn-desmantela-fabrica-de-armas-blancas-en-bonao-y-ocupa-2928-punales-4a8931d7-focus-0-0-400-300.jpg",
+"tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
 "imagen": "https://cdn.com.do/wp-content/uploads/2026/12/Policia-arresta-a-hombre-investigado-480x270.webp",
 "id": "0724aa48f24d77021c56",
 "titulo": "Policía arresta a hombre investigado por presunta explotación sexual de adolescente de 15 años",
@@ -116,6 +224,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://eldia.com.do/wp-content/uploads/2026/12/Creadores-detenidos-PN.webp",
 "id": "dcdd4aed170f03bc11af",
 "titulo": "Policía arresta hombre acusado de amenazar y chantajear adolescente para procurar encuentros sexuales",
 "url": "https://eldia.com.do/policia-arresta-a-hombre-acusado-de-amenazar-y-chantajear-a-adolescente-para-procurar-encuentros-sexuales/",
@@ -123,11 +232,11 @@
 "dominio": "eldia.com.do",
 "resumen": "Este artículo fue publicado originalmente en El Día . Santo Domingo. La Policía Nacional arrestó a un hombre investigado por presunta explotación sexual de un adolescente de 15 años, a quien habría sometido a amenazas,…",
 "publicada": "2026-12-29T19:32:28+00:00",
-"imagen": "https://eldia.com.do/wp-content/uploads/2026/12/Creadores-detenidos-PN.webp",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
 {
+"imagen": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/09/24/6ab5c850cec9e.jpeg",
 "id": "2a808655ff6198ce58c9",
 "titulo": "Policía busca a tres personas por muerte a cuchilladas y machetazos de joven",
 "url": "https://elnacional.com.do/nacionales/policiales/policia-busca-tres-personas-muerte-cuchilladas-machetazos-joven_589987.html",
@@ -135,7 +244,6 @@
 "dominio": "elnacional.com.do",
 "resumen": "Frankely Taveras Carrasco fue atacado la noche del 25 de diciembre en el sector Savica; las autoridades exhortan a los señalados a entregarse",
 "publicada": "2026-12-29T19:29:02+00:00",
-"imagen": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/09/24/6ab5c850cec9e.jpeg",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -272,6 +380,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://i0.wp.com/remolacha.net/wp-content/uploads/2026/12/policia-navidad.jpeg?resize=200%2C113&ssl=1",
 "id": "648c5080f9848f8ec5d0",
 "titulo": "USA: Policía de Oregón mata a joven desarmada que iba a casa por Navidad",
 "url": "https://remolacha.net/2026/12/usa-policia-de-oregon-mata-a-joven-desarmada-que-iba-a-casa-por-navidad/",
@@ -279,7 +388,6 @@
 "dominio": "remolacha.net",
 "resumen": "Estados Unidos.–Un policía de Oregón mató a tiros a Katherine Timmerman, de 26 años, que viajaba a su casa para pasar la Navidad con su familia y no andaba armada. Todo pasó el 15 de diciembre en el estacionamiento de ……",
 "publicada": "2026-12-29T15:29:09+00:00",
-"imagen": "https://i0.wp.com/remolacha.net/wp-content/uploads/2026/12/policia-navidad.jpeg?resize=200%2C113&ssl=1",
 "tema": "Muertes y uso de la fuerza",
 "sobre_director": false
 },
@@ -308,6 +416,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "5e94d70b738e32926e81",
 "titulo": "Policía arresta en Tamboril a hombre acusado de sustraer RD$2.7 millones mediante fraude electrónico",
 "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWWlCRTdDTFk2bkRST1I1RmJubmlDeENTUlRydWczZ2Y1WGFkXzEyMTNMQW1QOXVaNGRHWDZESEV3R05TaVJnMElUb0RDLVcwVXNRbEpJWHgxNERTZ0lxc0Q5dkFtbGNHSm9uTndJeDNGZlg5eW54TVdwaU5XdVpPVXVjQ2xQbHBNZmxtcWt2dERZaUkwSVNObjVGVEpfUWdMV3pPeF9vbXBwUEhmbDctQzVqTEFxWm4xMWhVS3h2d2IzQk5fR1h1VHhnV1JqQQ?oc=5",
@@ -315,7 +424,6 @@
 "dominio": "cachicha.com",
 "resumen": "",
 "publicada": "2026-12-29T14:57:36+00:00",
-"imagen": "",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -512,6 +620,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://presidencia.gob.do/sites/default/files/inline-images/WhatsApp%20Image%202026-12-28%20at%203.36.38%20PM%20%281%29.jpeg",
 "id": "8f68f1155c020a774528",
 "titulo": "Presidente Luis Abinader reconoce labor de militares del Batallón de Infantería de Dajabón en la frontera por su compromiso, entrega y sacrificio",
 "url": "https://presidencia.gob.do/noticias/presidente-luis-abinader-reconoce-labor-de-militares-del-batallon-de-infanteria-de-dajabon",
@@ -519,7 +628,6 @@
 "dominio": "presidencia.gob.do",
 "resumen": "Presidente Luis Abinader reconoce labor de militares del Batallón de Infantería de Dajabón en la frontera por su compromiso, entrega y sacrificio yamellrossi 28 de Diciembre 2026 | 16:29 Dajabón.- El presidente Luis…",
 "publicada": "2026-12-28T20:29:45+00:00",
-"imagen": "https://presidencia.gob.do/sites/default/files/inline-images/WhatsApp%20Image%202026-12-28%20at%203.36.38%20PM%20%281%29.jpeg",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
@@ -908,6 +1016,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://www.policianacional.gob.do/wp-content/uploads/2026/12/6bce1b72-113a-491c-94e8-701a09347f01-300x290.jpeg",
 "id": "29315078cbcfab499f44",
 "titulo": "Policía Nacional apresa a hombre señalado por muerte de otro y heridas a una mujer con arma blanca en Las Lagunas, Moca",
 "url": "https://www.policianacional.gob.do/policia-nacional-apresa-a-hombre-senalado-por-muerte-de-otro-y-heridas-a-una-mujer-con-arma-blanca-en-las-lagunas-moca/",
@@ -915,11 +1024,11 @@
 "dominio": "policianacional.gob.do",
 "resumen": "El hecho ocurrió en medio de un conflicto social que se encuentra bajo investigación Moca, provincia Espaillat, 26 de diciembre de 2026.– La Policía Nacional informó sobre el apresamiento de un hombre señalado como…",
 "publicada": "2026-12-26T22:30:39+00:00",
-"imagen": "https://www.policianacional.gob.do/wp-content/uploads/2026/12/6bce1b72-113a-491c-94e8-701a09347f01-300x290.jpeg",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
 {
+"imagen": "https://www.policianacional.gob.do/wp-content/uploads/2026/12/83b97402-ba2d-4451-9e94-ad64f5cfbe33-300x242.jpeg",
 "id": "3de63ab9b3797ec53051",
 "titulo": "Director general de la Policía Nacional comparte cena navideña con 400 agentes y destaca su misión de proteger vidas",
 "url": "https://www.policianacional.gob.do/director-general-de-la-policia-nacional-comparte-cena-navidena-con-400-agentes-y-destaca-su-mision-de-proteger-vidas/",
@@ -927,7 +1036,6 @@
 "dominio": "policianacional.gob.do",
 "resumen": "El director general de la Policía Nacional, mayor general Ernesto Rafael Rodríguez García, compartió la tradicional cena navideña con 400 miembros de la institución en el Palacio Policial, a quienes agradeció su entrega…",
 "publicada": "2026-12-26T22:27:26+00:00",
-"imagen": "https://www.policianacional.gob.do/wp-content/uploads/2026/12/83b97402-ba2d-4451-9e94-ad64f5cfbe33-300x242.jpeg",
 "tema": "Institucional y otras",
 "sobre_director": true
 },
@@ -1244,6 +1352,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://www.policianacional.gob.do/wp-content/uploads/2026/12/9da83457-2732-40d8-92e4-eb165abee270-300x225.jpeg",
 "id": "09dde6609c1926a616f5",
 "titulo": "Policía Nacional refuerza vigilancia preventiva en Santo Domingo Norte y Monte Plata previo a Nochebuena",
 "url": "https://www.policianacional.gob.do/policia-nacional-refuerza-vigilancia-preventiva-en-santo-domingo-norte-y-monte-plata-previo-a-nochebuena/",
@@ -1251,7 +1360,6 @@
 "dominio": "policianacional.gob.do",
 "resumen": "Santo Domingo Norte.– La Policía Nacional intensificó las labores de vigilancia preventiva en sectores estratégicos de Santo Domingo Norte y Monte Plata, como parte del operativo Navidad Segura Cercana a la Gente 2026,…",
 "publicada": "2026-12-23T17:03:48+00:00",
-"imagen": "https://www.policianacional.gob.do/wp-content/uploads/2026/12/9da83457-2732-40d8-92e4-eb165abee270-300x225.jpeg",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
@@ -1316,6 +1424,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://www.policianacional.gob.do/wp-content/uploads/2026/12/a4f51f36-72dd-4c2b-9315-0971cc8844d7-300x207.jpeg",
 "id": "e49fc7b0a0cff5a4b583",
 "titulo": "Director general de la Policía Nacional presente en desfile por el 171 aniversario de la Batalla de Santomé",
 "url": "https://www.policianacional.gob.do/director-general-de-la-policia-nacional-presente-en-desfile-por-el-171-aniversario-de-la-batalla-de-santome/",
@@ -1323,7 +1432,6 @@
 "dominio": "policianacional.gob.do",
 "resumen": "San Juan de la Maguana, R.D. – El director general de la Policía Nacional, mayor general Ernesto Rafael Rodríguez García, estuvo presente este martes en el desfile cívico, militar, policial y estudiantil encabezado por…",
 "publicada": "2026-12-22T21:37:19+00:00",
-"imagen": "https://www.policianacional.gob.do/wp-content/uploads/2026/12/a4f51f36-72dd-4c2b-9315-0971cc8844d7-300x207.jpeg",
 "tema": "Institucional y otras",
 "sobre_director": true
 },
