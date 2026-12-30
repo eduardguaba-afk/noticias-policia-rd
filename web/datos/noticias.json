@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-30T20:20:36.401044+00:00",
+"actualizado": "2026-12-30T20:56:06.949956+00:00",
 "director": {
 "nombre": "Ernesto Rafael Rodríguez García",
 "rango": "Mayor general",
@@ -8,6 +8,7 @@
 },
 "noticias": [
 {
+"imagen": "https://cdn.com.do/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-2.09.19-PM-1-480x270.webp",
 "id": "1f90705055fd6b540786",
 "titulo": "Director de la Policía entrega vivienda a cabo que perdió su hogar en incendio",
 "url": "https://cdn.com.do/nacionales/policia-entrega-vivienda-a-cabo-que-perdio-su-hogar-en-incendio/",
@@ -15,7 +16,6 @@
 "dominio": "cdn.com.do",
 "resumen": "La Policía Nacional entregó una vivienda al cabo Erasmin Moreta y su familia, cuyo hogar quedó destruido por un incendio en septiembre.",
 "publicada": "2026-12-30T19:39:11+00:00",
-"imagen": "https://cdn.com.do/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-2.09.19-PM-1-480x270.webp",
 "tema": "Institucional y otras",
 "sobre_director": true
 },
@@ -80,6 +80,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "4455f4baaa80d769c474",
 "titulo": "PN arresta a hombre acusado de robar RD$49,200 de un camión distribuidor en San Juan",
 "url": "https://n.com.do/2026/12/30/pn-arresta-a-hombre-acusado-de-robar-rd49200-de-un-camion-distribuidor-en-san-juan/",
@@ -87,7 +88,6 @@
 "dominio": "n.com.do",
 "resumen": "La Policía Nacional apresó a Domingo Polanco, alias «Dominguito La Chercha», de 32 años, acusado de sustraer RD$49,200 en efectivo del interior de un camión perteneciente a una empresa distribuidora, en un hecho…",
 "publicada": "2026-12-30T17:08:40+00:00",
-"imagen": "",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -104,6 +104,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://cdn.com.do/wp-content/uploads/2026/12/Fabricacion-de-bebidas.jpg-480x270.webp",
 "id": "8ed5bd12176e9e52f251",
 "titulo": "Policía desmantela centro de bebidas adulteradas en Miches",
 "url": "https://cdn.com.do/nacionales/policia-desmantela-centro-de-bebidas-adulteradas-en-miches/",
@@ -111,11 +112,11 @@
 "dominio": "cdn.com.do",
 "resumen": "",
 "publicada": "2026-12-30T15:43:34+00:00",
-"imagen": "https://cdn.com.do/wp-content/uploads/2026/12/Fabricacion-de-bebidas.jpg-480x270.webp",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
 {
+"imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/La-Direccion-Regional-Norte-de-la-Policia-Nacional-Foto-Fuente-Externa-2.jpeg?fit=400%2C300&quality=100&ssl=1",
 "id": "ee141b12385bf0bde0e1",
 "titulo": "Más de mil agentes refuerzan patrullaje y vigilancia policial en Puerto Plata",
 "url": "https://elnuevodiario.com.do/mas-de-mil-agentes-refuerzan-patrullaje-y-vigilancia-policial-en-puerto-plata/",
@@ -123,7 +124,6 @@
 "dominio": "elnuevodiario.com.do",
 "resumen": "",
 "publicada": "2026-12-30T15:26:55+00:00",
-"imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/La-Direccion-Regional-Norte-de-la-Policia-Nacional-Foto-Fuente-Externa-2.jpeg?fit=400%2C300&quality=100&ssl=1",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -140,6 +140,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://cdn.com.do/wp-content/uploads/2026/12/Policia-advierte-que-no-permitira-aguinaldos-ni-fiestas-navidenas-sin-autorizacion-480x270.webp",
 "id": "05a224d38776ea674f8a",
 "titulo": "PN localiza en Santiago a empresario reportado como desaparecido en redes sociales",
 "url": "https://cdn.com.do/nacionales/pn-localiza-en-santiago-a-empresario-reportado-como-desaparecido/",
@@ -147,7 +148,6 @@
 "dominio": "cdn.com.do",
 "resumen": "",
 "publicada": "2026-12-30T14:34:52+00:00",
-"imagen": "https://cdn.com.do/wp-content/uploads/2026/12/Policia-advierte-que-no-permitira-aguinaldos-ni-fiestas-navidenas-sin-autorizacion-480x270.webp",
 "tema": "Seguridad ciudadana",
 "sobre_director": false
 },
@@ -284,7 +284,6 @@
 "sobre_director": false
 },
 {
-"imagen": "",
 "id": "ba376e3f7ac87f806716",
 "titulo": "Video: matan estudiante de medicina durante forcejeo entre policías y motoconchistas",
 "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ3AyaUVfOUpweTd4dkIxZzgzS1VnUjVRMGNvTVRXMUY3bW9OUFd1c0sxa3lobnJwR3BneEx2eHhFMnZmVnJFcEpxenVnNVZCX0JFSW95WlJpUW9JRlIyZU1XY2MyQjZERGp4enFrUDZZdy13OFZxUDlraVhCbk9kMldhTlp1V0NnWF9ZeTlBWU8zbVlXNVo0RVdvTXAwMHVoZ3F6ZjBxa9IBrwFBVV95cUxOMHg2VzctWkZKR21TU1hXNExJRHNJc21JTTNGRHFWUlBFRDluVVJ1d3FEa2VzVzluZmhlaFJUcDRBUnRYQTRyNW9pNXIzckZWY0pHMWNIcHdLVFhwTVdjWWhYbjUyZm01RXRTeXRocW50WExieENQaG9RcU5yX0RiMUFIVzdWZm52ODFtSXhRalZHamhFSkJkUFdVQnYyLTd4MkZONXoySTRrWWxzWkxZ?oc=5",
@@ -292,6 +291,7 @@
 "dominio": "cdn.com.do",
 "resumen": "",
 "publicada": "2026-12-30T04:44:08+00:00",
+"imagen": "",
 "tema": "Seguridad ciudadana",
 "sobre_director": false
 },
