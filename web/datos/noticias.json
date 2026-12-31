@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-31T18:53:59.727696+00:00",
+"actualizado": "2026-12-31T23:28:18.226131+00:00",
 "director": {
 "nombre": "Ernesto Rafael Rodríguez García",
 "rango": "Mayor general",
@@ -7,6 +7,54 @@
 "decreto": "557-26"
 },
 "noticias": [
+{
+"id": "6da89e6e771349920d6b",
+"titulo": "Policía entrega vivienda a cabo que perdió su hogar en un incendio en Barahona",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORlBrZVRoNk1KMWdreUVqbXRjSl9XZTVqdmJkcHdSNnlNMGVlYU1rUlltdDhHUWozVXBIQk9idFREdnRhZHVXaGxyUkxlQjVSM2hXRkwwRnBEV3RsaWNRWWZ1VmRLN1hsQXBjaHJ1cGNNOXpMVG5IVFowRGZzaDA2bnRkZlNjVk0?oc=5",
+"medio": "atardecer.com.do",
+"dominio": "atardecer.com.do",
+"resumen": "",
+"publicada": "2026-12-31T21:13:16+00:00",
+"imagen": "",
+"tema": "Institucional y otras",
+"sobre_director": false
+},
+{
+"id": "cc23d69a2724966c8da2",
+"titulo": "Policía Nacional desmiente a Tolentino sobre supuesto tiroteo en Las Caobas y Herrera",
+"url": "https://elnacional.com.do/nacionales/policiales/policia-nacional-desmiente-tolentino-sobre-supuesto-tiroteo-caobas-herrera_590175.html",
+"medio": "El Nacional",
+"dominio": "elnacional.com.do",
+"resumen": "La Subdirección de Investigaciones de Santo Domingo Oeste califica de falsa información difundida por el comunicador",
+"publicada": "2026-12-31T21:12:56+00:00",
+"imagen": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/31/6b36c526cf8e8.webp",
+"tema": "Institucional y otras",
+"sobre_director": false
+},
+{
+"id": "a94eb43e0f01438c1a5c",
+"titulo": "En 29, el famoso código policial que se llevó más de 320 presuntos delincuentes en 2026",
+"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTzhpNkVKeGFRUVlDZGJFazdRdXY2Ym5iZmdGaERXdVdFZTlCN2d2V1RsWjBFZGFRQ1RDcGxyN2FjVGxiVUVyenlNcXRGZUFyRGhzT2hKaG9PSnRDcEdtbnZZaEZ1WVcyTlBydklfRlNoSXpkZ1BVYXd1SUxVOXNoYVlMYS1WcnJWVzRzWEFEaVBJbm9uWDJlRVpRRXBDUHdCZ3pqNXVtekNfdGt6dnZmaFFYb2ZiWDg?oc=5",
+"medio": "El Nuevo Diario",
+"dominio": "elnuevodiario.com.do",
+"resumen": "",
+"publicada": "2026-12-31T20:25:10+00:00",
+"imagen": "",
+"tema": "Seguridad ciudadana",
+"sobre_director": false
+},
+{
+"id": "9b241957e91e96700a01",
+"titulo": "Director general de la Policía Nacional entrega vivienda a cabo que perdió su hogar en incendio y reafirma compromiso con sus agentes",
+"url": "https://www.policianacional.gob.do/director-general-de-la-policia-nacional-entrega-vivienda-a-cabo-que-perdio-su-hogar-en-incendio-y-reafirma-compromiso-con-sus-agentes/",
+"medio": "Policía Nacional RD",
+"dominio": "policianacional.gob.do",
+"resumen": "–El mayor general Ernesto Rafael Rodríguez García entregó las llaves de la nueva residencia al agente, en presencia de su esposa y su niña, como muestra de solidaridad y respaldo institucional. Cabral, provincia…",
+"publicada": "2026-12-31T18:56:25+00:00",
+"imagen": "https://www.policianacional.gob.do/wp-content/uploads/2026/12/8b046f89-f7d3-4589-89b9-edcb747485d0-300x216.jpeg",
+"tema": "Institucional y otras",
+"sobre_director": true
+},
 {
 "id": "759391ae2100d01176e8",
 "titulo": "Policía decomisa fuegos artificiales y armas caseras en cinco allanamientos en Santiago",
@@ -32,6 +80,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "912eed84cffc8ad9e5bb",
 "titulo": "Policía entrega vivienda a cabo que perdió su hogar en incendio en Barahona",
 "url": "https://noticiassin.com/pais/provincias/2026/12/31/policia-entrega-vivienda-a-cabo-que-perdio-su-hogar-en-incendio-en-barahona-2198535/",
@@ -39,7 +88,6 @@
 "dominio": "noticiassin.com",
 "resumen": "Policía entrega una vivienda al cabo que perdió su casa en un incendio en Cabral, Barahona.",
 "publicada": "2026-12-31T18:15:39+00:00",
-"imagen": "",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
@@ -56,6 +104,19 @@
 "sobre_director": false
 },
 {
+"id": "bda51c4e13ec771a79c6",
+"titulo": "Defensa Civil incorpora privados libertad al operativo navideño",
+"url": "https://www.diariolibre.com/actualidad/nacional/2026/12/31/defensa-civil-incorpora-privados-libertad-al-operativo-navideno/3763325",
+"medio": "Diario Libre",
+"dominio": "diariolibre.com",
+"resumen": "La Defensa Civil integró a 30 privados de libertad a la segunda fase del operativo \"Prevención por la Vida 360, Navidad y Año Nuevo 2026-2027\" , con la finalidad de contribuir a su proceso de reinserción social mediante…",
+"publicada": "2026-12-31T17:41:00+00:00",
+"imagen": "https://resources.diariolibre.com/images/2026/12/31/defensa-civil-incorpora-privados-libertad-al-operativo-navideno-8d5a709e-focus-0-0-400-300.jpg",
+"tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
+"imagen": "https://multimedia.noticiassin.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-11.47.08-AM.webp",
 "id": "f2c3c11fdb3192f13dbf",
 "titulo": "Policía ocupa artículos pirotécnicos y armas caseras durante allanamientos en Santiago",
 "url": "https://noticiassin.com/pais/provincias/2026/12/31/policia-ocupa-pirotecnia-y-armas-caseras-en-santiago-2198499/",
@@ -63,7 +124,6 @@
 "dominio": "noticiassin.com",
 "resumen": "En este último procedimiento fue detenida una persona, mientras que las evidencias ocupadas quedaron bajo custodia del Ministerio Público para los fines legales correspondientes.",
 "publicada": "2026-12-31T17:40:53+00:00",
-"imagen": "https://multimedia.noticiassin.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-11.47.08-AM.webp",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -89,6 +149,18 @@
 "publicada": "2026-12-31T16:36:39+00:00",
 "imagen": "",
 "tema": "Institucional y otras",
+"sobre_director": false
+},
+{
+"id": "899fb52452fb370f8cec",
+"titulo": "Fuerzas armadas refuerzan seguridad en operativo de año nuevo con apoyo policial",
+"url": "https://www.diariolibre.com/actualidad/nacional/2026/12/31/fuerzas-armadas-refuerzan-seguridad-en-operativo-de-ano-nuevo-con-apoyo-policial/3763273",
+"medio": "Diario Libre",
+"dominio": "diariolibre.com",
+"resumen": "Las Fuerzas Armadas reforzaron el despliegue de personal militar y vehículos en apoyo a las labores de seguridad que desarrolla la Policía Nacional durante la segunda fase del operativo \"Prevención por la Vida 360,…",
+"publicada": "2026-12-31T16:02:00+00:00",
+"imagen": "https://resources.diariolibre.com/images/2026/12/31/fuerzas-armadas-refuerzan-seguridad-en-operativo-de-ano-nuevo-con-apoyo-policial-a16a63c6-focus-0.04-0.2-400-300.jpg",
+"tema": "Operativos y capturas",
 "sobre_director": false
 },
 {
@@ -221,18 +293,6 @@
 "publicada": "2026-12-30T21:49:26+00:00",
 "imagen": "https://i0.wp.com/remolacha.net/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-30-180458.png?resize=200%2C167&ssl=1",
 "tema": "Institucional y otras",
-"sobre_director": false
-},
-{
-"id": "a94eb43e0f01438c1a5c",
-"titulo": "En 29, el famoso código policial que se llevó más de 320 presuntos delincuentes en 2026",
-"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTzhpNkVKeGFRUVlDZGJFazdRdXY2Ym5iZmdGaERXdVdFZTlCN2d2V1RsWjBFZGFRQ1RDcGxyN2FjVGxiVUVyenlNcXRGZUFyRGhzT2hKaG9PSnRDcEdtbnZZaEZ1WVcyTlBydklfRlNoSXpkZ1BVYXd1SUxVOXNoYVlMYS1WcnJWVzRzWEFEaVBJbm9uWDJlRVpRRXBDUHdCZ3pqNXVtekNfdGt6dnZmaFFYb2ZiWDg?oc=5",
-"medio": "El Nuevo Diario",
-"dominio": "elnuevodiario.com.do",
-"resumen": "",
-"publicada": "2026-12-30T21:09:23+00:00",
-"imagen": "",
-"tema": "Seguridad ciudadana",
 "sobre_director": false
 },
 {
@@ -1196,6 +1256,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "64f4a58492df9921508e",
 "titulo": "Policía Nacional detiene a 18 personas en operativos preventivos en Santiago",
 "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdmM4TDVHV1B4VEs5ajRJa3lsQ1E1cF9sX3ZCaFNJWFpBa2tNbFBVUVpIYUFqOWpGOGJ3emc4RndtVmtDa1h4a2JWbTZsVFhsNHFrSXVzeEdzUXR1blpOWU42ZjhKQTJncnk4ZnFGOFh2NDFjRDZQZExqTmxDanJURnVUa2QxU2hGQS1xWXRwTG1lVjQ0MWZLMnY1V0hDS1pIMzFCY0tYeVZUM0FKcHBGS2RnZ0w3QQ?oc=5",
@@ -1203,7 +1264,6 @@
 "dominio": "superregional.com",
 "resumen": "",
 "publicada": "2026-12-28T21:00:14+00:00",
-"imagen": "",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -1232,6 +1292,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "55df4f1606768c11533a",
 "titulo": "Policía busca a vigilante por brutal agresión a perro en Santo Domingo",
 "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUE0teHJSNENaRjhYUEUyR0RrUzdkZWJRNDRTTVFBWEViYmEzMGN5Tm4zazNmaW1GdV9sRmg5OUktb3hsbmtHYlFBUGZNLXlKOE5NZGNwV21pNkhWQkl6STE2eXRLYmNKTDNZTEdXYTMxVUpYa09ITzFBTlpqdC0zelVmYkkteEN0TjFfUmI0SzJUc0JObXB6Vy1nS3djVHNYbHN1V3AyOGFweFFzNnc?oc=5",
@@ -1239,7 +1300,6 @@
 "dominio": "superregional.com",
 "resumen": "",
 "publicada": "2026-12-28T20:00:37+00:00",
-"imagen": "",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -1280,6 +1340,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "da1710b1d31067823b15",
 "titulo": "Policía refuerza vigilancia en zonas residenciales y turísticas por celebraciones de Año Nuevo",
 "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR08yYUZ1NC16THBPNXVsOVFBSXhNYVdYaF9TSUdfbVc1M0F0Vm9nT19lcjNxTS1xaGl5d0RoV0wtV05jN3ROdE1lX0Q5dlNxRVFmTUQyVTVYS3lwdU9sSWlpNXBaalJudmFzeTFNR2pRT1Vpck9aR2NrNTkxaDI2cG1xMTBNY2V1RlZ5eHpIY1o4dFkxWFYxSTRmVTlGaEk0TWwzVUNYZ29iNENsR0QwZ2N3dXlNcXl6QThsWDY5SkFKbUJ2cDRNeDlSb19sNHMyZXJnVTVzNA?oc=5",
@@ -1287,7 +1348,6 @@
 "dominio": "acento.com.do",
 "resumen": "",
 "publicada": "2026-12-28T19:26:37+00:00",
-"imagen": "",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
@@ -1436,6 +1496,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://www.policianacional.gob.do/wp-content/uploads/2026/12/874c701b-22a2-4079-a338-8b22474173be-300x200.jpeg",
 "id": "4444d63d58312e7461f7",
 "titulo": "Policía Nacional celebra última misa de acción de gracias de 2026 en la Catedral Santa Bárbara",
 "url": "https://www.policianacional.gob.do/policia-nacional-celebra-ultima-misa-de-accion-de-gracias-de-2026-en-la-catedral-santa-barbara/",
@@ -1443,7 +1504,6 @@
 "dominio": "policianacional.gob.do",
 "resumen": "La Policía Nacional celebró este domingo 27 de diciembre su última misa de acción de gracias del año 2026, en la Catedral Castrense Santa Bárbara, ubicada en la Ciudad Colonial, Distrito Nacional, como parte de las…",
 "publicada": "2026-12-28T00:47:28+00:00",
-"imagen": "https://www.policianacional.gob.do/wp-content/uploads/2026/12/874c701b-22a2-4079-a338-8b22474173be-300x200.jpeg",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
