@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-31T02:34:04.118244+00:00",
+"actualizado": "2026-12-31T09:53:42.034446+00:00",
 "director": {
 "nombre": "Ernesto Rafael Rodríguez García",
 "rango": "Mayor general",
@@ -8,6 +8,31 @@
 },
 "noticias": [
 {
+"id": "47cde84b82b52b312bcc",
+"titulo": "Policía recibe nueva vivienda en Cabral tras perder su hogar",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdThqWFd5cVJrS2stWkt5Tm1CdEZmZkVLZHc3RXBMTFBxb0RHRHIybzhWa2F2dmZLR3ZvNnFCNmNpMFVpOFpHQnluTTdHdUFJLUxpbjd2eGZOdlU1NVZvMUo0a0p1Q0lZbVJlWi1NVmtBNmpfWXBKR213SWhITnVkb0NkSVFMbHdJYVR3djRGVURuQWpUS1RaQ1JXazY5SVpu?oc=5",
+"medio": "Super Regional",
+"dominio": "superregional.com",
+"resumen": "",
+"publicada": "2026-12-31T04:00:25+00:00",
+"imagen": "",
+"tema": "Institucional y otras",
+"sobre_director": false
+},
+{
+"id": "d540cd347eed9f00c7ec",
+"titulo": "Director de la Policía entrega vivienda a cabo que perdió su hogar en un incendio en Barahona",
+"url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMkhJUzZrQ3JFczkwRFhtaGZhbVl1MVIwT2FSTHg3cE5WQktzNHZJM0pVSTFYa3JFc3R2Rkk5MzNuZ2d4OXhUUVdmaU5uNDBwMHhhRV83NTNiSWRHYjlfLV9sVEJHVHFzbjhlSW5NZmZpSVY0elBPQlhabE1sNUk2SlpWZHI4SUFVZ25UZDg4M1NBMVlYRURoT1VuQUgtSHBNU0FBZGpHZHIzNTZKTEhXMVd2M0pIMUhUdkxtX1hUVXpTMTRiNlIwUF94WTc0RVFVS29DNEtn0gHWAUFVX3lxTE8ySElTNmtDckVzOTBEWG1oZmFtWXUxUjBPYVJMeDdwTlZCS3M0dkkzSlVJMVhrckVzdHZGSTkzM25nZ3g5eFRRV2ZpTm40MHAweGFFXzc1M2JJZEdiOV8tX2xUQkdUcXNuOGVJbk1mZmlJVjR6UE9CWFpsTWw1STZKWlZkcjhJQVVnblRkODgzU0ExWVhFRGhPVW5BSC1IcE1TQUFkakdkcjM1NkpMSFcxV3YzSkgxSFR2TG1fWFRVelMxNGI2UjBQX3hZNzRFUVVLb0M0S2c?oc=5",
+"medio": "Acento",
+"dominio": "acento.com.do",
+"resumen": "",
+"publicada": "2026-12-31T02:15:36+00:00",
+"imagen": "",
+"tema": "Institucional y otras",
+"sobre_director": true
+},
+{
+"imagen": "https://eldia.com.do/wp-content/uploads/2026/12/Acusado-de-chantajear-menor.webp",
 "id": "1f10387916f06c7f7914",
 "titulo": "Policía apresa a \"Dominguito la Chercha\", imputado de sustraer RD$49,200 de un camión",
 "url": "https://eldia.com.do/policia-apresa-a-dominguito-la-chercha-imputado-de-sustraer-rd49200-de-un-camion/",
@@ -15,7 +40,6 @@
 "dominio": "eldia.com.do",
 "resumen": "Este artículo fue publicado originalmente en El Día . San Juan de la Maguana.- La Policía Nacional apresó a un hombre señalado como presunto responsable de sustraer RD$49,200 en efectivo del interior de un camión de una…",
 "publicada": "2026-12-31T01:37:05+00:00",
-"imagen": "https://eldia.com.do/wp-content/uploads/2026/12/Acusado-de-chantajear-menor.webp",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -30,6 +54,30 @@
 "imagen": "https://imagenes.elnacional.com.do/files/og_thumbnail/files/fp/uploads/2026/12/30/6b359751293e9.r_d.925-508-7500.jpeg",
 "tema": "Institucional y otras",
 "sobre_director": true
+},
+{
+"id": "eee60879b8994acdcd1a",
+"titulo": "Búsqueda de Brianna Genao y Roldani Nicolás Calderón",
+"url": "https://www.diariolibre.com/actualidad/nacional/2026/12/31/busqueda-de-brianna-genao-y-roldani-nicolas-calderon/3762446",
+"medio": "Diario Libre",
+"dominio": "diariolibre.com",
+"resumen": "A Brianna Genao la vieron por última vez alrededor de las 5:00 de la tarde del 31 de diciembre de 2025 . Esa es la hora que recoge la mayoría de los reportes sobre su desaparición. Desde entonces, la vida de sus padres,…",
+"publicada": "2026-12-31T00:01:00+00:00",
+"imagen": "https://resources.diariolibre.com/images/2026/12/30/busqueda-de-brianna-genao-y-roldani-nicolas-calderon-81dcb02d-focus-min0.08-0.17-400-300.jpg",
+"tema": "Institucional y otras",
+"sobre_director": false
+},
+{
+"id": "69d278f2810630b5b539",
+"titulo": "Conflictos sociales superan homicidios por delincuencia en república dominicana",
+"url": "https://www.diariolibre.com/actualidad/sucesos/2026/12/31/conflictos-sociales-superan-homicidios-por-delincuencia-en-republica-dominicana/3762404",
+"medio": "Diario Libre",
+"dominio": "diariolibre.com",
+"resumen": "República Dominicana proyecta cerrar este año con una tasa de 7.4 homicidios por cada 100,000 habitantes, una cifra que sitúa al país entre los indicadores más bajos de la región, pero esconde una realidad alarmante…",
+"publicada": "2026-12-31T00:01:00+00:00",
+"imagen": "https://resources.diariolibre.com/images/2026/12/31/conflictos-sociales-superan-homicidios-por-delincuencia-en-republica-dominicana-ae69ca28-focus-0-0-400-300.jpg",
+"tema": "Seguridad ciudadana",
+"sobre_director": false
 },
 {
 "id": "52872552cd2a681629b6",
@@ -92,6 +140,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "e86c838de7e14f370961",
 "titulo": "Digesett detecta 165 conductores alcoholizados y Policía pide evitar tiros al aire",
 "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVkktSUxjdlJUTWI1LWhGUnVOLTZ0V05kZXhNWmN5RUpPR2w5Mk5XR1JYUVRGcENHM0MzaWJXand6OTltYzhFZWgycDI3dXpXMS1qV1U3dDdFc0RtRUV6LXFHOEY3ZGtQR1J6MnZyTVhvOEpEa0wwNEZBV291YW9iM3MzVXFlY2RCdGFnMTJuQUo4OHFLV2NhWVM2SVlJYTVha2g3bUhndVBfeS0tZEE?oc=5",
@@ -99,7 +148,6 @@
 "dominio": "elseis.do",
 "resumen": "",
 "publicada": "2026-12-30T18:40:23+00:00",
-"imagen": "",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
@@ -320,6 +368,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "7a1b152f2cc459c9e6e6",
 "titulo": "PN ultima hombre que mantuvo en cautiverio por más de siete horas a integrantes de su familia en Santiago",
 "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcW1LT1NMU2FjSExPbUVOS3VfVHNVYTNMR3RrOXhUc2xPMHFaWEh5cXJVZEE5SUVIWWEtQkYwbTRWYU9YbFIxclA4enQ0N2RJODRWR1dweU1FbmJSQ1dLckFhRHRjd3VfdjZwUC1zMEZLRndaQWlSekdDc3c2ckFROXQ0Ql9yaXd2XzdyR2JNdFRQUFJJd2VKZ1RBaW1yWkM3QU5zZWs5Vi1xY0xtWFJTb09Yc3lQd0ctS3lUeU9iZ9IBxwFBVV95cUxPRjlPWHlCOHlwNTB1RjREY3gxSTVibFZjczdIZ3RMdGFmbnhLY3VZdEVpSFo4OEM0ZVR4aW9idWVvelFSUTNyUGZZZVlIRDVBMUtmaXJCbk9STHMtWGpLV2pWVWZqRXB0a2VQZFc0YlpGU2RxZjZSbjBCeWw5YUtreXBfelVIZFdweENtTU5vanBxLTdUcmVGUGRFYVJHMXdsdjRpT3dEajhjdE53bnJtZ3NuSGZOaFhpVFBCQUxEWnFWRXV3ZWRN?oc=5",
@@ -327,11 +376,11 @@
 "dominio": "cdn.com.do",
 "resumen": "",
 "publicada": "2026-12-30T10:44:42+00:00",
-"imagen": "",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
 {
+"imagen": "https://resources.diariolibre.com/images/2026/12/30/identifican-a-los-policias-muertos-en-puerto-rico-2e33a06e-focus-0-0-400-300.jpg",
 "id": "c1d602affaf8c157651f",
 "titulo": "Identifican a los policías muertos en Puerto Rico",
 "url": "https://www.diariolibre.com/usa/actualidad/2026/12/30/identifican-a-los-policias-muertos-en-puerto-rico/3762046",
@@ -339,7 +388,6 @@
 "dominio": "diariolibre.com",
 "resumen": "La Policía de Puerto Rico identificó este miércoles a dos policías, entre ellos, un sargento de 41 años , encontrados muertos \"en circunstancias compatibles con un posible caso de asesinato-suicidio \" en una residencia…",
 "publicada": "2026-12-30T10:07:00+00:00",
-"imagen": "https://resources.diariolibre.com/images/2026/12/30/identifican-a-los-policias-muertos-en-puerto-rico-2e33a06e-focus-0-0-400-300.jpg",
 "tema": "Agentes muertos o heridos",
 "sobre_director": false
 },
@@ -488,6 +536,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://resources.diariolibre.com/images/2026/12/29/eaca12e4-4119-4a0d-9686-50e1d081bacb-127b130e-focus-0-0-400-300.png",
 "id": "4af1c974e86e34292194",
 "titulo": "El 2026 está a punto de convertirse en pasado",
 "url": "https://www.diariolibre.com/opinion/agora/2026/12/29/el-2026-esta-a-punto-de-convertirse-en-pasado/3761624",
@@ -495,7 +544,6 @@
 "dominio": "diariolibre.com",
 "resumen": "El 2026 está a punto de convertirse en pasado, pero no todo lo ocurrido durante estos doce meses debería quedar sepultado entre las celebraciones , los fuegos artificiales y las promesas de un nuevo comienzo . Hay…",
 "publicada": "2026-12-29T23:00:00+00:00",
-"imagen": "https://resources.diariolibre.com/images/2026/12/29/eaca12e4-4119-4a0d-9686-50e1d081bacb-127b130e-focus-0-0-400-300.png",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
@@ -1088,6 +1136,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "da1710b1d31067823b15",
 "titulo": "Policía refuerza vigilancia en zonas residenciales y turísticas por celebraciones de Año Nuevo",
 "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR08yYUZ1NC16THBPNXVsOVFBSXhNYVdYaF9TSUdfbVc1M0F0Vm9nT19lcjNxTS1xaGl5d0RoV0wtV05jN3ROdE1lX0Q5dlNxRVFmTUQyVTVYS3lwdU9sSWlpNXBaalJudmFzeTFNR2pRT1Vpck9aR2NrNTkxaDI2cG1xMTBNY2V1RlZ5eHpIY1o4dFkxWFYxSTRmVTlGaEk0TWwzVUNYZ29iNENsR0QwZ2N3dXlNcXl6QThsWDY5SkFKbUJ2cDRNeDlSb19sNHMyZXJnVTVzNA?oc=5",
@@ -1095,7 +1144,6 @@
 "dominio": "acento.com.do",
 "resumen": "",
 "publicada": "2026-12-28T19:26:37+00:00",
-"imagen": "",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
@@ -1124,6 +1172,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://cdn.com.do/wp-content/uploads/2026/12/Cadetes-en-formacion-con-equipaje-480x270.webp",
 "id": "144d6f481b69e0ef1fba",
 "titulo": "Policía Nacional recibe a 200 aspirantes que integrarán la LIII Promoción de Cadetes",
 "url": "https://cdn.com.do/nacionales/policia-nacional-recibe-a-200-cadetes-para-formarlos-como-oficiales/",
@@ -1131,7 +1180,6 @@
 "dominio": "cdn.com.do",
 "resumen": "",
 "publicada": "2026-12-28T16:46:25+00:00",
-"imagen": "https://cdn.com.do/wp-content/uploads/2026/12/Cadetes-en-formacion-con-equipaje-480x270.webp",
 "tema": "Reforma y formación",
 "sobre_director": false
 },
