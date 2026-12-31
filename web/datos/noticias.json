@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-31T17:52:03.384614+00:00",
+"actualizado": "2026-12-31T18:53:59.727696+00:00",
 "director": {
 "nombre": "Ernesto Rafael Rodríguez García",
 "rango": "Mayor general",
@@ -8,6 +8,54 @@
 },
 "noticias": [
 {
+"id": "759391ae2100d01176e8",
+"titulo": "Policía decomisa fuegos artificiales y armas caseras en cinco allanamientos en Santiago",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeFFVMk4tZVZ2V0JiNE5PWWJyRUhZUFo4YlFua1BQMEFHVGFkT1AwUE1sb0w1dkN5VXlCbjh1eVN0MTE5dm5nUld3eUlKUklnNXdqZGJZMWNOU0NWZ184MWUtdEhwVWtWb1FZY2tGcHN5V1dLaHBaem1TYU0yQ08tSGdmazdEaGVJb2VpYVpSdUdFVkw1UEZxZmUwV0NIeXVhZVBaU3hfNkNTaWRYRnNkT1o3LTk?oc=5",
+"medio": "El Seis - Canal 6",
+"dominio": "elseis.do",
+"resumen": "",
+"publicada": "2026-12-31T18:40:08+00:00",
+"imagen": "",
+"tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
+"id": "21a5061d11f8d92f8708",
+"titulo": "República Dominicana cierra diciembre con una reducción de 13.3 % en la tasa de homicidios",
+"url": "https://www.policianacional.gob.do/republica-dominicana-cierra-diciembre-con-una-reduccion-de-13-3-en-la-tasa-de-homicidios/",
+"medio": "Policía Nacional RD",
+"dominio": "policianacional.gob.do",
+"resumen": "-El indicador se sitúa en 7.58 por cada 100,000 habitantes al 25 de diciembre, frente a 8.74 registrado en 2025, mientras que la reducción acumulada respecto a 2022 alcanza el 42.6 %. La Fuerza de Tarea Conjunta destacó…",
+"publicada": "2026-12-31T18:23:23+00:00",
+"imagen": "https://www.policianacional.gob.do/wp-content/uploads/2026/04/3f3473ce-3655-4040-b599-82779cd637a6-300x217.jpeg",
+"tema": "Seguridad ciudadana",
+"sobre_director": false
+},
+{
+"id": "912eed84cffc8ad9e5bb",
+"titulo": "Policía entrega vivienda a cabo que perdió su hogar en incendio en Barahona",
+"url": "https://noticiassin.com/pais/provincias/2026/12/31/policia-entrega-vivienda-a-cabo-que-perdio-su-hogar-en-incendio-en-barahona-2198535/",
+"medio": "Noticias SIN",
+"dominio": "noticiassin.com",
+"resumen": "Policía entrega una vivienda al cabo que perdió su casa en un incendio en Cabral, Barahona.",
+"publicada": "2026-12-31T18:15:39+00:00",
+"imagen": "",
+"tema": "Institucional y otras",
+"sobre_director": false
+},
+{
+"id": "edac1c5db192333f044f",
+"titulo": "Con poca acción: compras y pasajeros de última hora, poco flujo vehicular y despliegue de seguridad",
+"url": "https://elnacional.com.do/nacionales/ciudades/amanece-poca-accion-compras-pasajeros-ultima-hora-flujo-vehicular-moderado-despliegue-seguridad_590160.html",
+"medio": "El Nacional",
+"dominio": "elnacional.com.do",
+"resumen": "En el último día del año las principales arterias comerciales y paradas de autobuses del Distrito Nacional y la provincia Santo Domingo registran un movimiento reducido pero constante, mientras autoridades del COE y la…",
+"publicada": "2026-12-31T18:02:03+00:00",
+"imagen": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/31/6b368df80d906.jpeg",
+"tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
 "id": "f2c3c11fdb3192f13dbf",
 "titulo": "Policía ocupa artículos pirotécnicos y armas caseras durante allanamientos en Santiago",
 "url": "https://noticiassin.com/pais/provincias/2026/12/31/policia-ocupa-pirotecnia-y-armas-caseras-en-santiago-2198499/",
@@ -15,7 +63,7 @@
 "dominio": "noticiassin.com",
 "resumen": "En este último procedimiento fue detenida una persona, mientras que las evidencias ocupadas quedaron bajo custodia del Ministerio Público para los fines legales correspondientes.",
 "publicada": "2026-12-31T17:40:53+00:00",
-"imagen": "",
+"imagen": "https://multimedia.noticiassin.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-11.47.08-AM.webp",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -44,6 +92,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://eldia.com.do/wp-content/uploads/2026/05/Policia-Nacional.webp",
 "id": "6b84ee3d09607482696c",
 "titulo": "Se entrega alias “El Ña”, señalado junto al nombrado “Champú” por doble homicidio y heridas de bala en San Pedro de Macorís",
 "url": "https://eldia.com.do/se-entrega-alias-el-na-senalado-junto-al-nombrado-champu-por-doble-homicidio-y-heridas-de-bala-en-san-pedro-de-macoris/",
@@ -51,7 +100,6 @@
 "dominio": "eldia.com.do",
 "resumen": "Este artículo fue publicado originalmente en El Día . Santo Domingo.- Se entregó un hombre señalado como presunto responsable de dos homicidio y varios casos de heridas por arma de fuego en la provincia de San Pedro de…",
 "publicada": "2026-12-31T13:30:27+00:00",
-"imagen": "https://eldia.com.do/wp-content/uploads/2026/05/Policia-Nacional.webp",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -1400,6 +1448,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://www.policianacional.gob.do/wp-content/uploads/2026/12/37aac909-e8cc-4330-9887-3deaf48a2d26-300x188.jpeg",
 "id": "29278087207eccba0246",
 "titulo": "Luego de la ardua labor y constante asedio policial, se entrega hombre señalado por doble homicidio y de herir a otras dos personas durante tiroteo por conflicto de índole pasional en Moca; entrega arma que portaba de manera ilegal",
 "url": "https://www.policianacional.gob.do/luego-de-la-ardua-labor-y-constante-asedio-policial-se-entrega-hombre-senalado-por-doble-homicidio-y-de-herir-a-otras-dos-personas-durante-tiroteo-por-conflicto-de-indole-pasional-en-moca-entrega-ar/",
@@ -1407,7 +1456,6 @@
 "dominio": "policianacional.gob.do",
 "resumen": "-La joven Esmeralda Guillermina Núñez, quien no estaba involucrada en el incidente, resultó con la herida mortal de manera colateral durante el fuego cruzado. -El hecho fue captado en video y hecho viral en redes…",
 "publicada": "2026-12-28T00:45:07+00:00",
-"imagen": "https://www.policianacional.gob.do/wp-content/uploads/2026/12/37aac909-e8cc-4330-9887-3deaf48a2d26-300x188.jpeg",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
