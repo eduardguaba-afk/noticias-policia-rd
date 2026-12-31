@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-31T09:53:42.034446+00:00",
+"actualizado": "2026-12-31T11:19:10.439953+00:00",
 "director": {
 "nombre": "Ernesto Rafael Rodríguez García",
 "rango": "Mayor general",
@@ -368,7 +368,6 @@
 "sobre_director": false
 },
 {
-"imagen": "",
 "id": "7a1b152f2cc459c9e6e6",
 "titulo": "PN ultima hombre que mantuvo en cautiverio por más de siete horas a integrantes de su familia en Santiago",
 "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcW1LT1NMU2FjSExPbUVOS3VfVHNVYTNMR3RrOXhUc2xPMHFaWEh5cXJVZEE5SUVIWWEtQkYwbTRWYU9YbFIxclA4enQ0N2RJODRWR1dweU1FbmJSQ1dLckFhRHRjd3VfdjZwUC1zMEZLRndaQWlSekdDc3c2ckFROXQ0Ql9yaXd2XzdyR2JNdFRQUFJJd2VKZ1RBaW1yWkM3QU5zZWs5Vi1xY0xtWFJTb09Yc3lQd0ctS3lUeU9iZ9IBxwFBVV95cUxPRjlPWHlCOHlwNTB1RjREY3gxSTVibFZjczdIZ3RMdGFmbnhLY3VZdEVpSFo4OEM0ZVR4aW9idWVvelFSUTNyUGZZZVlIRDVBMUtmaXJCbk9STHMtWGpLV2pWVWZqRXB0a2VQZFc0YlpGU2RxZjZSbjBCeWw5YUtreXBfelVIZFdweENtTU5vanBxLTdUcmVGUGRFYVJHMXdsdjRpT3dEajhjdE53bnJtZ3NuSGZOaFhpVFBCQUxEWnFWRXV3ZWRN?oc=5",
@@ -376,6 +375,7 @@
 "dominio": "cdn.com.do",
 "resumen": "",
 "publicada": "2026-12-30T10:44:42+00:00",
+"imagen": "",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
@@ -1136,7 +1136,6 @@
 "sobre_director": false
 },
 {
-"imagen": "",
 "id": "da1710b1d31067823b15",
 "titulo": "Policía refuerza vigilancia en zonas residenciales y turísticas por celebraciones de Año Nuevo",
 "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR08yYUZ1NC16THBPNXVsOVFBSXhNYVdYaF9TSUdfbVc1M0F0Vm9nT19lcjNxTS1xaGl5d0RoV0wtV05jN3ROdE1lX0Q5dlNxRVFmTUQyVTVYS3lwdU9sSWlpNXBaalJudmFzeTFNR2pRT1Vpck9aR2NrNTkxaDI2cG1xMTBNY2V1RlZ5eHpIY1o4dFkxWFYxSTRmVTlGaEk0TWwzVUNYZ29iNENsR0QwZ2N3dXlNcXl6QThsWDY5SkFKbUJ2cDRNeDlSb19sNHMyZXJnVTVzNA?oc=5",
@@ -1144,6 +1143,7 @@
 "dominio": "acento.com.do",
 "resumen": "",
 "publicada": "2026-12-28T19:26:37+00:00",
+"imagen": "",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
