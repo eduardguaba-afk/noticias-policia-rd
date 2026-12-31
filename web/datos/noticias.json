@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-31T11:19:10.439953+00:00",
+"actualizado": "2026-12-31T17:52:03.384614+00:00",
 "director": {
 "nombre": "Ernesto Rafael Rodríguez García",
 "rango": "Mayor general",
@@ -7,6 +7,90 @@
 "decreto": "557-26"
 },
 "noticias": [
+{
+"id": "f2c3c11fdb3192f13dbf",
+"titulo": "Policía ocupa artículos pirotécnicos y armas caseras durante allanamientos en Santiago",
+"url": "https://noticiassin.com/pais/provincias/2026/12/31/policia-ocupa-pirotecnia-y-armas-caseras-en-santiago-2198499/",
+"medio": "Noticias SIN",
+"dominio": "noticiassin.com",
+"resumen": "En este último procedimiento fue detenida una persona, mientras que las evidencias ocupadas quedaron bajo custodia del Ministerio Público para los fines legales correspondientes.",
+"publicada": "2026-12-31T17:40:53+00:00",
+"imagen": "",
+"tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
+"id": "1d652356893d0349fc08",
+"titulo": "La violencia desbordó los límites en un año donde el feminicidio continuó en debate, la PN impuso su código con la muerte de Darlin en Herrera y, entre los cuestionados intercambios de disparos, la uniformada también tuvo bajas y volcó su ira hacia la pren",
+"url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPaWJUR0RtUkc3V3hsWTljNW1nanBkUjllN3hyeGZzV0NLdVJaSzZ4ekZ1NVJtWHhIXy1LV1pibWd5MWRWLTd3RE41czdZUi02SDdKcFRuWWlNeGlqZ0VrLVducTJiLUhlOWhZSUNha2lDM3d2NG9rM3RneDlyQnBSM0NMTWJXTTM5dG1kUmhPZ1pyTGI2bTBoTUVTNWNNYWNmMnVORDZUUFM4Y2J3MUxNbG5NMlFzM3hZZEFXNHJBRjFITkp3VVRBdkVnQ0Y0NWN2X2ZYbTN5VC01NEpwbDdvUkdvR0ZHelBoSVloQ1FIYVFsS0d1bTk1MmNTMnJrSURYT2RsUTAxbV94QnVaQjlkM2ZsQnBuLUhOQWM3d3h4ME5LYTB1SUwxdEQ1QUExMlpRTkcxRVpDQmxQZVZybC1LR3R2UExsOGtFaUxxc094R2toZw?oc=5",
+"medio": "Proceso.com.do",
+"dominio": "proceso.com.do",
+"resumen": "",
+"publicada": "2026-12-31T17:02:04+00:00",
+"imagen": "",
+"tema": "Seguridad ciudadana",
+"sobre_director": false
+},
+{
+"id": "d98d9feb5d2a3be6a06b",
+"titulo": "Policía Nacional pide recibir el Año Nuevo sin disparos al aire",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRHJyWlMxQVowaW8tVWgxd0tsSEtkWE5FS0NCN0d5YnM4QVc4SHllZ1FHUHE4WVVOSm5mbXRTZjRNMXZOaUhJNWtpcHJKR2w4Tm0yRXJhNS1tTHVxcmNMWE5FZV93X2lPelgzSUZLbHJta0o0N2s1OUIya0FacHdMVW1kdFU?oc=5",
+"medio": "atardecer.com.do",
+"dominio": "atardecer.com.do",
+"resumen": "",
+"publicada": "2026-12-31T16:36:39+00:00",
+"imagen": "",
+"tema": "Institucional y otras",
+"sobre_director": false
+},
+{
+"id": "6b84ee3d09607482696c",
+"titulo": "Se entrega alias “El Ña”, señalado junto al nombrado “Champú” por doble homicidio y heridas de bala en San Pedro de Macorís",
+"url": "https://eldia.com.do/se-entrega-alias-el-na-senalado-junto-al-nombrado-champu-por-doble-homicidio-y-heridas-de-bala-en-san-pedro-de-macoris/",
+"medio": "El Día",
+"dominio": "eldia.com.do",
+"resumen": "Este artículo fue publicado originalmente en El Día . Santo Domingo.- Se entregó un hombre señalado como presunto responsable de dos homicidio y varios casos de heridas por arma de fuego en la provincia de San Pedro de…",
+"publicada": "2026-12-31T13:30:27+00:00",
+"imagen": "https://eldia.com.do/wp-content/uploads/2026/05/Policia-Nacional.webp",
+"tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
+"id": "f4cb8d0a075a3d567998",
+"titulo": "Púas metálicas contra robos en parques de SFM",
+"url": "https://www.diariolibre.com/actualidad/nacional/2026/12/31/puas-metalicas-contra-robos-en-parques-de-sfm/3763025",
+"medio": "Diario Libre",
+"dominio": "diariolibre.com",
+"resumen": "El Ayuntamiento de San Francisco de Macorís comenzó a colocar púas metálicas en estructuras de los parques para impedir que personas suban a sustraer lámparas y otros componentes del sistema de iluminación, como parte…",
+"publicada": "2026-12-31T10:29:00+00:00",
+"imagen": "https://resources.diariolibre.com/images/2026/12/31/puas-metalicas-para-frenar-robos-en-parques-de-san-francisco-de-macoris-ddce3b39-focus-0-0-400-300.jpg",
+"tema": "Seguridad ciudadana",
+"sobre_director": false
+},
+{
+"id": "30580c3a1001dfaaccf1",
+"titulo": "Estos son los 10 apellidos más borrachos de Latinoamérica",
+"url": "https://www.diariolibre.com/revista/cultura/2026/12/31/estos-son-los-10-apellidos-mas-borrachos-de-latinoamerica/3763003",
+"medio": "Diario Libre",
+"dominio": "diariolibre.com",
+"resumen": "A pocas horas de despedir el año y recibir el 2027, las celebraciones de Nochevieja vuelven a colocar las bebidas alcohólicas entre los elementos habituales de las reuniones familiares , encuentros entre amigos y…",
+"publicada": "2026-12-31T09:57:00+00:00",
+"imagen": "https://resources.diariolibre.com/images/2022/12/27/shutterstock763401241-626fdf18-focus-0-0-400-300.jpg",
+"tema": "Institucional y otras",
+"sobre_director": true
+},
+{
+"id": "488b2bd60963310cd3ea",
+"titulo": "Allanamientos en Santiago, decomisan fuegos artificiales",
+"url": "https://www.diariolibre.com/actualidad/nacional/2026/12/31/allanamientos-en-santiago-decomisan-fuegos-artificiales/3762963",
+"medio": "Diario Libre",
+"dominio": "diariolibre.com",
+"resumen": "La ocupación de diversos tipos de fuegos artificiales , dos armas de fuego de fabricación casera, armas blancas y otros objetos figura en lo decomisado durante cinco allanamientos realizados por las autoridades en…",
+"publicada": "2026-12-31T08:54:00+00:00",
+"imagen": "https://resources.diariolibre.com/images/2026/12/31/allanamientos-en-santiago-con-ocupacion-de-fuegos-artificiales-y-armas-caseras-9f793a77-focus-0-0-400-300.jpg",
+"tema": "Operativos y capturas",
+"sobre_director": false
+},
 {
 "id": "47cde84b82b52b312bcc",
 "titulo": "Policía recibe nueva vivienda en Cabral tras perder su hogar",
@@ -44,6 +128,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://imagenes.elnacional.com.do/files/og_thumbnail/files/fp/uploads/2026/12/30/6b359751293e9.r_d.925-508-7500.jpeg",
 "id": "5fc785249b2ce8a99552",
 "titulo": "Policía entrega nueva vivienda a cabo que perdió su hogar en un incendio en Barahona",
 "url": "https://elnacional.com.do/nacionales/policiales/policia-entrega-nueva-vivienda-cabo-perdio-hogar-incendio-barahona_590099.html",
@@ -51,11 +136,11 @@
 "dominio": "elnacional.com.do",
 "resumen": "El director general de la institución, Ernesto Rafael Rodríguez García, encabezó la entrega de las llaves al agente y su familia, cuya casa quedó reducida a cenizas el pasado 5 de septiembre",
 "publicada": "2026-12-31T00:20:20+00:00",
-"imagen": "https://imagenes.elnacional.com.do/files/og_thumbnail/files/fp/uploads/2026/12/30/6b359751293e9.r_d.925-508-7500.jpeg",
 "tema": "Institucional y otras",
 "sobre_director": true
 },
 {
+"imagen": "https://resources.diariolibre.com/images/2026/12/30/busqueda-de-brianna-genao-y-roldani-nicolas-calderon-81dcb02d-focus-min0.08-0.17-400-300.jpg",
 "id": "eee60879b8994acdcd1a",
 "titulo": "Búsqueda de Brianna Genao y Roldani Nicolás Calderón",
 "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/31/busqueda-de-brianna-genao-y-roldani-nicolas-calderon/3762446",
@@ -63,11 +148,11 @@
 "dominio": "diariolibre.com",
 "resumen": "A Brianna Genao la vieron por última vez alrededor de las 5:00 de la tarde del 31 de diciembre de 2025 . Esa es la hora que recoge la mayoría de los reportes sobre su desaparición. Desde entonces, la vida de sus padres,…",
 "publicada": "2026-12-31T00:01:00+00:00",
-"imagen": "https://resources.diariolibre.com/images/2026/12/30/busqueda-de-brianna-genao-y-roldani-nicolas-calderon-81dcb02d-focus-min0.08-0.17-400-300.jpg",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
 {
+"imagen": "https://resources.diariolibre.com/images/2026/12/31/conflictos-sociales-superan-homicidios-por-delincuencia-en-republica-dominicana-ae69ca28-focus-0-0-400-300.jpg",
 "id": "69d278f2810630b5b539",
 "titulo": "Conflictos sociales superan homicidios por delincuencia en república dominicana",
 "url": "https://www.diariolibre.com/actualidad/sucesos/2026/12/31/conflictos-sociales-superan-homicidios-por-delincuencia-en-republica-dominicana/3762404",
@@ -75,7 +160,6 @@
 "dominio": "diariolibre.com",
 "resumen": "República Dominicana proyecta cerrar este año con una tasa de 7.4 homicidios por cada 100,000 habitantes, una cifra que sitúa al país entre los indicadores más bajos de la región, pero esconde una realidad alarmante…",
 "publicada": "2026-12-31T00:01:00+00:00",
-"imagen": "https://resources.diariolibre.com/images/2026/12/31/conflictos-sociales-superan-homicidios-por-delincuencia-en-republica-dominicana-ae69ca28-focus-0-0-400-300.jpg",
 "tema": "Seguridad ciudadana",
 "sobre_director": false
 },
@@ -101,6 +185,18 @@
 "publicada": "2026-12-30T21:09:23+00:00",
 "imagen": "",
 "tema": "Seguridad ciudadana",
+"sobre_director": false
+},
+{
+"id": "116deb2160965b733832",
+"titulo": "Policía apresa a 'Dominguito La Chercha' por presunto robo de RD$ 49,200 de un camión distribuidor en San Juan",
+"url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcURWamgyZXhpeHk2OU5wVlI0UnJmTjZwc2VEV01vSjMzeGdDZEVldWdyaElmMzRPTDVwQjFtUHl4ckQwYXVPZHZ2XzJSWGx4V3liZUE2UEViZlVLVi1WUzNnYVBra3JqdmVEUVZWamFaampiZkotRzMyelM4QmtsZHU1MFV4alZtQ0lobXNwNWREdl9NMmotcmtyZ3VFQVh6d1dlcWlSUXU4WnFoX0ZmRkFnZUppdXhLaXQ0SVpxU19RcUNVWVIwc3Rhd0ZKN3pPV1oxZzV3RmhWaU5KQkkzNWhhaE4tN3PSAecBQVVfeXFMTXFEVmpoMmV4aXh5NjlOcFZSNFJyZk42cHNlRFdNb0ozM3hnQ2RFZXVncmhJZjM0T0w1cEIxbVB5eHJEMGF1T2R2dl8yUlhseFd5YmVBNlBFYmZVS1YtVlMzZ2FQa2tyanZlRFFWVmphWmpqYmZKLUczMnpTOEJrbGR1NTBVeGpWbUNJaG1zcDVkRHZfTTJqLXJrcmd1RUFYendXZXFpUlF1OFpxaF9GZkZBZ2VKaXV4S2l0NElacVNfUXFDVVlSMHN0YXdGSjd6T1daMWc1d0ZoVmlOSkJJMzVoYWhOLTdz?oc=5",
+"medio": "Acento",
+"dominio": "acento.com.do",
+"resumen": "",
+"publicada": "2026-12-30T20:00:45+00:00",
+"imagen": "",
+"tema": "Operativos y capturas",
 "sobre_director": false
 },
 {
@@ -140,7 +236,6 @@
 "sobre_director": false
 },
 {
-"imagen": "",
 "id": "e86c838de7e14f370961",
 "titulo": "Digesett detecta 165 conductores alcoholizados y Policía pide evitar tiros al aire",
 "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVkktSUxjdlJUTWI1LWhGUnVOLTZ0V05kZXhNWmN5RUpPR2w5Mk5XR1JYUVRGcENHM0MzaWJXand6OTltYzhFZWgycDI3dXpXMS1qV1U3dDdFc0RtRUV6LXFHOEY3ZGtQR1J6MnZyTVhvOEpEa0wwNEZBV291YW9iM3MzVXFlY2RCdGFnMTJuQUo4OHFLV2NhWVM2SVlJYTVha2g3bUhndVBfeS0tZEE?oc=5",
@@ -148,10 +243,12 @@
 "dominio": "elseis.do",
 "resumen": "",
 "publicada": "2026-12-30T18:40:23+00:00",
+"imagen": "",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
 {
+"imagen": "https://i0.wp.com/remolacha.net/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-30-143744.png?resize=200%2C138&ssl=1",
 "id": "c3c8d649d4861b5aea4b",
 "titulo": "Tipo hiere a cinco policías en Washington Heights",
 "url": "https://remolacha.net/2026/12/tipo-hiere-a-cinco-policias-en-washington-heights/",
@@ -159,7 +256,6 @@
 "dominio": "remolacha.net",
 "resumen": "Nueva York.— Casi media docena de agentes de la policía de Nueva York resultaron heridos durante un incidente con un hombre de 36 años que actuaba de forma errática y armado con un cuchillo en Washington Heights, en…",
 "publicada": "2026-12-30T18:21:31+00:00",
-"imagen": "https://i0.wp.com/remolacha.net/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-30-143744.png?resize=200%2C138&ssl=1",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
@@ -176,6 +272,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://i0.wp.com/remolacha.net/wp-content/uploads/2026/12/armas-esperanza-200x158.jpg?resize=200%2C158&ssl=1",
 "id": "4bddf9f803f072acc458",
 "titulo": "Vainas ocupadas durante allanamientos en Esperanza",
 "url": "https://remolacha.net/2026/12/vainas-ocupadas-durante-allanamientos-en-esperanza/",
@@ -183,7 +280,6 @@
 "dominio": "remolacha.net",
 "resumen": "La Policía Nacional ocupó cinco armas de fuego, municiones, cargadores y otros objetos durante cuatro allanamientos realizados en distintos sectores del municipio de Esperanza, provincia Valverde, en los que fueron…",
 "publicada": "2026-12-30T17:57:04+00:00",
-"imagen": "https://i0.wp.com/remolacha.net/wp-content/uploads/2026/12/armas-esperanza-200x158.jpg?resize=200%2C158&ssl=1",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -368,6 +464,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "7a1b152f2cc459c9e6e6",
 "titulo": "PN ultima hombre que mantuvo en cautiverio por más de siete horas a integrantes de su familia en Santiago",
 "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcW1LT1NMU2FjSExPbUVOS3VfVHNVYTNMR3RrOXhUc2xPMHFaWEh5cXJVZEE5SUVIWWEtQkYwbTRWYU9YbFIxclA4enQ0N2RJODRWR1dweU1FbmJSQ1dLckFhRHRjd3VfdjZwUC1zMEZLRndaQWlSekdDc3c2ckFROXQ0Ql9yaXd2XzdyR2JNdFRQUFJJd2VKZ1RBaW1yWkM3QU5zZWs5Vi1xY0xtWFJTb09Yc3lQd0ctS3lUeU9iZ9IBxwFBVV95cUxPRjlPWHlCOHlwNTB1RjREY3gxSTVibFZjczdIZ3RMdGFmbnhLY3VZdEVpSFo4OEM0ZVR4aW9idWVvelFSUTNyUGZZZVlIRDVBMUtmaXJCbk9STHMtWGpLV2pWVWZqRXB0a2VQZFc0YlpGU2RxZjZSbjBCeWw5YUtreXBfelVIZFdweENtTU5vanBxLTdUcmVGUGRFYVJHMXdsdjRpT3dEajhjdE53bnJtZ3NuSGZOaFhpVFBCQUxEWnFWRXV3ZWRN?oc=5",
@@ -375,7 +472,6 @@
 "dominio": "cdn.com.do",
 "resumen": "",
 "publicada": "2026-12-30T10:44:42+00:00",
-"imagen": "",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
@@ -392,6 +488,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "c1785609c75934fa3d6d",
 "titulo": "Policía entrega a dos hermanos acusados de matar agente de DNCD",
 "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOEZqM3ljQzZSMjR3cXRDa29DT3c0S2JZcDVBY1dPeGdLYXVNTEpJYkthbndCdnZIWlhWcFpuYkg2NG9FWXRqNTZYbGtfU28tWVF4WEl4Y1J4MzZrOWxQUjRzZlVuc0JFYm83S1huUFgwbHhUYkJmYVVGeGV5T3JQX2Y2VGlfVFI0Y0k0ZnJXRWd4RFBHOXZJck9SNjRIZHYwUGlfcg?oc=5",
@@ -399,7 +496,6 @@
 "dominio": "superregional.com",
 "resumen": "",
 "publicada": "2026-12-30T08:00:32+00:00",
-"imagen": "",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
@@ -452,7 +548,6 @@
 "sobre_director": false
 },
 {
-"imagen": "",
 "id": "b675745c4fab94ce0e55",
 "titulo": "Riña con armas blancas deja tres heridos bajo custodia policial en Esperanza",
 "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVmY2T2tvbi1IQU9jRllHeEx3NVdwdTBodU9uUjg4dmR5enRoX1VjUUlsSmdpQzkwZjc0bTFQXzhrSmNublFsZTFQUGtkMUR3NFpNMTFuQW5RQmRweFFTZFJZUHJHSklGTkFYOEZ2T2ZtVklVbk9lSXRPRTA4MFVlVkNySmZDTHEzMTNudWt2dk1HNGpGZ1gxbEVoSjZWaWdEbXhwVFJB?oc=5",
@@ -460,6 +555,7 @@
 "dominio": "elseis.do",
 "resumen": "",
 "publicada": "2026-12-30T01:42:29+00:00",
+"imagen": "",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
