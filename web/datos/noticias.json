@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-31T01:46:49.705522+00:00",
+"actualizado": "2026-12-31T02:34:04.118244+00:00",
 "director": {
 "nombre": "Ernesto Rafael Rodríguez García",
 "rango": "Mayor general",
@@ -284,6 +284,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://resources.diariolibre.com/images/2026/12/30/autoridades-piden-evitar-disparos-al-aire-y-prudencia-en-ano-nuevo-96966798-focus-0-0-400-300.jpg",
 "id": "c26f842fb29270afcbe5",
 "titulo": "Autoridades piden evitar disparos al aire y prudencia en Año Nuevo",
 "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/30/autoridades-piden-evitar-disparos-al-aire-y-prudencia-en-ano-nuevo/3762242",
@@ -291,11 +292,11 @@
 "dominio": "diariolibre.com",
 "resumen": "A pocas horas de despedir el 2026, las autoridades reforzaron su llamado a la ciudadanía a evitar los disparos al aire , el exceso de velocidad y la conducción bajo los efectos del alcohol , ante los riesgos que…",
 "publicada": "2026-12-30T12:48:00+00:00",
-"imagen": "https://resources.diariolibre.com/images/2026/12/30/autoridades-piden-evitar-disparos-al-aire-y-prudencia-en-ano-nuevo-96966798-focus-0-0-400-300.jpg",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
 {
+"imagen": "https://resources.diariolibre.com/images/2026/12/30/el-coe-refuerza-operativo-de-ano-nuevo-2027-con-667-ambulancias-1db8d6a5-focus-min0.07-0.24-400-300.jpg",
 "id": "0e31c66b8a3215eb1954",
 "titulo": "El COE refuerza operativo de Año Nuevo 2027 con 40 ambulancias",
 "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/30/el-coe-refuerza-operativo-de-ano-nuevo-2027-con-40-ambulancias/3762207",
@@ -303,7 +304,6 @@
 "dominio": "diariolibre.com",
 "resumen": "Con el incremento de los desplazamientos por las celebraciones de Año Nuevo , el Centro de Operaciones de Emergencias ( COE ) reforzó su dispositivo de asistencia con 40 ambulancias adicionales, con las que eleva a 667…",
 "publicada": "2026-12-30T12:07:00+00:00",
-"imagen": "https://resources.diariolibre.com/images/2026/12/30/el-coe-refuerza-operativo-de-ano-nuevo-2027-con-667-ambulancias-1db8d6a5-focus-min0.07-0.24-400-300.jpg",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -440,6 +440,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://resources.diariolibre.com/images/2026/12/29/reforma-codigo-trabajo-y-otras-leyes-pendientes-en-el-congreso-4fb8bd85-focus-0-0-400-300.jpg",
 "id": "c66392360a7831f945c2",
 "titulo": "Reforma código trabajo y otras leyes pendientes en el Congreso",
 "url": "https://www.diariolibre.com/politica/congreso-nacional/2026/12/30/reforma-codigo-trabajo-y-otras-leyes-pendientes-en-el-congreso/3761480",
@@ -447,7 +448,6 @@
 "dominio": "diariolibre.com",
 "resumen": "El Congreso se encamina hacia 2027 con una agenda legislativa marcada por viejas deudas y nuevos compromisos. Varias reformas consideradas necesarias para actualizar el marco legal dominicano concluirán 2026 sin…",
 "publicada": "2026-12-30T00:01:00+00:00",
-"imagen": "https://resources.diariolibre.com/images/2026/12/29/reforma-codigo-trabajo-y-otras-leyes-pendientes-en-el-congreso-4fb8bd85-focus-0-0-400-300.jpg",
 "tema": "Reforma y formación",
 "sobre_director": false
 },
@@ -644,6 +644,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "995e7548c41f0469077f",
 "titulo": "Policía proyecta cierre de 2026 con una tasa de 7.4 homicidios por cada 100,000 habitantes",
 "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sYXcwTTBKSjdBN0JobGM5dHdqem5wcXJHaGVfZDRIRms0d25POHBXOUZPN1FHdGY0LVhHdnRwT0ZkbXNMN1IzSldjT0VzVWJXS2M2S0dHbllUU0FFYVpYOXhUUkl5eEIxcjV4WGFyY1N1YlE?oc=5",
@@ -651,7 +652,6 @@
 "dominio": "atardecer.com.do",
 "resumen": "",
 "publicada": "2026-12-29T19:09:29+00:00",
-"imagen": "",
 "tema": "Seguridad ciudadana",
 "sobre_director": false
 },
@@ -1121,6 +1121,18 @@
 "resumen": "San Cristóbal.- La Policía Nacional informó este lunes que una mujer de 42 años murió tras recibir múltiples heridas de arma de fuego, ocasionadas por su pareja sentimental durante una discusión frente a su residencia,…",
 "publicada": "2026-12-28T17:25:35+00:00",
 "tema": "Seguridad ciudadana",
+"sobre_director": false
+},
+{
+"id": "144d6f481b69e0ef1fba",
+"titulo": "Policía Nacional recibe a 200 aspirantes que integrarán la LIII Promoción de Cadetes",
+"url": "https://cdn.com.do/nacionales/policia-nacional-recibe-a-200-cadetes-para-formarlos-como-oficiales/",
+"medio": "CDN",
+"dominio": "cdn.com.do",
+"resumen": "",
+"publicada": "2026-12-28T16:46:25+00:00",
+"imagen": "https://cdn.com.do/wp-content/uploads/2026/12/Cadetes-en-formacion-con-equipaje-480x270.webp",
+"tema": "Reforma y formación",
 "sobre_director": false
 },
 {
