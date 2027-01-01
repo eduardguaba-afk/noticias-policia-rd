@@ -1,5 +1,5 @@
 {
-"actualizado": "2027-01-01T17:37:08.759559+00:00",
+"actualizado": "2027-01-01T22:12:40.411293+00:00",
 "director": {
 "nombre": "Ernesto Rafael Rodríguez García",
 "rango": "Mayor general",
@@ -7,6 +7,30 @@
 "decreto": "557-26"
 },
 "noticias": [
+{
+"id": "892adc8b804ea7f20d8c",
+"titulo": "Se entrega a la Policía acusado de matar hombre en Los Praditos el primer día del año",
+"url": "https://elnacional.com.do/nacionales/policiales/entrega-policia-acusado-matar-hombre-praditos-primer-dia-ano_590233.html",
+"medio": "El Nacional",
+"dominio": "elnacional.com.do",
+"resumen": "De acuerdo con la información policial, Estévez Pérez entregó una pistola Ruger negra, calibre 9 milímetros, serie A63-04722, que portaba sin permiso legal, y declaró haberla utilizado en el suceso",
+"publicada": "2027-01-01T22:07:04+00:00",
+"imagen": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2027/01/01/6b38236c3ae44.jpeg",
+"tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
+"id": "f6b4a28c3149c26a3116",
+"titulo": "Policía apresa a un hombre en La Vega por presunta venta ilegal de lotería",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZUJSblpPNTZGYjBuckx3QzJTcWhwZXl0MjRFMmlIei1zSDJ6UVNMQU52cWpJX0xxdEdkY3FyblBjemhMM3J5VnJPbHpUaGRBUnQ4WElPdE51NWl4RXNmM2lZTGxqdy1sTnBSNnRtMDFFUjJSUHhfVEhiMG9FV25FckpYTlI4c2p4X2VZcTVaWVBDQ19Vd2RLTTU4WVd5SDNXZFpr?oc=5",
+"medio": "El Seis - Canal 6",
+"dominio": "elseis.do",
+"resumen": "",
+"publicada": "2027-01-01T19:40:02+00:00",
+"imagen": "",
+"tema": "Operativos y capturas",
+"sobre_director": false
+},
 {
 "id": "9dde680861cf36d0b475",
 "titulo": "Tasa acumulada de homicidios en República Dominicana baja a 7.58 por cada 100,000 habitantes al cierre de 2026",
@@ -32,6 +56,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://eldia.com.do/wp-content/uploads/2026/12/e02f4ccf-e907-4e40-a5c2-8da7db05cc4b.webp",
 "id": "5515639b81f5f00ff159",
 "titulo": "La Policía Nacional arresta a Juan Enriquez Báez por venta ilegal de números de la lotería en La Vega",
 "url": "https://eldia.com.do/la-policia-nacional-arresta-a-juan-enriquez-baez-por-venta-ilegal-de-numeros-de-la-loteria-en-la-vega/",
@@ -39,8 +64,19 @@
 "dominio": "eldia.com.do",
 "resumen": "Este artículo fue publicado originalmente en El Día . Santo Domingo.- La Policía Nacional (PN) informó que arrestó un hombre que se dedicaba a la venta ambulante ilegal de números de lotería, durante un operativo…",
 "publicada": "2027-01-01T13:30:00+00:00",
-"imagen": "https://eldia.com.do/wp-content/uploads/2026/12/e02f4ccf-e907-4e40-a5c2-8da7db05cc4b.webp",
 "tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
+"id": "e972be840d2d195071ff",
+"titulo": "Con música, bebidas y baile, barrios capitaleños celebran el Año Nuevo",
+"url": "https://www.diariolibre.com/actualidad/ciudad/2027/01/01/con-musica-bebidas-y-baile-barrios-capitalenos-celebran-el-ano-nuevo/3763670",
+"medio": "Diario Libre",
+"dominio": "diariolibre.com",
+"resumen": "Entre el estruendo de las bocinas , las botellas de cerveza , el ruido de las motocicletas y las sonrisas de sus residentes, los barrios capitaleños continúan celebrando la llegada del año 2027. Diez horas después de…",
+"publicada": "2027-01-01T11:33:00+00:00",
+"imagen": "https://resources.diariolibre.com/images/2027/01/01/con-musica-bebidas-y-baile-barrios-capitalenos-celebran-el-ano-nuevo-f644d05e-focus-min0.37-0-400-300.jpg",
+"tema": "Institucional y otras",
 "sobre_director": false
 },
 {
@@ -740,7 +776,6 @@
 "sobre_director": false
 },
 {
-"imagen": "",
 "id": "3dcf0f05b56f0c7a2b94",
 "titulo": "Policía incauta 2,928 puñales y desmantela taller de fabricación de armas blancas en Bonao",
 "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcUJaTVpUMFczcTdzbDJfcFlmMkFpcWdTN0hJblF3YVBVRFZ2SHJVSk5qMTNlS3FKSmFYdnpkcEN2S2pIWDRrYk03Qi01dFhXSjhhZVpZSF9IdzlrY0NOMzVySmJxeVB5UmpvTmx5eHV0VWRnU2pLV1dLWklnNV9DdU5iLVhYRFBIX2lHaDQwME5OWXN3MDNmRnVxWkJIYTZrVXlyNncwaW1oSmpaSHVyczZYOEhIWW1xbnZZNE9GWVNndHI1Y290MmtjMGx0LWph0gHQAUFVX3lxTE1xQlpNWlQwVzNxN3NsMl9wWWYyQWlxZ1M3SEluUXdhUFVEVnZIclVKTmoxM2VLcUpKYVh2emRwQ3ZLakhYNGtiTTdCLTV0WFdKOGFlWllIX0h3OWtjQ04zNXJKYnF5UHlSam9ObHl4dXRVZGdTaktXV0taSWc1X0N1TmItWFhEUEhfaUdoNDAwTk5Zc3cwM2ZGdXFaQkhhNmtVeXI2dzBpbWhKalpIdXJzNlg4SEhZbXFudlk0T0ZZU2d0cjVjb3Qya2MwbHQtamE?oc=5",
@@ -748,6 +783,7 @@
 "dominio": "acento.com.do",
 "resumen": "",
 "publicada": "2026-12-30T00:15:55+00:00",
+"imagen": "",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -884,6 +920,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "88679e942b7f8c9b5d97",
 "titulo": "Cubanos protestan frente a su embajada en RD y cuestionan restricciones policiales",
 "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLTVNcGRGLUgwUXZCNldrQTFNZTZhUmVaVFNQYUhmQmYzSVRYNmZQLWtWci1hdVQ0NGM2ckdnd3VFS3NBNUNXRVQ2eUsxN2JkbFVlUnZJWE01bzFaaW5lTF93cngtLW0tWmI2eUVaR2ZUZ3dzVzVObFZzTGFnNHpSVUo1WHc1QzdTcnRFUnVpWU1fdXBiV3kzR1NXb18wRnFFdTE4ajJZNGp4SDhIU25ELW5pUVF1QXY1LW9BdU1UTlJ5d9IBygFBVV95cUxPU1ptRGNSazdnQjd1ZHRlb0llX3VkQTE1dDZpVU5vZWxnbHcxZnFkZkhFOHNnS3ZTMXlXc2JYdHNLNXYwWDE4Y0J3N0QxWkZSVVQxekVLa3hFaVhodHNKdXlzOFJ6NjA3ZnlkUUt5ZEJDX1U0eDBTMERRdGxiZEhpd19DbW13ekVHYVhuZDFCQldqR053Z2tReVRKOWQwVF9pY2dOVFRnWng1WkIwTUkySmxQWEFJX0VqTlFEYU9SUm1wS3g1UVJfMDFn?oc=5",
@@ -891,7 +928,6 @@
 "dominio": "noticiassin.com",
 "resumen": "",
 "publicada": "2026-12-29T21:03:23+00:00",
-"imagen": "",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
