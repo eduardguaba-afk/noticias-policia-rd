@@ -1,5 +1,5 @@
 {
-"actualizado": "2027-01-01T06:40:34.906910+00:00",
+"actualizado": "2027-01-01T08:34:46.258158+00:00",
 "director": {
 "nombre": "Ernesto Rafael Rodríguez García",
 "rango": "Mayor general",
@@ -464,6 +464,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://eldia.com.do/wp-content/uploads/2026/12/Empresario-desaparecido-225x300.webp",
 "id": "ca89be21c0139ab37dcd",
 "titulo": "Policía localiza en Santiago a empresario y niña de 10 años reportados como desaparecidos",
 "url": "https://eldia.com.do/policia-localiza-en-santiago-a-empresario-y-nina-de-10-anos-reportados-como-desaparecidos/",
@@ -471,7 +472,6 @@
 "dominio": "eldia.com.do",
 "resumen": "",
 "publicada": "2026-12-30T14:42:09+00:00",
-"imagen": "https://eldia.com.do/wp-content/uploads/2026/12/Empresario-desaparecido-225x300.webp",
 "tema": "Seguridad ciudadana",
 "sobre_director": false
 },
