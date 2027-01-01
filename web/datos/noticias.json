@@ -1,5 +1,5 @@
 {
-"actualizado": "2027-01-01T00:49:54.853162+00:00",
+"actualizado": "2027-01-01T06:40:34.906910+00:00",
 "director": {
 "nombre": "Ernesto Rafael Rodríguez García",
 "rango": "Mayor general",
@@ -32,6 +32,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/3En-29-el-famoso-codigo-policial-que-se-llevo-mas-de-320-presuntos-delincuentes-en-2026.jpg.jpeg?fit=400%2C340&quality=100&ssl=1",
 "id": "a94eb43e0f01438c1a5c",
 "titulo": "En 29, el famoso código policial que se llevó más de 320 presuntos delincuentes en 2026",
 "url": "https://elnuevodiario.com.do/en-29-el-famoso-codigo-policial-que-se-llevo-mas-de-320-presuntos-delincuentes-en-2026/",
@@ -39,7 +40,6 @@
 "dominio": "elnuevodiario.com.do",
 "resumen": "",
 "publicada": "2026-12-31T20:25:10+00:00",
-"imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/3En-29-el-famoso-codigo-policial-que-se-llevo-mas-de-320-presuntos-delincuentes-en-2026.jpg.jpeg?fit=400%2C340&quality=100&ssl=1",
 "tema": "Seguridad ciudadana",
 "sobre_director": false
 },
@@ -176,6 +176,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://resources.diariolibre.com/images/2026/12/31/puas-metalicas-para-frenar-robos-en-parques-de-san-francisco-de-macoris-ddce3b39-focus-0-0-400-300.jpg",
 "id": "f4cb8d0a075a3d567998",
 "titulo": "Púas metálicas contra robos en parques de SFM",
 "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/31/puas-metalicas-contra-robos-en-parques-de-sfm/3763025",
@@ -183,11 +184,11 @@
 "dominio": "diariolibre.com",
 "resumen": "El Ayuntamiento de San Francisco de Macorís comenzó a colocar púas metálicas en estructuras de los parques para impedir que personas suban a sustraer lámparas y otros componentes del sistema de iluminación, como parte…",
 "publicada": "2026-12-31T10:29:00+00:00",
-"imagen": "https://resources.diariolibre.com/images/2026/12/31/puas-metalicas-para-frenar-robos-en-parques-de-san-francisco-de-macoris-ddce3b39-focus-0-0-400-300.jpg",
 "tema": "Seguridad ciudadana",
 "sobre_director": false
 },
 {
+"imagen": "https://resources.diariolibre.com/images/2022/12/27/shutterstock763401241-626fdf18-focus-0-0-400-300.jpg",
 "id": "30580c3a1001dfaaccf1",
 "titulo": "Estos son los 10 apellidos más borrachos de Latinoamérica",
 "url": "https://www.diariolibre.com/revista/cultura/2026/12/31/estos-son-los-10-apellidos-mas-borrachos-de-latinoamerica/3763003",
@@ -195,11 +196,11 @@
 "dominio": "diariolibre.com",
 "resumen": "A pocas horas de despedir el año y recibir el 2027, las celebraciones de Nochevieja vuelven a colocar las bebidas alcohólicas entre los elementos habituales de las reuniones familiares , encuentros entre amigos y…",
 "publicada": "2026-12-31T09:57:00+00:00",
-"imagen": "https://resources.diariolibre.com/images/2022/12/27/shutterstock763401241-626fdf18-focus-0-0-400-300.jpg",
 "tema": "Institucional y otras",
 "sobre_director": true
 },
 {
+"imagen": "https://resources.diariolibre.com/images/2026/12/31/allanamientos-en-santiago-con-ocupacion-de-fuegos-artificiales-y-armas-caseras-9f793a77-focus-0-0-400-300.jpg",
 "id": "488b2bd60963310cd3ea",
 "titulo": "Allanamientos en Santiago, decomisan fuegos artificiales",
 "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/31/allanamientos-en-santiago-decomisan-fuegos-artificiales/3762963",
@@ -207,7 +208,6 @@
 "dominio": "diariolibre.com",
 "resumen": "La ocupación de diversos tipos de fuegos artificiales , dos armas de fuego de fabricación casera, armas blancas y otros objetos figura en lo decomisado durante cinco allanamientos realizados por las autoridades en…",
 "publicada": "2026-12-31T08:54:00+00:00",
-"imagen": "https://resources.diariolibre.com/images/2026/12/31/allanamientos-en-santiago-con-ocupacion-de-fuegos-artificiales-y-armas-caseras-9f793a77-focus-0-0-400-300.jpg",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -460,6 +460,18 @@
 "dominio": "remolacha.net",
 "resumen": "La Policía Nacional informó que, tras una ardua labor de seguimiento e investigación, logró localizar en buen estado físico al empresario Ysmael Alejandro Jiménez, reportado como desaparecido en redes sociales. El…",
 "publicada": "2026-12-30T14:43:40+00:00",
+"tema": "Seguridad ciudadana",
+"sobre_director": false
+},
+{
+"id": "ca89be21c0139ab37dcd",
+"titulo": "Policía localiza en Santiago a empresario y niña de 10 años reportados como desaparecidos",
+"url": "https://eldia.com.do/policia-localiza-en-santiago-a-empresario-y-nina-de-10-anos-reportados-como-desaparecidos/",
+"medio": "El Día",
+"dominio": "eldia.com.do",
+"resumen": "",
+"publicada": "2026-12-30T14:42:09+00:00",
+"imagen": "https://eldia.com.do/wp-content/uploads/2026/12/Empresario-desaparecido-225x300.webp",
 "tema": "Seguridad ciudadana",
 "sobre_director": false
 },
@@ -1064,6 +1076,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Denuncian-abuso-policial-contra-joven-en-Sabana-Grande-de-Boya-cuestionan-gestion-del-comandante-local.jpg.jpeg?fit=400%2C340&quality=100&ssl=1",
 "id": "e733757e3fde3d96f47e",
 "titulo": "Denuncian abuso policial tras retención de motocicleta a joven en Sabana Grande de Boyá",
 "url": "https://elnuevodiario.com.do/denuncian-abuso-policial-tras-retencion-de-motocicleta-a-joven-en-sabana-grande-de-boya/",
@@ -1071,7 +1084,6 @@
 "dominio": "elnuevodiario.com.do",
 "resumen": "",
 "publicada": "2026-12-29T14:58:18+00:00",
-"imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Denuncian-abuso-policial-contra-joven-en-Sabana-Grande-de-Boya-cuestionan-gestion-del-comandante-local.jpg.jpeg?fit=400%2C340&quality=100&ssl=1",
 "tema": "Muertes y uso de la fuerza",
 "sobre_director": false
 },
@@ -1160,6 +1172,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "369177b8f4e35eb20aee",
 "titulo": "Policía Nacional intensifica vigilancia en el país por celebraciones de Año Nuevo",
 "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR3JRNnU1alQ0b3pWUzk3aVN3RGZ2N0NIUnBCZmQwVnRRRGZLQXF1UDlLWS1vSEdXejd0WHZvVGVHQWRYQndIb1RKUnUydHRsY1gwOE42Wi1lMEVPZHZmRzZVMWozaDgwazhsbHJfaFRLX0hRdC1pb0hQWElFSnZWRG8zWlFNYmtTRENfX0tpSS1JUklWRF9paG4yRUI0bV9QQm1XLWtRMlp3MHB6VGZZYmwyem8wXzlOUlFkNw?oc=5",
@@ -1167,7 +1180,6 @@
 "dominio": "superregional.com",
 "resumen": "",
 "publicada": "2026-12-29T02:02:03+00:00",
-"imagen": "",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
