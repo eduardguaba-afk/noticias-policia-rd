@@ -1,5 +1,5 @@
 {
-"actualizado": "2027-01-02T07:54:13.206414+00:00",
+"actualizado": "2027-01-02T11:22:28.275553+00:00",
 "director": {
 "nombre": "Ernesto Rafael Rodríguez García",
 "rango": "Mayor general",
@@ -7,6 +7,18 @@
 "decreto": "557-26"
 },
 "noticias": [
+{
+"id": "213152c55f54e50879bd",
+"titulo": "Tres hombres mueren y dos policías resultan heridos tras tiroteo en Villa Mella",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSDdpTnV5MzY2UG5KQWlMWTFsZVczX29hTVZYS0tWaHBnNXAzY05QdWg2c090T2p4VEZvQUlkVnZoVjZDQjFETzRmMnFTZGlTaWRnN1JhY25sNUtyNHpCN016Qk9vb1NuSHUtbE41dDlYX0hWczVQNExlanNCQ19laG9BUWNsVzNnbWRRbjhWWFVKU0hRbENKTjZKcWVkR1lSeS1GUFNqUktzdw?oc=5",
+"medio": "El Seis - Canal 6",
+"dominio": "elseis.do",
+"resumen": "",
+"publicada": "2027-01-02T09:39:21+00:00",
+"imagen": "",
+"tema": "Agentes muertos o heridos",
+"sobre_director": false
+},
 {
 "imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2027/01/Villa-mella-muertes.jpg.jpeg?fit=400%2C340&quality=100&ssl=1",
 "id": "b305dcf7bc5156da35e5",
@@ -53,6 +65,18 @@
 "publicada": "2027-01-01T23:30:11+00:00",
 "imagen": "",
 "tema": "Muertes y uso de la fuerza",
+"sobre_director": false
+},
+{
+"id": "329b0157a97ff96975e8",
+"titulo": "Se entrega a la Policía hombre señalado por muerte en Los Praditos en Año Nuevo",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS0xXSktpOEMxLXFjbGxvV25ZOFdITVlnQkFwX21zUXppSnFtTktPMjZ6T0VNakYzeHU5WHFhM3lyN3Y3Z3JUSWFwUlcyS05NY29UQ2ZjakhVVnN2WEtPVTgwMmZyaWNyVW9YckdsQXFWaE5XZk5iR1J1bG5UamNtekgxZF9jczJJS0IwQTFNLXo4N0NvalJuN3BGMUp5b0phTV96NlVCcGUydw?oc=5",
+"medio": "El Seis - Canal 6",
+"dominio": "elseis.do",
+"resumen": "",
+"publicada": "2027-01-01T22:39:49+00:00",
+"imagen": "",
+"tema": "Operativos y capturas",
 "sobre_director": false
 },
 {
@@ -476,6 +500,18 @@
 "sobre_director": false
 },
 {
+"id": "babc39e302dd9879f8e3",
+"titulo": "Policía Nacional entrega vivienda a cabo que perdió su hogar en incendio",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPenpFQ25veFVlRmxWUWliMWNaVUZERURvWFpMTmxoeHZBOHYzMHFzanJDVXNfTERZODBnb0F0TVJmQXBLWEJEYVM3REszdUNkUEdUTDdGc2dkci1jRC1PU1l5YTQtc1NRaG9uaVNxODJfRzZGNUZKYWppMF8xcUdMLWJTYTNBbWg4Uk5CWXZsa0Z5M0NG?oc=5",
+"medio": "El Caribe",
+"dominio": "elcaribe.com.do",
+"resumen": "",
+"publicada": "2026-12-30T20:35:45+00:00",
+"imagen": "",
+"tema": "Institucional y otras",
+"sobre_director": false
+},
+{
 "id": "116deb2160965b733832",
 "titulo": "Policía apresa a 'Dominguito La Chercha' por presunto robo de RD$ 49,200 de un camión distribuidor en San Juan",
 "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcURWamgyZXhpeHk2OU5wVlI0UnJmTjZwc2VEV01vSjMzeGdDZEVldWdyaElmMzRPTDVwQjFtUHl4ckQwYXVPZHZ2XzJSWGx4V3liZUE2UEViZlVLVi1WUzNnYVBra3JqdmVEUVZWamFaampiZkotRzMyelM4QmtsZHU1MFV4alZtQ0lobXNwNWREdl9NMmotcmtyZ3VFQVh6d1dlcWlSUXU4WnFoX0ZmRkFnZUppdXhLaXQ0SVpxU19RcUNVWVIwc3Rhd0ZKN3pPV1oxZzV3RmhWaU5KQkkzNWhhaE4tN3PSAecBQVVfeXFMTXFEVmpoMmV4aXh5NjlOcFZSNFJyZk42cHNlRFdNb0ozM3hnQ2RFZXVncmhJZjM0T0w1cEIxbVB5eHJEMGF1T2R2dl8yUlhseFd5YmVBNlBFYmZVS1YtVlMzZ2FQa2tyanZlRFFWVmphWmpqYmZKLUczMnpTOEJrbGR1NTBVeGpWbUNJaG1zcDVkRHZfTTJqLXJrcmd1RUFYendXZXFpUlF1OFpxaF9GZkZBZ2VKaXV4S2l0NElacVNfUXFDVVlSMHN0YXdGSjd6T1daMWc1d0ZoVmlOSkJJMzVoYWhOLTdz?oc=5",
@@ -668,6 +704,18 @@
 "sobre_director": false
 },
 {
+"id": "c59e33140a66bdeb3a82",
+"titulo": "Policía apresa a hombre acusado de robar RD$49,200 de camión en San Juan",
+"url": "https://elnuevodiario.com.do/policia-apresa-a-hombre-acusado-de-robar-rd49200-de-camion-en-san-juan/",
+"medio": "El Nuevo Diario",
+"dominio": "elnuevodiario.com.do",
+"resumen": "",
+"publicada": "2026-12-30T14:39:21+00:00",
+"imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Dominguito-La-Chercha.jpeg?fit=369%2C400&quality=100&ssl=1",
+"tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
 "imagen": "https://cdn.com.do/wp-content/uploads/2026/12/Policia-advierte-que-no-permitira-aguinaldos-ni-fiestas-navidenas-sin-autorizacion-480x270.webp",
 "id": "05a224d38776ea674f8a",
 "titulo": "PN localiza en Santiago a empresario reportado como desaparecido en redes sociales",
@@ -764,6 +812,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "825a2eb7c51672247c94",
 "titulo": "Policía incauta RD$ 154,600 a hombre acusado de vender números de lotería ilegalmente en La Vega",
 "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQd2Rpb2wyNFBnWi1HZFFrb3d1OUIzNFB4aVlnSTlxekRSZnA4bVdwUTl5QzFhTm5ER2VjYXFNRFkyd0p3MFlVU0xYZGhudFlIUVhlb0djaVk5cVd1clpXdk40c0dTQ21FYzE3YWZtTktfakpBd0VRRy1sR0VrUDJyVk44SGJRSkdPVDFIVTA0Ulh0N3p4ejU0Z3dyUVBETjFxWVRXTTZvd0tqZFlWbWZRenVrYXZ6VWFvYTdMVWN2dW94VFRPQUxrZHExOWQtN2dYeS1mb0ctc9IB1wFBVV95cUxQd2Rpb2wyNFBnWi1HZFFrb3d1OUIzNFB4aVlnSTlxekRSZnA4bVdwUTl5QzFhTm5ER2VjYXFNRFkyd0p3MFlVU0xYZGhudFlIUVhlb0djaVk5cVd1clpXdk40c0dTQ21FYzE3YWZtTktfakpBd0VRRy1sR0VrUDJyVk44SGJRSkdPVDFIVTA0Ulh0N3p4ejU0Z3dyUVBETjFxWVRXTTZvd0tqZFlWbWZRenVrYXZ6VWFvYTdMVWN2dW94VFRPQUxrZHExOWQtN2dYeS1mb0ctcw?oc=5",
@@ -771,7 +820,6 @@
 "dominio": "acento.com.do",
 "resumen": "",
 "publicada": "2026-12-30T11:00:50+00:00",
-"imagen": "",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
