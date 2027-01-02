@@ -1,5 +1,5 @@
 {
-"actualizado": "2027-01-01T22:12:40.411293+00:00",
+"actualizado": "2027-01-02T00:49:50.725398+00:00",
 "director": {
 "nombre": "Ernesto Rafael Rodríguez García",
 "rango": "Mayor general",
@@ -7,6 +7,42 @@
 "decreto": "557-26"
 },
 "noticias": [
+{
+"id": "b305dcf7bc5156da35e5",
+"titulo": "Tres hombres mueren en enfrentamiento con la Policía en Villa Mella; dos agentes resultan heridos",
+"url": "https://elnuevodiario.com.do/tres-hombres-mueren-en-enfrentamiento-con-la-policia-en-villa-mella-dos-agentes-resultan-heridos/",
+"medio": "El Nuevo Diario",
+"dominio": "elnuevodiario.com.do",
+"resumen": "",
+"publicada": "2027-01-02T00:14:58+00:00",
+"imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2027/01/Villa-mella-muertes.jpg.jpeg?fit=400%2C340&quality=100&ssl=1",
+"tema": "Muertes y uso de la fuerza",
+"sobre_director": false
+},
+{
+"id": "0e94dfbfd4662deec0f5",
+"titulo": "Tres hombres muertos y dos policías heridos en Villa Mella tras supuesto intercambio de disparos",
+"url": "https://eldia.com.do/tres-hombres-muertos-y-dos-policias-heridos-en-villa-mella-tras-supuesto-intercambio-de-disparos/",
+"medio": "El Día",
+"dominio": "eldia.com.do",
+"resumen": "Este artículo fue publicado originalmente en El Día . Santo Domingo.- Tres hombres identificados como Pedro Vladimir Mota, alias \"Pedrito\", de 30 años; Yendy José Figueroa, y Wilkin Balbuena Doñé, conocido como \"Wilkin…",
+"publicada": "2027-01-01T23:47:06+00:00",
+"imagen": "https://eldia.com.do/wp-content/uploads/2026/09/Casa-Julian-Oro-Duro-1.webp",
+"tema": "Agentes muertos o heridos",
+"sobre_director": false
+},
+{
+"id": "2b077291e72a1f62608b",
+"titulo": "¡Los primeros '29″ del año! Tres hombres mueren en presunto enfrentamiento con la Policía en Villa Mella; dos agentes resultan heridos",
+"url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNZTYxczBnZWd3XzJCNFJlVUc2STZ4S3U1SzdxNnN5SXBQa2tkVk0wbDZxcXlCZHA2MFhRNFBfU1prY2tiTV81NnY1dUs2ZWI3TDhvejU1Z1ItNnBPNWoyVWJ3dnJ1azB1OFNrWUkzbTM4QUN4cEFKUktNR0N4SXVOaExJZnBiUzhxd3VqdG9xclNRcDZGYUktM2VkZWxpb1RZd2h2U1pHQkFlMEUtZjd5Nzl3dXY0ejhHb3dSYWgxZ01YVGxOU0NyckZrRDJNaGhRYjZ0cmJNV0lyaC04MUdfV2gyY2QyM2g1bmEtWjMxazJ3RUNhSEpIR2NLYXg3WnlubkRTREJR0gGGAkFVX3lxTE1lNjFzMGdlZ3dfMkI0UmVVRzZJNnhLdTVLN3E2c3lJcFBra2RWTTBsNnFxeUJkcDYwWFE0UF9TWmtja2JNXzU2djV1SzZlYjdMOG96NTVnUi02cE81ajJVYnd2cnVrMHU4U2tZSTNtMzhBQ3hwQUpSS01HQ3hJdU5oTElmcGJTOHF3dWp0b3FyU1FwNkZhSS0zZWRlbGlvVFl3aHZTWkdCQWUwRS1mN3k3OXd1djR6OEdvd1JhaDFnTVhUbE5TQ3JyRmtEMk1oaFFiNnRyYk1XSXJoLTgxR19XaDJjZDIzaDVuYS1aMzFrMndFQ2FISkhHY0theDdaeW5uRFNEQlE?oc=5",
+"medio": "Acento",
+"dominio": "acento.com.do",
+"resumen": "",
+"publicada": "2027-01-01T23:30:11+00:00",
+"imagen": "",
+"tema": "Muertes y uso de la fuerza",
+"sobre_director": false
+},
 {
 "id": "892adc8b804ea7f20d8c",
 "titulo": "Se entrega a la Policía acusado de matar hombre en Los Praditos el primer día del año",
@@ -20,6 +56,18 @@
 "sobre_director": false
 },
 {
+"id": "0c4e99efdef34bf9e6bd",
+"titulo": "Caen abatidos tres presuntos delincuentes en Villa Mella",
+"url": "https://www.diariolibre.com/actualidad/nacional/2027/01/01/caen-abatidos-tres-presuntos-delincuentes-en-villa-mella/3763932",
+"medio": "Diario Libre",
+"dominio": "diariolibre.com",
+"resumen": "La Policía Nacional informó la noche de este viernes que tres presuntos delincuentes cayeron abatidos y dos agentes resultaron heridos durante un supuesto intercambio de disparos con miembros de la institución, en el…",
+"publicada": "2027-01-01T19:52:00+00:00",
+"imagen": "https://resources.diariolibre.com/images/2027/01/02/caen-abatidos-tres-presuntos-delincuentes-en-villa-mella-746b2907-focus-0-0-400-300.png",
+"tema": "Muertes y uso de la fuerza",
+"sobre_director": false
+},
+{
 "id": "f6b4a28c3149c26a3116",
 "titulo": "Policía apresa a un hombre en La Vega por presunta venta ilegal de lotería",
 "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZUJSblpPNTZGYjBuckx3QzJTcWhwZXl0MjRFMmlIei1zSDJ6UVNMQU52cWpJX0xxdEdkY3FyblBjemhMM3J5VnJPbHpUaGRBUnQ4WElPdE51NWl4RXNmM2lZTGxqdy1sTnBSNnRtMDFFUjJSUHhfVEhiMG9FV25FckpYTlI4c2p4X2VZcTVaWVBDQ19Vd2RLTTU4WVd5SDNXZFpr?oc=5",
@@ -29,6 +77,18 @@
 "publicada": "2027-01-01T19:40:02+00:00",
 "imagen": "",
 "tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
+"id": "bb88ac3a9450558b7d84",
+"titulo": "Homicidio en La Vega: hombre muere tras varios disparos en incidente",
+"url": "https://www.diariolibre.com/actualidad/sucesos/2027/01/01/homicidio-en-la-vega-hombre-muere-tras-varios-disparos-en-incidente/3763856",
+"medio": "Diario Libre",
+"dominio": "diariolibre.com",
+"resumen": "Un hombre murió a causa de heridas de arma de fuego durante un incidente ocurrido la madrugada de este viernes 1 de enero de 2027 , en la calle Sánchez, sector El Nápoles, de La Vega, en un hecho que habría ocurrido en…",
+"publicada": "2027-01-01T17:27:00+00:00",
+"imagen": "https://resources.diariolibre.com/images/2026/10/20/ryan-hanafin-acusado-de-asesinato-de-su-madre-en-massachusetts-97ca1006-focus-0-0-400-300.jpg",
+"tema": "Seguridad ciudadana",
 "sobre_director": false
 },
 {
@@ -92,6 +152,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "6da89e6e771349920d6b",
 "titulo": "Policía entrega vivienda a cabo que perdió su hogar en un incendio en Barahona",
 "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORlBrZVRoNk1KMWdreUVqbXRjSl9XZTVqdmJkcHdSNnlNMGVlYU1rUlltdDhHUWozVXBIQk9idFREdnRhZHVXaGxyUkxlQjVSM2hXRkwwRnBEV3RsaWNRWWZ1VmRLN1hsQXBjaHJ1cGNNOXpMVG5IVFowRGZzaDA2bnRkZlNjVk0?oc=5",
@@ -99,7 +160,6 @@
 "dominio": "atardecer.com.do",
 "resumen": "",
 "publicada": "2026-12-31T21:13:16+00:00",
-"imagen": "",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
@@ -464,6 +524,18 @@
 "sobre_director": false
 },
 {
+"id": "b0da352944f6dd2b6380",
+"titulo": "PN arresta a hombre acusado de robar RD$49,200 de un camión distribuidor en San Juan",
+"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTHExb1lkNE1PYS02al9QNjBkUEVOR25RSWdRNWZrWmxYaGNqTEFTeUtCMHpSYXlFN2w2NnVFd3REaUo1OVZVQzk0SEVxQ3h1QWNCdnRMYnYwR2lhbWo4OXVqcktOV2R1dFgzQ1hGWm5mWWQwQjhDUnBiNWNVcnJGZkFYZlhGOTdLQlR4endKVmYwQmxybm1Ra1R4VHJBam5SejBjVjFZXzh2SFUweXByXzAxQlZ4X0oyYkpYY25yVG4?oc=5",
+"medio": "Super Regional",
+"dominio": "superregional.com",
+"resumen": "",
+"publicada": "2026-12-30T18:00:22+00:00",
+"imagen": "",
+"tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
 "imagen": "https://i0.wp.com/remolacha.net/wp-content/uploads/2026/12/armas-esperanza-200x158.jpg?resize=200%2C158&ssl=1",
 "id": "4bddf9f803f072acc458",
 "titulo": "Vainas ocupadas durante allanamientos en Esperanza",
@@ -776,6 +848,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "3dcf0f05b56f0c7a2b94",
 "titulo": "Policía incauta 2,928 puñales y desmantela taller de fabricación de armas blancas en Bonao",
 "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcUJaTVpUMFczcTdzbDJfcFlmMkFpcWdTN0hJblF3YVBVRFZ2SHJVSk5qMTNlS3FKSmFYdnpkcEN2S2pIWDRrYk03Qi01dFhXSjhhZVpZSF9IdzlrY0NOMzVySmJxeVB5UmpvTmx5eHV0VWRnU2pLV1dLWklnNV9DdU5iLVhYRFBIX2lHaDQwME5OWXN3MDNmRnVxWkJIYTZrVXlyNncwaW1oSmpaSHVyczZYOEhIWW1xbnZZNE9GWVNndHI1Y290MmtjMGx0LWph0gHQAUFVX3lxTE1xQlpNWlQwVzNxN3NsMl9wWWYyQWlxZ1M3SEluUXdhUFVEVnZIclVKTmoxM2VLcUpKYVh2emRwQ3ZLakhYNGtiTTdCLTV0WFdKOGFlWllIX0h3OWtjQ04zNXJKYnF5UHlSam9ObHl4dXRVZGdTaktXV0taSWc1X0N1TmItWFhEUEhfaUdoNDAwTk5Zc3cwM2ZGdXFaQkhhNmtVeXI2dzBpbWhKalpIdXJzNlg4SEhZbXFudlk0T0ZZU2d0cjVjb3Qya2MwbHQtamE?oc=5",
@@ -783,7 +856,6 @@
 "dominio": "acento.com.do",
 "resumen": "",
 "publicada": "2026-12-30T00:15:55+00:00",
-"imagen": "",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
