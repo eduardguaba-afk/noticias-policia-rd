@@ -1,5 +1,5 @@
 {
-"actualizado": "2027-01-02T00:49:50.725398+00:00",
+"actualizado": "2027-01-02T02:57:07.509124+00:00",
 "director": {
 "nombre": "Ernesto Rafael Rodríguez García",
 "rango": "Mayor general",
@@ -8,6 +8,7 @@
 },
 "noticias": [
 {
+"imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2027/01/Villa-mella-muertes.jpg.jpeg?fit=400%2C340&quality=100&ssl=1",
 "id": "b305dcf7bc5156da35e5",
 "titulo": "Tres hombres mueren en enfrentamiento con la Policía en Villa Mella; dos agentes resultan heridos",
 "url": "https://elnuevodiario.com.do/tres-hombres-mueren-en-enfrentamiento-con-la-policia-en-villa-mella-dos-agentes-resultan-heridos/",
@@ -15,8 +16,19 @@
 "dominio": "elnuevodiario.com.do",
 "resumen": "",
 "publicada": "2027-01-02T00:14:58+00:00",
-"imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2027/01/Villa-mella-muertes.jpg.jpeg?fit=400%2C340&quality=100&ssl=1",
 "tema": "Muertes y uso de la fuerza",
+"sobre_director": false
+},
+{
+"id": "4af0bb3953bf1e7ec24f",
+"titulo": "Tres hombres mueren en enfrentamiento con la PN en Villa Mella; dos agentes resultan heridos",
+"url": "https://elnuevodiario.com.do/tres-hombres-mueren-en-enfrentamiento-con-la-pn-en-villa-mella-dos-agentes-resultan-heridos/",
+"medio": "El Nuevo Diario",
+"dominio": "elnuevodiario.com.do",
+"resumen": "",
+"publicada": "2027-01-02T00:14:58+00:00",
+"imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2027/01/Villa-mella-muertes.jpg.jpeg?fit=400%2C340&quality=100&ssl=1",
+"tema": "Agentes muertos o heridos",
 "sobre_director": false
 },
 {
@@ -281,6 +293,18 @@
 "publicada": "2026-12-31T17:02:04+00:00",
 "imagen": "",
 "tema": "Seguridad ciudadana",
+"sobre_director": false
+},
+{
+"id": "a90769f71eafe5f05404",
+"titulo": "Operativos policiales en Santiago resultan en decomiso de pirotecnia y armas",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORlVwUjJCdzRySmx3ZjJvYkhYcW1PUzFTa0NMazRhbW85enNwdnU1Z1J4NmZsYmVJVUt6VU02N2dhdlBMVG5vTHg0OU5ZVzZxTWtVNGN0LUo1bGhESk5TRVJ3UkZObnlvOEtiT3A5R3dzY3RXQmFGQUhRb3ZHYy1JWElsWGF2M0FZNXRxeVdtX3RTaUF2NWdwaE1EcFhnTXpTdWdXWkVwdENjam9WTXJYTFJ5NlY1dw?oc=5",
+"medio": "Super Regional",
+"dominio": "superregional.com",
+"resumen": "",
+"publicada": "2026-12-31T17:00:11+00:00",
+"imagen": "",
+"tema": "Operativos y capturas",
 "sobre_director": false
 },
 {
@@ -800,6 +824,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "2280c76dbe229196cf3d",
 "titulo": "Policía desmantela taller clandestino de armas blancas en Bonao",
 "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWjdSXzJ3QlpNNG5Kd0RBRmhKR0xFUEVZOWEydm5LS3B6UHc5TDVPaWRVdS14Mko5TnhlM1AzRTUxLVRlYlhYSXhpbFQyX044dUJxYTgzUldrY255aFY1UGRsWHkxZm4xZ2RScGpiWDVNc1U2M3VoeHB3OXNJSXNQNkpzeE1XVHFybzF0LTdTbkY1ZWF6bFNGSHR4WVdsVzNCVFplcA?oc=5",
@@ -807,7 +832,6 @@
 "dominio": "superregional.com",
 "resumen": "",
 "publicada": "2026-12-30T02:00:11+00:00",
-"imagen": "",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -824,6 +848,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "b675745c4fab94ce0e55",
 "titulo": "Riña con armas blancas deja tres heridos bajo custodia policial en Esperanza",
 "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVmY2T2tvbi1IQU9jRllHeEx3NVdwdTBodU9uUjg4dmR5enRoX1VjUUlsSmdpQzkwZjc0bTFQXzhrSmNublFsZTFQUGtkMUR3NFpNMTFuQW5RQmRweFFTZFJZUHJHSklGTkFYOEZ2T2ZtVklVbk9lSXRPRTA4MFVlVkNySmZDTHEzMTNudWt2dk1HNGpGZ1gxbEVoSjZWaWdEbXhwVFJB?oc=5",
@@ -831,7 +856,6 @@
 "dominio": "elseis.do",
 "resumen": "",
 "publicada": "2026-12-30T01:42:29+00:00",
-"imagen": "",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
