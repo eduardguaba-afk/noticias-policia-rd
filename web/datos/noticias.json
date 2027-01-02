@@ -1,5 +1,5 @@
 {
-"actualizado": "2027-01-02T11:22:28.275553+00:00",
+"actualizado": "2027-01-02T16:27:25.080153+00:00",
 "director": {
 "nombre": "Ernesto Rafael Rodríguez García",
 "rango": "Mayor general",
@@ -7,6 +7,66 @@
 "decreto": "557-26"
 },
 "noticias": [
+{
+"id": "36848da2046db9b87ce2",
+"titulo": "“Código 29” y “mano dura”: la Policía se inagura en 2027 con tres muertos en Villa Mella",
+"url": "https://elnacional.com.do/nacionales/codigo-29-mano-dura-policia-inagura-2027-tres-muertos-villa-mella_590261.html",
+"medio": "El Nacional",
+"dominio": "elnacional.com.do",
+"resumen": "Los fallecidos fueron identificados como Pedro Vladimir Mota, Yendy José Figueroa y Wilkin Balbuena Doñé",
+"publicada": "2027-01-02T15:07:22+00:00",
+"imagen": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2027/01/02/6b390c069551e.jpeg",
+"tema": "Seguridad ciudadana",
+"sobre_director": false
+},
+{
+"id": "2b7b4bf606ccc1340f46",
+"titulo": "Arrestan a tres por llevarse sacos de limones",
+"url": "https://remolacha.net/2027/01/arrestan-a-tres-por-llevarse-sacos-de-limones/",
+"medio": "Remolacha",
+"dominio": "remolacha.net",
+"resumen": "República Dominicana.–La Policía Nacional arrestó a tres hombres acusados de robarse unos 1,200 limones de una finca privada en Loma de Guayacanes, Valverde. Los detenidos son dos haitianos de 27 y 20 años y un…",
+"publicada": "2027-01-02T13:32:00+00:00",
+"imagen": "https://i0.wp.com/remolacha.net/wp-content/uploads/2027/01/ladrones-de-limones-650x400-1.webp?resize=200%2C123&ssl=1",
+"tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
+"id": "ccbccb9ec50149b0d564",
+"titulo": "Tres hombres mueren en presunto enfrentamiento con la Policía; dos agentes resultan heridos",
+"url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWnZxYUNRNVNXRnowWGs2MHZMVjZtTWRWVjNVdTZibWVKbHNZSUFMLWFQTVN1T2h4dzFqV0otem5RUHVVSEpILUV1U2xaTWpIbWRybnVDWEZ0X2Q0ZVVaUG1HVmJ1eXRMNGptb1dqRGFpamxUSktrUExyLVVCbVJtSF93MkZMMzNzU3pnaWdEenl5dVZtb251UGVPT2t5bHVCR1NuV0gtb2Jqd0F3dWl4c2VQYTVyQzNEZzktMkZUbWQ1YS01Zi0yUUZaeGhUNkHSAdcBQVVfeXFMUDhuSGxsSGZDblJlRzNCLWF2Q1I3NzktUExCVXdLNlZTZzhZSWxqbFA3SW9ZaFMwcVV1OHhnbTNmN0hwZGlCeFVLUnJfWHBCNy00bmJ6Z1RJc3N1UkxMMFN4a2luRk5halptT0dUcnBLSnEyV0hqQ0ZHTERvTFVQX3FBODIwSzYtdDJFTzYwOEFrNm1uTGw3U1hfcFBaMnRNTjF3MGJwclI1bFVIcjVVTTVCaXBNWUJma29WczBFTWJkanctTFhtYlJtclB4WWlERTVTS2lyTjQ?oc=5",
+"medio": "Noticias SIN",
+"dominio": "noticiassin.com",
+"resumen": "",
+"publicada": "2027-01-02T12:25:28+00:00",
+"imagen": "",
+"tema": "Muertes y uso de la fuerza",
+"sobre_director": false
+},
+{
+"id": "136a9c2572bb65aaf0f4",
+"titulo": "Mueren tres hombres durante presunto enfrentamiento con la Policía en Villa Mella",
+"url": "https://z101digital.com/mueren-tres-hombres-durante-presunto-enfrentamiento-con-la-policia-en-villa-mella/",
+"medio": "Z Digital",
+"dominio": "z101digital.com",
+"resumen": "",
+"publicada": "2027-01-02T11:45:02+00:00",
+"imagen": "https://z101digital.com/wp-content/uploads/2026/05/fd05e180-a5af-4ef4-b147-e2f87a522f30-300x190.png",
+"tema": "Muertes y uso de la fuerza",
+"sobre_director": false
+},
+{
+"id": "81c1e323481c1e12430b",
+"titulo": "Enfrentamiento con la Policía deja tres hombres muertos y dos agentes heridos en Villa Mella",
+"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORGJHY3l2Nkswd1dGcFZwVHBKZmxEcjRYRzZnbWk4aVFmTUd0WnhWQnpmY3p5Q1dvOHRGa0JSMU1WVUdTNXR5VG5NdDRJTVE5cG5pdVJYTVByRTNJeFVHMWJfSTR1UWx5ZXFpN1JXMEhxVGRTQ0p6ejlhU1l2NTRfZE9MVmpCeVEwUkhLVzJnVUtLQUxaN2E0RVZsU3ExazRqbUVhNkpqRGNnWGJiNWVmN0JnUEJ6T1hwTGtIedIBwgFBVV95cUxQR1IxU3dUbWhnMnBUbjg3Q3RUdi1kVF83OGpVMm5YempwTTJpT1NrcTR1bER4QVotZjhIMVdKekxtLUNXbGtUdS1NR0hBR1FUQ0ppTmNoTFNhSUJUX1NWRDlsYmI0RDk2M0dFQUhoZVFobHFoZ1pvREYxV1p6d1hOVU1UcHYwdjdybzNLZDJxSVVuRElRajdwUnc2dFJnd0JRMEZZSUxUNlJVRkdETDladEM0OUdULWcySlNCek8xdzZ0dw?oc=5",
+"medio": "Hoy",
+"dominio": "hoy.com.do",
+"resumen": "",
+"publicada": "2027-01-02T11:08:48+00:00",
+"imagen": "",
+"tema": "Muertes y uso de la fuerza",
+"sobre_director": false
+},
 {
 "id": "213152c55f54e50879bd",
 "titulo": "Tres hombres mueren y dos policías resultan heridos tras tiroteo en Villa Mella",
@@ -16,6 +76,18 @@
 "resumen": "",
 "publicada": "2027-01-02T09:39:21+00:00",
 "imagen": "",
+"tema": "Agentes muertos o heridos",
+"sobre_director": false
+},
+{
+"id": "16282fbec00a2948a70f",
+"titulo": "Policía Nacional mata tres alegados delincuentes en Villa Mella; dos agentes resultan heridos",
+"url": "https://proceso.com.do/2027/01/01/policia-nacional-mata-tres-alegados-delincuentes-en-villa-mella-dos-agentes-resultan-heridos/",
+"medio": "Proceso.com.do",
+"dominio": "proceso.com.do",
+"resumen": "",
+"publicada": "2027-01-02T02:00:03+00:00",
+"imagen": "https://proceso.com.do/wp-content/uploads/2027/01/tres-fallecidos-en-villa-mella-367x215.jpg",
 "tema": "Agentes muertos o heridos",
 "sobre_director": false
 },
@@ -44,6 +116,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://eldia.com.do/wp-content/uploads/2026/09/Casa-Julian-Oro-Duro-1.webp",
 "id": "0e94dfbfd4662deec0f5",
 "titulo": "Tres hombres muertos y dos policías heridos en Villa Mella tras supuesto intercambio de disparos",
 "url": "https://eldia.com.do/tres-hombres-muertos-y-dos-policias-heridos-en-villa-mella-tras-supuesto-intercambio-de-disparos/",
@@ -51,7 +124,6 @@
 "dominio": "eldia.com.do",
 "resumen": "Este artículo fue publicado originalmente en El Día . Santo Domingo.- Tres hombres identificados como Pedro Vladimir Mota, alias \"Pedrito\", de 30 años; Yendy José Figueroa, y Wilkin Balbuena Doñé, conocido como \"Wilkin…",
 "publicada": "2027-01-01T23:47:06+00:00",
-"imagen": "https://eldia.com.do/wp-content/uploads/2026/09/Casa-Julian-Oro-Duro-1.webp",
 "tema": "Agentes muertos o heridos",
 "sobre_director": false
 },
@@ -128,6 +200,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://eldia.com.do/wp-content/uploads/2026/10/9_Nacionales_8_1p01-1024x599.webp",
 "id": "9dde680861cf36d0b475",
 "titulo": "Tasa acumulada de homicidios en República Dominicana baja a 7.58 por cada 100,000 habitantes al cierre de 2026",
 "url": "https://eldia.com.do/tasa-acumulada-de-homicidios-en-republica-dominicana-baja-a-7-58-por-cada-100000-habitantes-al-cierre-de-2026/",
@@ -135,11 +208,11 @@
 "dominio": "eldia.com.do",
 "resumen": "Este artículo fue publicado originalmente en El Día . Santo Domingo.- La Policía Nacional aclaró que la Fuerza de Tarea Conjunta informó sobre la reducción de la tasa acumulada de homicidios en Republica Dominicana, que…",
 "publicada": "2027-01-01T17:09:42+00:00",
-"imagen": "https://eldia.com.do/wp-content/uploads/2026/10/9_Nacionales_8_1p01-1024x599.webp",
 "tema": "Seguridad ciudadana",
 "sobre_director": false
 },
 {
+"imagen": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2027/01/01/6b37d3113b041.jpeg",
 "id": "9c912b441124cf1d2933",
 "titulo": "La capital amanece en pausa: las calles vacías, poco movimiento comercial y patrullaje policial",
 "url": "https://elnacional.com.do/nacionales/ciudades/capital-amanece-pausa-calles-vacias-poco-movimiento-comercial-patrullaje-policial_590209.html",
@@ -147,7 +220,6 @@
 "dominio": "elnacional.com.do",
 "resumen": "En un recorrido por las principales arterias y barrios populares del Gran Santo Domingo este 1 de enero, la ciudad se muestra irreconocible: el silencio sustituye al caos habitual, mientras la Policía Nacional y el…",
 "publicada": "2027-01-01T17:00:22+00:00",
-"imagen": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2027/01/01/6b37d3113b041.jpeg",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -320,6 +392,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "a90769f71eafe5f05404",
 "titulo": "Operativos policiales en Santiago resultan en decomiso de pirotecnia y armas",
 "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORlVwUjJCdzRySmx3ZjJvYkhYcW1PUzFTa0NMazRhbW85enNwdnU1Z1J4NmZsYmVJVUt6VU02N2dhdlBMVG5vTHg0OU5ZVzZxTWtVNGN0LUo1bGhESk5TRVJ3UkZObnlvOEtiT3A5R3dzY3RXQmFGQUhRb3ZHYy1JWElsWGF2M0FZNXRxeVdtX3RTaUF2NWdwaE1EcFhnTXpTdWdXWkVwdENjam9WTXJYTFJ5NlY1dw?oc=5",
@@ -327,7 +400,6 @@
 "dominio": "superregional.com",
 "resumen": "",
 "publicada": "2026-12-31T17:00:11+00:00",
-"imagen": "",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -416,7 +488,6 @@
 "sobre_director": false
 },
 {
-"imagen": "",
 "id": "47cde84b82b52b312bcc",
 "titulo": "Policía recibe nueva vivienda en Cabral tras perder su hogar",
 "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdThqWFd5cVJrS2stWkt5Tm1CdEZmZkVLZHc3RXBMTFBxb0RHRHIybzhWa2F2dmZLR3ZvNnFCNmNpMFVpOFpHQnluTTdHdUFJLUxpbjd2eGZOdlU1NVZvMUo0a0p1Q0lZbVJlWi1NVmtBNmpfWXBKR213SWhITnVkb0NkSVFMbHdJYVR3djRGVURuQWpUS1RaQ1JXazY5SVpu?oc=5",
@@ -424,6 +495,7 @@
 "dominio": "superregional.com",
 "resumen": "",
 "publicada": "2026-12-31T04:00:25+00:00",
+"imagen": "",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
@@ -572,6 +644,18 @@
 "sobre_director": false
 },
 {
+"id": "45a3e737cbd51413106c",
+"titulo": "Policía desmantela centro de bebidas adulteradas en Miches",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNjJjNUdsbUlfNkRkQlpaQzVBRHd6N3dVb3l0SlRaT0NGV0NlOC1fNE1nX3h4SWFaYm1pdHluUWxnUXhRb0p3ejF6ZFBKX0hrVXFubmgtdXNrTkt6TGFtaWtUYlNIUXhsRHRHSktMV19RNS0xUG5IWlRnZ00ydmhlM21qd0lEQkEyZWFHenRGcm5HaUU3Zmp5Rmtiblo2a195REw0?oc=5",
+"medio": "El Caribe",
+"dominio": "elcaribe.com.do",
+"resumen": "",
+"publicada": "2026-12-30T18:27:20+00:00",
+"imagen": "",
+"tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
 "imagen": "https://i0.wp.com/remolacha.net/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-30-143744.png?resize=200%2C138&ssl=1",
 "id": "c3c8d649d4861b5aea4b",
 "titulo": "Tipo hiere a cinco policías en Washington Heights",
@@ -644,6 +728,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "a3e97bd3ab2b5f42993c",
 "titulo": "Policía Nacional intensificará labores preventivas durante las festividades de Año Nuevo",
 "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZFVRN1g1OExvenF2VzlXR3BMaF9jU3FVLUZEd280UGJybFJvamxmYlQ5bTZXYnF3NFVnZEFHanJjX2xseGxHRHFwMnZEeFdkbm9adHdLY3BoWlpsekFwbERTVHhWdlh4V1RqVEhIZ2RDVF9LV2NETTNDYjA0RlRXLXRaUUJnNmtGUF9FMFVkVDJXOGp2SkxKRUI2aWlWaHd0OVZFZ0pveGdCUWU5LW4wQTM5QjFiUTRlTGlmR3RSU2FqQVZQZDlGNzRueXNmeE3SAc8BQVVfeXFMTmRVUTdYNThMb3pxdlc5V0dwTGhfY1NxVS1GRHdvNFBicmxSb2psZmJUOW02V2JxdzRVZ2RBR2pyY19sbHhsR0RxcDJ2RHhXZG5vWnR3S2NwaFpabHpBcGxEU1R4VnZYeFdUalRISGdkQ1RfS1djRE0zQ2IwNEZUVy10WlFCZzZrRlBfRTBVZFQyVzhqdkpMSkVCNmlpVmh3dDlWRWdKb3hnQlFlOS1uMEEzOUIxYlE0ZUxpZkd0UlNhakFWUGQ5Rjc0bnlzZnhN?oc=5",
@@ -651,7 +736,6 @@
 "dominio": "acento.com.do",
 "resumen": "",
 "publicada": "2026-12-30T15:48:37+00:00",
-"imagen": "",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
@@ -704,6 +788,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Dominguito-La-Chercha.jpeg?fit=369%2C400&quality=100&ssl=1",
 "id": "c59e33140a66bdeb3a82",
 "titulo": "Policía apresa a hombre acusado de robar RD$49,200 de camión en San Juan",
 "url": "https://elnuevodiario.com.do/policia-apresa-a-hombre-acusado-de-robar-rd49200-de-camion-en-san-juan/",
@@ -711,7 +796,6 @@
 "dominio": "elnuevodiario.com.do",
 "resumen": "",
 "publicada": "2026-12-30T14:39:21+00:00",
-"imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Dominguito-La-Chercha.jpeg?fit=369%2C400&quality=100&ssl=1",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -728,6 +812,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "f77fd90946bcf46c95cd",
 "titulo": "PN localiza sano y salvo a empresario desaparecido en Santiago",
 "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLXlRaDE2M2xlTmFzdmVWc0d2cXQ4X1MxY3ZQYlRnX2Y3SjBXV2xndzRVTFpzYk9vR05wdUtwSkdiWDNkNk5rRTZxTkR6ekc2ejJCdXBSZGh1MmctX3R4aEJTSmc4cU45cnItSE1XRC05V013ZEd6WEVaUm5HV3JKc2RGT3ZFaHBRMkptblkzQlFxeFR1QlE?oc=5",
@@ -735,7 +820,6 @@
 "dominio": "n.com.do",
 "resumen": "",
 "publicada": "2026-12-30T14:20:35+00:00",
-"imagen": "",
 "tema": "Seguridad ciudadana",
 "sobre_director": false
 },
