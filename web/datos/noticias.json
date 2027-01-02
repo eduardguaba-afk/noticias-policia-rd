@@ -1,5 +1,5 @@
 {
-"actualizado": "2027-01-02T02:57:07.509124+00:00",
+"actualizado": "2027-01-02T07:54:13.206414+00:00",
 "director": {
 "nombre": "Ernesto Rafael Rodríguez García",
 "rango": "Mayor general",
@@ -20,6 +20,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2027/01/Villa-mella-muertes.jpg.jpeg?fit=400%2C340&quality=100&ssl=1",
 "id": "4af0bb3953bf1e7ec24f",
 "titulo": "Tres hombres mueren en enfrentamiento con la PN en Villa Mella; dos agentes resultan heridos",
 "url": "https://elnuevodiario.com.do/tres-hombres-mueren-en-enfrentamiento-con-la-pn-en-villa-mella-dos-agentes-resultan-heridos/",
@@ -27,7 +28,6 @@
 "dominio": "elnuevodiario.com.do",
 "resumen": "",
 "publicada": "2027-01-02T00:14:58+00:00",
-"imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2027/01/Villa-mella-muertes.jpg.jpeg?fit=400%2C340&quality=100&ssl=1",
 "tema": "Agentes muertos o heridos",
 "sobre_director": false
 },
@@ -140,6 +140,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://resources.diariolibre.com/images/2027/01/01/con-musica-bebidas-y-baile-barrios-capitalenos-celebran-el-ano-nuevo-f644d05e-focus-min0.37-0-400-300.jpg",
 "id": "e972be840d2d195071ff",
 "titulo": "Con música, bebidas y baile, barrios capitaleños celebran el Año Nuevo",
 "url": "https://www.diariolibre.com/actualidad/ciudad/2027/01/01/con-musica-bebidas-y-baile-barrios-capitalenos-celebran-el-ano-nuevo/3763670",
@@ -147,11 +148,11 @@
 "dominio": "diariolibre.com",
 "resumen": "Entre el estruendo de las bocinas , las botellas de cerveza , el ruido de las motocicletas y las sonrisas de sus residentes, los barrios capitaleños continúan celebrando la llegada del año 2027. Diez horas después de…",
 "publicada": "2027-01-01T11:33:00+00:00",
-"imagen": "https://resources.diariolibre.com/images/2027/01/01/con-musica-bebidas-y-baile-barrios-capitalenos-celebran-el-ano-nuevo-f644d05e-focus-min0.37-0-400-300.jpg",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
 {
+"imagen": "https://resources.diariolibre.com/images/2027/01/01/celebraciones-con-fuegos-artificiales-en-santiago-para-recibir-el-2027-11b5e81e-focus-0.02-min0.12-400-300.png",
 "id": "9373bfa939a40e74b7d9",
 "titulo": "Celebraciones con fuegos artificiales en Santiago para recibir el 2027",
 "url": "https://www.diariolibre.com/actualidad/ciudad/2027/01/01/celebraciones-con-fuegos-artificiales-en-santiago-para-recibir-el-2027/3763629",
@@ -159,7 +160,6 @@
 "dominio": "diariolibre.com",
 "resumen": "La llegada del año 2027 estuvo marcada por numerosas detonaciones de fuegos artificiales en distintos sectores de Santiago , pese a las advertencias de las autoridades sobre su uso y las disposiciones relativas a los…",
 "publicada": "2027-01-01T10:39:00+00:00",
-"imagen": "https://resources.diariolibre.com/images/2027/01/01/celebraciones-con-fuegos-artificiales-en-santiago-para-recibir-el-2027-11b5e81e-focus-0.02-min0.12-400-300.png",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
@@ -176,6 +176,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/31/6b36c526cf8e8.webp",
 "id": "cc23d69a2724966c8da2",
 "titulo": "Policía Nacional desmiente a Tolentino sobre supuesto tiroteo en Las Caobas y Herrera",
 "url": "https://elnacional.com.do/nacionales/policiales/policia-nacional-desmiente-tolentino-sobre-supuesto-tiroteo-caobas-herrera_590175.html",
@@ -183,7 +184,6 @@
 "dominio": "elnacional.com.do",
 "resumen": "La Subdirección de Investigaciones de Santo Domingo Oeste califica de falsa información difundida por el comunicador",
 "publicada": "2026-12-31T21:12:56+00:00",
-"imagen": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/31/6b36c526cf8e8.webp",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
@@ -308,6 +308,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "d98d9feb5d2a3be6a06b",
 "titulo": "Policía Nacional pide recibir el Año Nuevo sin disparos al aire",
 "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRHJyWlMxQVowaW8tVWgxd0tsSEtkWE5FS0NCN0d5YnM4QVc4SHllZ1FHUHE4WVVOSm5mbXRTZjRNMXZOaUhJNWtpcHJKR2w4Tm0yRXJhNS1tTHVxcmNMWE5FZV93X2lPelgzSUZLbHJta0o0N2s1OUIya0FacHdMVW1kdFU?oc=5",
@@ -315,7 +316,6 @@
 "dominio": "atardecer.com.do",
 "resumen": "",
 "publicada": "2026-12-31T16:36:39+00:00",
-"imagen": "",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
@@ -328,6 +328,18 @@
 "dominio": "diariolibre.com",
 "resumen": "Las Fuerzas Armadas reforzaron el despliegue de personal militar y vehículos en apoyo a las labores de seguridad que desarrolla la Policía Nacional durante la segunda fase del operativo \"Prevención por la Vida 360,…",
 "publicada": "2026-12-31T16:02:00+00:00",
+"tema": "Operativos y capturas",
+"sobre_director": false
+},
+{
+"id": "22a3ae6663efe24942a7",
+"titulo": "Policía Nacional y Ministerio Público realizan allanamientos en Santiago",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQzk5VzBnaGxpNnRzcE5GNDExckk2REZVM1FpekpvOUZzTWFfaUJ1d0pFZEpNUWtYSEc1QzlicmZ5c1Q4RF9UMXBITXAyNmRGNkVCUHJRdFVrRllxNXBlSF9LUjlOZHY0Yl9sc184V3lpOHc1QTlOc0ltVUM2SG9jU3VsY3UyelJWTGt5TjRFVWdLUzNGQXJFSm9PUlpQekc1QkhIRXMtSVNnUDE0c0ltNzVLa0R2UQ?oc=5",
+"medio": "El Caribe",
+"dominio": "elcaribe.com.do",
+"resumen": "",
+"publicada": "2026-12-31T13:33:26+00:00",
+"imagen": "",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -380,6 +392,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "47cde84b82b52b312bcc",
 "titulo": "Policía recibe nueva vivienda en Cabral tras perder su hogar",
 "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdThqWFd5cVJrS2stWkt5Tm1CdEZmZkVLZHc3RXBMTFBxb0RHRHIybzhWa2F2dmZLR3ZvNnFCNmNpMFVpOFpHQnluTTdHdUFJLUxpbjd2eGZOdlU1NVZvMUo0a0p1Q0lZbVJlWi1NVmtBNmpfWXBKR213SWhITnVkb0NkSVFMbHdJYVR3djRGVURuQWpUS1RaQ1JXazY5SVpu?oc=5",
@@ -387,7 +400,6 @@
 "dominio": "superregional.com",
 "resumen": "",
 "publicada": "2026-12-31T04:00:25+00:00",
-"imagen": "",
 "tema": "Institucional y otras",
 "sobre_director": false
 },
@@ -800,6 +812,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "ba376e3f7ac87f806716",
 "titulo": "Video: matan estudiante de medicina durante forcejeo entre policías y motoconchistas",
 "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ3AyaUVfOUpweTd4dkIxZzgzS1VnUjVRMGNvTVRXMUY3bW9OUFd1c0sxa3lobnJwR3BneEx2eHhFMnZmVnJFcEpxenVnNVZCX0JFSW95WlJpUW9JRlIyZU1XY2MyQjZERGp4enFrUDZZdy13OFZxUDlraVhCbk9kMldhTlp1V0NnWF9ZeTlBWU8zbVlXNVo0RVdvTXAwMHVoZ3F6ZjBxa9IBrwFBVV95cUxOMHg2VzctWkZKR21TU1hXNExJRHNJc21JTTNGRHFWUlBFRDluVVJ1d3FEa2VzVzluZmhlaFJUcDRBUnRYQTRyNW9pNXIzckZWY0pHMWNIcHdLVFhwTVdjWWhYbjUyZm01RXRTeXRocW50WExieENQaG9RcU5yX0RiMUFIVzdWZm52ODFtSXhRalZHamhFSkJkUFdVQnYyLTd4MkZONXoySTRrWWxzWkxZ?oc=5",
@@ -807,7 +820,6 @@
 "dominio": "cdn.com.do",
 "resumen": "",
 "publicada": "2026-12-30T04:44:08+00:00",
-"imagen": "",
 "tema": "Seguridad ciudadana",
 "sobre_director": false
 },
