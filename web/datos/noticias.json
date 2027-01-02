@@ -1,5 +1,5 @@
 {
-"actualizado": "2027-01-02T16:27:25.080153+00:00",
+"actualizado": "2027-01-02T18:17:20.077237+00:00",
 "director": {
 "nombre": "Ernesto Rafael Rodríguez García",
 "rango": "Mayor general",
@@ -7,6 +7,18 @@
 "decreto": "557-26"
 },
 "noticias": [
+{
+"id": "de8a6208f295a215c2ae",
+"titulo": "PN localiza sano y salvo a menor reportado desaparecido en Montecristi",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOXk2eDcwQldob3NYMElrVkJOdWl3VkR1b2wxcVEzX3lxVUJkbGtST2dxaEZJOGNVV1dBeU5FRXlQM0hkdnBGeFNWeUROa1FvUXJtYk5hSmhJaXVONVUwMDFBYklvMkpwczNPOVlZQXdQT0NPQUhPUVREcTJjeV9IUS1KbkhfVHYzTzhINU42QzR4amVuTzdJS3QzVGY1VTlaVUtNZjM1d3FsT1NKU3cyXzZVUnU?oc=5",
+"medio": "El Nuevo Diario",
+"dominio": "elnuevodiario.com.do",
+"resumen": "",
+"publicada": "2027-01-02T16:56:20+00:00",
+"imagen": "",
+"tema": "Seguridad ciudadana",
+"sobre_director": false
+},
 {
 "id": "36848da2046db9b87ce2",
 "titulo": "“Código 29” y “mano dura”: la Policía se inagura en 2027 con tres muertos en Villa Mella",
@@ -44,6 +56,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://z101digital.com/wp-content/uploads/2026/05/fd05e180-a5af-4ef4-b147-e2f87a522f30-300x190.png",
 "id": "136a9c2572bb65aaf0f4",
 "titulo": "Mueren tres hombres durante presunto enfrentamiento con la Policía en Villa Mella",
 "url": "https://z101digital.com/mueren-tres-hombres-durante-presunto-enfrentamiento-con-la-policia-en-villa-mella/",
@@ -51,7 +64,6 @@
 "dominio": "z101digital.com",
 "resumen": "",
 "publicada": "2027-01-02T11:45:02+00:00",
-"imagen": "https://z101digital.com/wp-content/uploads/2026/05/fd05e180-a5af-4ef4-b147-e2f87a522f30-300x190.png",
 "tema": "Muertes y uso de la fuerza",
 "sobre_director": false
 },
@@ -80,6 +92,7 @@
 "sobre_director": false
 },
 {
+"imagen": "https://proceso.com.do/wp-content/uploads/2027/01/tres-fallecidos-en-villa-mella-367x215.jpg",
 "id": "16282fbec00a2948a70f",
 "titulo": "Policía Nacional mata tres alegados delincuentes en Villa Mella; dos agentes resultan heridos",
 "url": "https://proceso.com.do/2027/01/01/policia-nacional-mata-tres-alegados-delincuentes-en-villa-mella-dos-agentes-resultan-heridos/",
@@ -87,7 +100,6 @@
 "dominio": "proceso.com.do",
 "resumen": "",
 "publicada": "2027-01-02T02:00:03+00:00",
-"imagen": "https://proceso.com.do/wp-content/uploads/2027/01/tres-fallecidos-en-villa-mella-367x215.jpg",
 "tema": "Agentes muertos o heridos",
 "sobre_director": false
 },
@@ -392,7 +404,6 @@
 "sobre_director": false
 },
 {
-"imagen": "",
 "id": "a90769f71eafe5f05404",
 "titulo": "Operativos policiales en Santiago resultan en decomiso de pirotecnia y armas",
 "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORlVwUjJCdzRySmx3ZjJvYkhYcW1PUzFTa0NMazRhbW85enNwdnU1Z1J4NmZsYmVJVUt6VU02N2dhdlBMVG5vTHg0OU5ZVzZxTWtVNGN0LUo1bGhESk5TRVJ3UkZObnlvOEtiT3A5R3dzY3RXQmFGQUhRb3ZHYy1JWElsWGF2M0FZNXRxeVdtX3RTaUF2NWdwaE1EcFhnTXpTdWdXWkVwdENjam9WTXJYTFJ5NlY1dw?oc=5",
@@ -400,6 +411,7 @@
 "dominio": "superregional.com",
 "resumen": "",
 "publicada": "2026-12-31T17:00:11+00:00",
+"imagen": "",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
@@ -680,6 +692,7 @@
 "sobre_director": false
 },
 {
+"imagen": "",
 "id": "b0da352944f6dd2b6380",
 "titulo": "PN arresta a hombre acusado de robar RD$49,200 de un camión distribuidor en San Juan",
 "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTHExb1lkNE1PYS02al9QNjBkUEVOR25RSWdRNWZrWmxYaGNqTEFTeUtCMHpSYXlFN2w2NnVFd3REaUo1OVZVQzk0SEVxQ3h1QWNCdnRMYnYwR2lhbWo4OXVqcktOV2R1dFgzQ1hGWm5mWWQwQjhDUnBiNWNVcnJGZkFYZlhGOTdLQlR4endKVmYwQmxybm1Ra1R4VHJBam5SejBjVjFZXzh2SFUweXByXzAxQlZ4X0oyYkpYY25yVG4?oc=5",
@@ -687,7 +700,6 @@
 "dominio": "superregional.com",
 "resumen": "",
 "publicada": "2026-12-30T18:00:22+00:00",
-"imagen": "",
 "tema": "Operativos y capturas",
 "sobre_director": false
 },
